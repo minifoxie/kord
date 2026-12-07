@@ -9,10 +9,12 @@ Baixe o APK mais recente em **[Releases](../../releases/latest)** (`Kord-vX.Y.Z.
 *Get the latest APK from **[Releases](../../releases/latest)**.*
 
 1. Abra o APK no celular e permita "instalar apps desta fonte" quando o Android pedir.
-2. Pronto. As próximas versões chegam pelo próprio app: ele avisa quando há uma nova e atualiza com um toque.
+2. Pronto. As próximas versões chegam pelo próprio app: assim que sai uma nova, ela aparece no meio da tela e
+   atualiza com um toque; depois uma notificação abre a versão nova.
 
 *Open the APK on your phone and allow installs from this source when Android asks. New versions then arrive through
-the app itself: it tells you when one is out and updates with a tap.*
+the app itself: as soon as one is out it shows up in the middle of the screen and updates with a tap; a notification
+then opens the new version.*
 
 **Requisitos · Requirements:** Android 8.0 ou mais novo · *Android 8.0 or newer.*
 
