@@ -68,35 +68,104 @@
     },
   };
 
-  // Each feature: an icon (Kord's own), its words, and the screen drawn by the app's demo renderer.
+  // Each feature: an icon (Kord's own), its words, and its steps, each a real screen of the app (rendered on a PC
+  // from the app's own code, with invented songs: see docs/site-src/README.md). The steps name the app's buttons
+  // exactly as the app does.
   const FEATURES = [
-    { icon: "Lyrics", shot: "lyrics", t: {
-      "pt-BR": ["Letras dinâmicas", "A letra acompanha a música palavra por palavra, com animações que seguem o ritmo. Pule para qualquer parte e ela vai junto na hora."],
-      en: ["Dynamic lyrics", "Lyrics follow the song word by word, with motion that moves to the beat. Jump anywhere and they keep up at once."] } },
-    { icon: "Search", shot: "search", t: {
-      "pt-BR": ["Busca no YouTube e no Spotify", "Encontre músicas, artistas e playlists numa busca só, ou cole um link e toque."],
-      en: ["Search YouTube and Spotify", "Find songs, artists and playlists in one search, or paste a link and play."] } },
-    { icon: "QueueMusic", shot: "import", t: {
-      "pt-BR": ["Importe suas playlists", "Traga playlists inteiras do YouTube e do Spotify. Elas ficam sincronizadas: o que entra lá aparece aqui."],
-      en: ["Import your playlists", "Bring whole playlists from YouTube and Spotify. They stay in sync: what's added there shows up here."] } },
-    { icon: "DownloadForOffline", shot: "offline", t: {
-      "pt-BR": ["Ouça sem internet", "Baixe músicas ou playlists inteiras de uma vez. A fila de downloads segue sozinha e se recupera se travar."],
-      en: ["Listen offline", "Download songs or whole playlists in one go. The download queue keeps going on its own and recovers if it stalls."] } },
-    { icon: "Palette", shot: "customize", t: {
-      "pt-BR": ["Do seu jeito", "Temas e cor própria, 10 pacotes de ícones, 15 animações de abertura, 15 barras de progresso, fontes, cantos e papéis de parede."],
-      en: ["Your way", "Themes and your own colour, 10 icon packs, 15 opening animations, 15 progress bars, fonts, corners and wallpapers."] } },
-    { icon: "LibraryMusic", shot: "playlists", t: {
-      "pt-BR": ["Playlists completas", "Capas, cores e ícones, pastas para agrupar, a ordem que você quiser e playlists ligadas à internet que se atualizam sozinhas."],
-      en: ["Complete playlists", "Covers, colours and icons, folders to group them, any order you like, and linked playlists that update themselves."] } },
-    { icon: "Equalizer", shot: "equalizer", t: {
+    { id: "import", icon: "QueueMusic", cover: "import-2", t: {
+      "pt-BR": ["Importe suas playlists", "Cole o link de uma playlist do YouTube ou do Spotify na barra de pesquisa e baixe tudo de uma vez."],
+      en: ["Import your playlists", "Paste a YouTube or Spotify playlist link in the search bar and download it all in one go."] },
+      steps: [
+        ["import-1", "Copie o link da playlist no YouTube ou no Spotify e cole na barra de pesquisa. O Kord reconhece o link na hora: ele fica colorido e a lupa vira o botão Abrir link.",
+          "Copy the playlist link in YouTube or Spotify and paste it in the search bar. Kord recognises the link at once: it turns coloured and the magnifier becomes the Open link button."],
+        ["import-2", "Toque em Abrir link (ou em Ir no teclado). A playlist abre com todas as músicas e os botões Tocar, Aleatório, Baixar todas e Salvar na biblioteca.",
+          "Tap Open link (or Go on the keyboard). The playlist opens with all its songs and the Play, Shuffle, Download all and Save to library buttons."],
+        ["import-3", "Toque em Baixar todas e escolha: Baixar músicas, só as músicas para ouvir offline, ou Baixar e montar playlist, que também cria a playlist na sua biblioteca.",
+          "Tap Download all and choose: Download songs, just the songs to listen offline, or Download and make a playlist, which also adds the playlist to your library."],
+        ["import-4", "Com mais de 40 músicas o Kord confirma antes: elas são baixadas algumas por vez em segundo plano, e você pode cancelar quando quiser.",
+          "With more than 40 songs Kord asks first: they download a few at a time in the background, and you can cancel anytime."],
+        ["import-5", "O cartão mostra o andamento, como Baixadas 19 de 48, com Cancelar. Pode sair da tela e continuar usando o app.",
+          "The card shows how it's going, like Downloaded 19 of 48, with Cancel. You can leave the screen and keep using the app."],
+        ["import-6", "No fim aparece Todas as 48 músicas baixadas, e cada música ganha a marca de baixada: toca sem internet.",
+          "At the end it says All 48 songs downloaded, and every song gets the downloaded mark: it plays without internet."],
+      ] },
+    { id: "search", icon: "Search", cover: "search-2", t: {
+      "pt-BR": ["Busca no YouTube e no Spotify", "Músicas, vídeos, álbuns, artistas e playlists numa busca só, com filtros."],
+      en: ["Search YouTube and Spotify", "Songs, videos, albums, artists and playlists in one search, with filters."] },
+      steps: [
+        ["search-1", "Digite na barra de pesquisa: as sugestões aparecem enquanto você escreve.",
+          "Type in the search bar: suggestions show up as you write."],
+        ["search-2", "Pesquise para ver os resultados do YouTube, com filtros como Músicas, Vídeos, Clipes e Playlists.",
+          "Search to see YouTube's results, with filters like Songs, Videos, Clips and Playlists."],
+        ["search-3", "Toque em Spotify para fazer a mesma busca no catálogo do Spotify, com Álbuns e Artistas.",
+          "Tap Spotify to run the same search in Spotify's catalogue, with Albums and Artists."],
+        ["search-4", "No ⋮ de uma música: tocar a seguir, pôr na fila, adicionar a uma playlist, curtir, Baixar ou Iniciar rádio.",
+          "In a song's ⋮: play next, add to the queue or a playlist, like it, Download or Start radio."],
+      ] },
+    { id: "offline", icon: "DownloadForOffline", cover: "library-3", t: {
+      "pt-BR": ["Ouça sem internet", "Baixe uma música ou playlists inteiras. A fila segue sozinha em segundo plano e se recupera se travar."],
+      en: ["Listen offline", "Download one song or whole playlists. The queue keeps going in the background and recovers if it stalls."] },
+      steps: [
+        ["search-4", "Uma música: toque no ⋮ e em Baixar.", "One song: tap its ⋮, then Download."],
+        ["import-5", "Uma playlist inteira: Baixar todas. Os downloads seguem algumas músicas por vez, e o cartão mostra quantas faltam.",
+          "A whole playlist: Download all. Songs download a few at a time, and the card shows how many are left."],
+        ["library-3", "Tudo o que foi baixado fica em Biblioteca › Downloads, com a marca Offline.",
+          "Everything downloaded is in Library › Downloads, marked Offline."],
+      ] },
+    { id: "lyrics", icon: "Lyrics", cover: "player-2", t: {
+      "pt-BR": ["Letras dinâmicas", "A letra acompanha a música palavra por palavra. Pule para qualquer parte e ela vai junto na hora."],
+      en: ["Dynamic lyrics", "Lyrics follow the song word by word. Jump anywhere and they keep up at once."] },
+      steps: [
+        ["player-1", "Com a música tocando, o player mostra a linha atual da letra logo acima do título.",
+          "While a song plays, the player shows the current line of the lyrics right above the title."],
+        ["player-2", "Abra a Letra: a linha que está sendo cantada acende palavra por palavra, no tempo da música.",
+          "Open the Lyrics: the line being sung lights up word by word, in time with the song."],
+      ] },
+    { id: "sync", icon: "Timer", cover: "player-3", t: {
+      "pt-BR": ["Sincronize letras", "Letra adiantada ou atrasada? Toque no ritmo e o Kord ajusta."],
+      en: ["Sync lyrics", "Lyrics early or late? Tap along and Kord fixes them."] },
+      steps: [
+        ["player-3", "No menu ⋯ do player, em Letra, abra Sincronizar letra. Toque quando a próxima linha começar: alguns toques viram uma média. Ajuste fino com os passos, Ouvir de novo, e Salvar e aplicar.",
+          "In the player's ⋯ menu, under Lyrics, open Sync lyrics. Tap when the next line starts: a few taps make an average. Fine-tune with the steps, Hear it again, then Save and apply."],
+      ] },
+    { id: "equalizer", icon: "Equalizer", cover: "player-4", t: {
       "pt-BR": ["Som no ponto", "Equalizador com presets, volume equilibrado entre as músicas, crossfade e timer para dormir."],
-      en: ["Sound just right", "Equalizer with presets, balanced volume between songs, crossfade and a sleep timer."] } },
-    { icon: "Timer", shot: "sync", t: {
-      "pt-BR": ["Sincronize letras", "Letra fora do tempo? Toque no ritmo e o Kord ajusta, com contagem regressiva, ouvir de novo e desfazer."],
-      en: ["Sync lyrics", "Lyrics off the beat? Tap along and Kord fixes it, with a countdown, hear it again and undo."] } },
-    { icon: "RocketLaunch", shot: "update", t: {
+      en: ["Sound just right", "Equalizer with presets, balanced volume between songs, crossfade and a sleep timer."] },
+      steps: [
+        ["player-4", "No menu ⋯ do player, em Som, abra o Equalizador: escolha um preset, arraste os pontos e use o Reforço de grave. Funciona em qualquer celular.",
+          "In the player's ⋯ menu, under Sound, open the Equalizer: pick a preset, drag the points and use Bass boost. It works on any phone."],
+      ] },
+    { id: "customize", icon: "Palette", cover: "settings-5", t: {
+      "pt-BR": ["Do seu jeito", "Temas e cor própria, 10 pacotes de ícones, 15 animações de abertura, 15 barras de progresso, fontes, cantos e papéis de parede."],
+      en: ["Your way", "Themes and your own colour, 10 icon packs, 15 opening animations, 15 progress bars, fonts, corners and wallpapers."] },
+      steps: [
+        ["settings-4", "Em Ajustes, abra Aparência: Tema e efeitos, Personalização, Abertura e ícone e Fontes.",
+          "In Settings, open Appearance: Theme and effects, Customize, Opening and icon, and Fonts."],
+        ["settings-5", "Em Tema e efeitos, escolha um tema escuro ou claro, ou monte o seu com as suas cores.",
+          "In Theme and effects, pick a dark or light theme, or build your own from your colours."],
+        ["settings-6", "Em Personalização, modelos prontos, as cores da música no app inteiro ou só no player, e muito mais.",
+          "In Customize, ready-made looks, the song's colours across the app or just the player, and much more."],
+      ] },
+    { id: "playlists", icon: "LibraryMusic", cover: "library-1", t: {
+      "pt-BR": ["Playlists completas", "Capas, cores e ícones, pastas para agrupar, a ordem que você quiser e playlists ligadas que se atualizam sozinhas."],
+      en: ["Complete playlists", "Covers, colours and icons, folders to group them, any order you like, and linked playlists that update themselves."] },
+      steps: [
+        ["library-1", "Na Biblioteca ficam Favoritos, Downloads, as músicas do celular e suas playlists, cada uma com ícone e cor.",
+          "The Library holds Favorites, Downloads, the songs on your phone and your playlists, each with its icon and colour."],
+        ["library-2", "Uma playlist aberta: capa em grade com as capas das músicas, Tocar tudo, Aleatório e a ordem que você escolher.",
+          "An open playlist: a grid cover made of its songs' covers, Play all, Shuffle and the order you choose."],
+      ] },
+    { id: "update", icon: "RocketLaunch", cover: "settings-2", t: {
       "pt-BR": ["Sempre na versão mais nova", "O Kord avisa quando sai uma versão nova e atualiza com um toque, conferindo hash e assinatura."],
-      en: ["Always the newest version", "Kord tells you when a new version is out and updates with one tap, checking hash and signature."] } },
+      en: ["Always the newest version", "Kord tells you when a new version is out and updates with one tap, checking hash and signature."] },
+      steps: [
+        ["settings-1", "Quando sai uma versão nova, ela aparece no topo de Ajustes, com Atualizar agora.",
+          "When a new version is out, it shows at the top of Settings, with Update now."],
+        ["settings-2", "O aviso mostra o tamanho do download e Ver novidades, para saber o que muda antes de atualizar.",
+          "The notice shows the download size and See what's new, so you know what changes before updating."],
+        ["settings-3", "O Kord baixa, confere o hash e a assinatura e instala. Nada de procurar o APK de novo.",
+          "Kord downloads it, checks the hash and the signature, and installs. No hunting for the APK again."],
+      ] },
   ];
   const EXTRAS = [
     ["Home", "Widgets na tela inicial", "Home screen widgets"],
@@ -248,35 +317,73 @@
   }
 
   function shotSrc(scene) {
-    return scene === "lyrics" ? heroSrc() : `img/shots/${scene}-${theme}-${lang}.webp`;
+    return `img/shots/${scene}-${theme}-${lang}.webp`;
   }
   function heroSrc() { return `img/hero/lyrics-${theme}${reduceMotion ? "-still" : ""}.webp`; }
+  const stepText = (step) => (lang === "en" ? step[2] : step[1]);
 
   function renderShots() {
     const track = $("#shots");
     track.replaceChildren(...FEATURES.map((f) => {
       const [title] = f.t[lang];
       const b = el("button", { class: "shot", type: "button", "aria-label": title },
-        el("div", { class: "shot-frame" }, el("img", { src: shotSrc(f.shot), alt: "", loading: "lazy", width: 540, height: 1000, "data-shot": f.shot })),
+        el("div", { class: "shot-frame" }, el("img", { src: shotSrc(f.cover), alt: "", loading: "lazy", width: 540, height: 1170, "data-shot": f.cover })),
         el("span", { text: title }));
-      b.addEventListener("click", () => openViewer(f));
+      b.addEventListener("click", () => openViewer(f, f.steps.findIndex((st) => st[0] === f.cover)));
       return b;
     }));
   }
 
+  /** A feature: what it is, then its steps beside the phone; a step shows its screen, the phone goes to the next. */
+  function featureCard(f) {
+    const [title, text] = f.t[lang];
+    const img = el("img", { src: shotSrc(f.steps[0][0]), alt: stepText(f.steps[0]), loading: "lazy", width: 540, height: 1170, "data-shot": f.steps[0][0] });
+    const phone = el("button", { class: "feature-shot phone", type: "button", "aria-label": title }, img);
+    const card = el("article", { class: "feature", id: `f-${f.id}` },
+      el("div", { class: "feature-head" },
+        el("div", { class: "feature-icon" }, icon(f.icon)),
+        el("h3", { text: title }), el("p", { text: text })),
+      phone);
+    if (f.steps.length === 1) {
+      card.append(el("p", { class: "step-note", text: stepText(f.steps[0]) }));
+      phone.addEventListener("click", () => openViewer(f, 0));
+      return card;
+    }
+    let at = 0;
+    const buttons = f.steps.map((st, i) => {
+      const b = el("button", { type: "button", class: "step", "aria-pressed": String(i === 0) },
+        el("span", { class: "step-num", text: String(i + 1) }), el("span", { class: "step-text", text: stepText(st) }));
+      b.addEventListener("click", () => show(i));
+      return el("li", {}, b);
+    });
+    const caption = el("p", { class: "step-caption", "aria-live": "polite" },
+      el("span", { class: "step-num", text: "1" }), el("span", { text: stepText(f.steps[0]) }));
+    function show(i) {
+      at = i;
+      caption.firstChild.textContent = String(i + 1);
+      caption.lastChild.textContent = stepText(f.steps[i]);
+      buttons.forEach((li, k) => li.firstChild.setAttribute("aria-pressed", String(k === i)));
+      const swap = () => { img.src = shotSrc(f.steps[i][0]); img.dataset.shot = f.steps[i][0]; img.alt = stepText(f.steps[i]); };
+      if (reduceMotion) { swap(); return; }
+      img.classList.add("swap");
+      setTimeout(() => { swap(); img.addEventListener("load", () => img.classList.remove("swap"), { once: true }); setTimeout(() => img.classList.remove("swap"), 400); }, 160);
+    }
+    phone.setAttribute("aria-label", lang === "en" ? `${title}: next step` : `${title}: próximo passo`);
+    phone.addEventListener("click", () => show((at + 1) % f.steps.length));
+    card.append(el("ol", { class: "flow-steps" }, ...buttons), caption);
+    return card;
+  }
+
   function renderFeatures() {
-    $("#features").replaceChildren(...FEATURES.map((f) => {
-      const [title, text] = f.t[lang];
-      return el("article", { class: "feature" },
-        el("div", { class: "feature-text" },
-          el("div", { class: "feature-icon" }, icon(f.icon)),
-          el("h3", { text: title }), el("p", { text: text })),
-        el("div", { class: "feature-shot" }, el("img", { src: shotSrc(f.shot), alt: title, loading: "lazy", width: 540, height: 1000, "data-shot": f.shot })));
-    }));
+    $("#features").replaceChildren(...FEATURES.map(featureCard));
     $("#extras").replaceChildren(...EXTRAS.map(([ic, pt, en]) => el("li", {}, icon(ic), lang === "en" ? en : pt)));
     $("#glance").replaceChildren(...FEATURES.slice(0, 8).map((f) => {
       const b = el("button", { type: "button" }, icon(f.icon), f.t[lang][0]);
-      b.addEventListener("click", () => selectTab("recursos", true));
+      b.addEventListener("click", () => {
+        selectTab("recursos", false);
+        const card = $(`#f-${f.id}`);
+        if (card) card.scrollIntoView({ block: "start", behavior: reduceMotion ? "auto" : "smooth" });
+      });
       return b;
     }));
     observeFeatures();
@@ -395,12 +502,26 @@
   }
 
   // ---- Big view of a screen ----------------------------------------------------------------------------------------
-  function openViewer(f) {
+  let viewing = null;
+  function openViewer(f, i = 0) {
+    viewing = { f, i: Math.max(0, i) };
+    showViewer();
     const v = $("#viewer");
-    $("#viewer-img").src = shotSrc(f.shot);
-    $("#viewer-img").alt = f.t[lang][0];
-    $("#viewer-cap").textContent = f.t[lang][0];
-    if (v.showModal) v.showModal();
+    if (v.showModal && !v.open) v.showModal();
+  }
+  function showViewer() {
+    const { f, i } = viewing;
+    const step = f.steps[i];
+    $("#viewer-img").src = shotSrc(step[0]);
+    $("#viewer-img").alt = stepText(step);
+    $("#viewer-cap").textContent = f.steps.length > 1 ? `${f.t[lang][0]} · ${i + 1}/${f.steps.length}: ${stepText(step)}` : `${f.t[lang][0]}: ${stepText(step)}`;
+    $("#viewer").classList.toggle("multi", f.steps.length > 1);
+  }
+  function stepViewer(d) {
+    if (!viewing) return;
+    const n = viewing.f.steps.length;
+    viewing.i = (viewing.i + d + n) % n;
+    showViewer();
   }
 
   // ---- Wiring ------------------------------------------------------------------------------------------------------
@@ -429,6 +550,12 @@
     $$("[data-tab-link]").forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); selectTab(a.dataset.tabLink, "force"); }));
     $("#viewer-close").addEventListener("click", () => $("#viewer").close());
     $("#viewer").addEventListener("click", (e) => { if (e.target.id === "viewer") $("#viewer").close(); });
+    $("#viewer-prev").addEventListener("click", () => stepViewer(-1));
+    $("#viewer-next").addEventListener("click", () => stepViewer(1));
+    $("#viewer").addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") stepViewer(-1);
+      if (e.key === "ArrowRight") stepViewer(1);
+    });
     addEventListener("resize", moveInk);
     addEventListener("hashchange", () => selectTab(location.hash.slice(1), "force"));
 

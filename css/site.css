@@ -136,7 +136,15 @@ h1 { font-size: clamp(2.4rem, 1.8rem + 3vw, 4rem); font-weight: 950; letter-spac
 .theme-dots [data-theme-pick="moss"] { --c: #C5D86D; --b: #1A231A; }
 
 .hero-phone { margin: 0 auto; width: min(78vw, 380px); position: relative; transform-style: preserve-3d; }
-.hero-phone img { width: 100%; height: auto; filter: drop-shadow(0 30px 50px rgb(0 0 0 / .5)); transition: transform .6s var(--ease); }
+.hero-phone img { width: 100%; height: auto; transition: transform .6s var(--ease); }
+.hero-phone { width: min(70vw, 330px); }
+
+/* The real screens sit in a plain phone frame: a dark bezel, round corners, a soft shadow. */
+.phone, .hero-phone img, .shot-frame, .viewer img {
+  background: #050505; border: 1px solid rgb(255 255 255 / .09);
+  border-radius: clamp(18px, 13%, 44px) / clamp(18px, 6%, 44px);
+  box-shadow: 0 0 0 5px #050505, 0 26px 60px -18px rgb(0 0 0 / .65);
+}
 
 /* Screens, like a store's: swipe sideways, tap to see one big. */
 .shots { width: 100%; margin: 18px 0 6px; }
@@ -150,11 +158,8 @@ h1 { font-size: clamp(2.4rem, 1.8rem + 3vw, 4rem); font-weight: 950; letter-spac
   flex: none; width: 168px; scroll-snap-align: center;
   background: none; border: 0; padding: 0; cursor: zoom-in; text-align: left;
 }
-.shot-frame {
-  border-radius: var(--radius-m); background: var(--surface); border: 1px solid var(--outline);
-  overflow: hidden; aspect-ratio: 540 / 1000; transition: transform .35s var(--spring), background-color .5s var(--ease);
-}
-.shot-frame img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.06); }
+.shot-frame { overflow: hidden; aspect-ratio: 540 / 1170; margin: 6px; transition: transform .35s var(--spring); }
+.shot-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .shot:hover .shot-frame { transform: translateY(-4px); }
 .shot span { display: block; margin-top: 8px; font-weight: 800; font-size: .9rem; }
 
@@ -209,23 +214,54 @@ h1 { font-size: clamp(2.4rem, 1.8rem + 3vw, 4rem); font-weight: 950; letter-spac
 }
 .text-btn:hover { text-decoration: underline; }
 
-/* Features: text beside its screen, alternating on wide screens. */
+/* Features: what it is, its steps, and the real screen of the step picked (alternating sides on wide screens). */
 .features { display: grid; gap: 22px; }
 .feature {
-  display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; align-items: center;
+  display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "phone" "steps"; gap: 20px;
   background: var(--surface); border: 1px solid var(--outline); border-radius: var(--radius-l);
-  padding: 22px 22px 0; overflow: hidden;
+  padding: 22px; scroll-margin-top: 120px;
   transition: background-color .5s var(--ease);
 }
+.feature-head { grid-area: head; }
+.flow-steps { grid-area: steps; list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.step {
+  display: flex; gap: 12px; align-items: flex-start; width: 100%; text-align: left; font: inherit; cursor: pointer;
+  background: none; border: 1px solid transparent; border-radius: var(--radius-m); padding: 10px 12px; color: var(--text-2);
+  transition: background-color .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease);
+}
+.step:hover { background: color-mix(in srgb, var(--text) 5%, transparent); }
+.step[aria-pressed="true"] {
+  color: var(--text); background: color-mix(in srgb, var(--accent) 11%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 32%, transparent);
+}
+.step-num {
+  flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  font-weight: 900; font-size: .88rem; background: var(--elevated); color: var(--text-2); transition: background-color .25s, color .25s;
+}
+.step[aria-pressed="true"] .step-num { background: var(--accent); color: var(--on-accent); }
+.step-text { padding-top: 3px; line-height: 1.45; }
+.step-note { grid-area: caption; margin: 0; color: var(--text-2); line-height: 1.5; }
+/* Narrow screens: the step numbers in a row above the phone, the picked step's words right under it. */
+.feature { grid-template-areas: "head" "steps" "phone" "caption"; }
+.flow-steps { display: flex; flex-wrap: wrap; gap: 8px; }
+.flow-steps .step { width: auto; padding: 0; border-radius: 50%; }
+.flow-steps .step-text { display: none; }
+.flow-steps .step-num { width: 38px; height: 38px; font-size: 1rem; }
+.step-caption { grid-area: caption; margin: 0; display: flex; gap: 12px; align-items: flex-start; color: var(--text); line-height: 1.5; min-height: 6em; }
+.step-caption .step-num { background: var(--accent); color: var(--on-accent); }
 .feature-icon {
   width: 48px; height: 48px; border-radius: 15px; display: grid; place-items: center;
   background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); margin-bottom: 14px;
 }
 .feature h3 { font-size: 1.35rem; font-weight: 900; margin-bottom: 8px; }
 .feature p { margin: 0; color: var(--text-2); max-width: 46ch; }
-.feature-shot { width: min(72%, 300px); margin: 0 auto; aspect-ratio: 540 / 1000; overflow: hidden; }
-.feature-shot img { width: 100%; height: auto; transform: translateY(6%); transition: transform .8s var(--ease); }
-.feature.seen .feature-shot img { transform: translateY(0); }
+.feature-shot {
+  grid-area: phone; width: min(70%, 280px); margin: 6px auto; padding: 0; overflow: hidden; cursor: pointer;
+  aspect-ratio: 540 / 1170; transform: translateY(18px); opacity: .001; transition: transform .8s var(--ease), opacity .6s var(--ease);
+}
+.feature.seen .feature-shot { transform: none; opacity: 1; }
+.feature-shot img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .16s var(--ease), transform .3s var(--ease); }
+.feature-shot img.swap { opacity: 0; transform: scale(.985); }
 .extras-title { margin: 34px 0 14px; }
 .extras { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .extras li {
@@ -319,8 +355,17 @@ h1 { font-size: clamp(2.4rem, 1.8rem + 3vw, 4rem); font-weight: 950; letter-spac
 .viewer::backdrop { background: rgb(0 0 0 / .82); backdrop-filter: blur(10px); }
 .viewer[open] { display: grid; place-items: center; animation: viewer-in .35s var(--spring); }
 @keyframes viewer-in { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: none; } }
-.viewer img { height: min(82dvh, 900px); width: auto; }
-.viewer p { text-align: center; font-weight: 800; margin: 8px 0 0; }
+.viewer img { height: min(78dvh, 880px); width: auto; margin: 6px; }
+.viewer p { text-align: center; font-weight: 750; margin: 14px auto 0; max-width: min(92vw, 520px); line-height: 1.45; }
+.viewer-nav {
+  display: none; position: fixed; top: 50%; translate: 0 -50%; width: 48px; height: 48px; border-radius: 50%;
+  background: var(--elevated); border: 1px solid var(--outline); color: var(--text); cursor: pointer; place-items: center;
+}
+.viewer.multi .viewer-nav { display: grid; }
+.viewer-prev { left: 12px; }
+.viewer-next { right: 12px; }
+.viewer-prev .ic { transform: rotate(90deg); }
+.viewer-next .ic { transform: rotate(-90deg); }
 .viewer-close {
   position: fixed; top: 14px; right: 14px; width: 44px; height: 44px; border-radius: 50%;
   background: var(--elevated); border: 1px solid var(--outline); display: grid; place-items: center; cursor: pointer;
@@ -345,12 +390,20 @@ h1 { font-size: clamp(2.4rem, 1.8rem + 3vw, 4rem); font-weight: 950; letter-spac
   .hero { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 48px; padding: 44px 0 10px; }
   .download { justify-content: flex-start; align-self: start; width: fit-content; min-width: 320px; }
   .hero-links { justify-content: flex-start; }
-  .hero-phone { width: min(100%, 420px); }
+  .hero-phone { width: min(100%, 330px, 72vh * .4615); }
   .glance { grid-template-columns: repeat(4, 1fr); }
-  .feature { grid-template-columns: 1.1fr .9fr; padding: 34px 34px 0 40px; gap: 30px; }
-  .feature:nth-child(even) { grid-template-columns: .9fr 1.1fr; padding: 34px 40px 0 34px; }
-  .feature:nth-child(even) .feature-text { order: 2; }
-  .feature-shot { width: min(88%, 300px); }
+  .feature {
+    grid-template-columns: minmax(0, 1fr) 290px; grid-template-areas: "head phone" "steps phone";
+    grid-template-rows: auto 1fr; gap: 18px 44px; padding: 36px 40px; align-items: start;
+  }
+  .feature:nth-child(even) { grid-template-columns: 290px minmax(0, 1fr); grid-template-areas: "phone head" "phone steps"; }
+  .flow-steps { display: grid; gap: 4px; }
+  .flow-steps .step { width: 100%; padding: 10px 12px; border-radius: var(--radius-m); }
+  .flow-steps .step-text { display: block; }
+  .flow-steps .step-num { width: 28px; height: 28px; font-size: .88rem; }
+  .step-caption { display: none; }
+  .step-note { grid-area: steps; }
+  .feature-shot { width: 100%; margin: 6px; }
   .tabs { top: 56px; }
   .pages { grid-template-columns: repeat(2, 1fr); }
 }
