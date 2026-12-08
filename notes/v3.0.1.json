@@ -1,0 +1,90 @@
+{
+  "version": "3.0.1",
+  "pages": [
+    {
+      "kind": "changed",
+      "icon": "Wallpaper",
+      "title": {
+        "en": "Pictures take less space",
+        "pt-BR": "Imagens ocupam menos espaço",
+        "es": "Las imágenes ocupan menos",
+        "fr": "Les images prennent moins de place",
+        "de": "Bilder brauchen weniger Platz",
+        "it": "Le immagini occupano meno spazio",
+        "ru": "Картинки занимают меньше места"
+      },
+      "body": {
+        "en": "Wallpapers and playlist covers you pick are now kept at the size Kord shows them. They look the same and take far less room, and the ones you already had are shrunk once too.",
+        "pt-BR": "Os papéis de parede e as capas de playlist que você escolhe agora ficam guardados no tamanho em que o Kord os mostra. A aparência é a mesma e ocupam bem menos espaço; os que você já tinha também são reduzidos uma vez.",
+        "es": "Los fondos y las portadas de listas que eliges ahora se guardan al tamaño en que Kord los muestra. Se ven igual y ocupan mucho menos; los que ya tenías también se reducen una vez.",
+        "fr": "Les fonds d'écran et les pochettes de playlist que vous choisissez sont désormais gardés à la taille où Kord les affiche. Même rendu, beaucoup moins de place, et ceux que vous aviez déjà sont réduits une fois aussi.",
+        "de": "Hintergründe und Playlist-Cover, die du auswählst, werden jetzt in der Größe gespeichert, in der Kord sie zeigt. Sie sehen gleich aus und brauchen viel weniger Platz; vorhandene werden einmalig auch verkleinert.",
+        "it": "Gli sfondi e le copertine delle playlist che scegli ora sono salvati alla dimensione in cui Kord li mostra. Hanno lo stesso aspetto e occupano molto meno; anche quelli che avevi già vengono ridotti una volta.",
+        "ru": "Обои и обложки плейлистов, которые вы выбираете, теперь хранятся в том размере, в каком Kord их показывает. Выглядят так же, а места занимают гораздо меньше; уже сохранённые тоже один раз уменьшаются."
+      },
+      "demo": {
+        "durationMs": 3800,
+        "loop": true,
+        "parts": [
+          { "id": "wall", "kind": "cover", "x": 0.14, "y": 0.12, "w": 0.72, "h": 0.46 },
+          { "id": "big", "kind": "chip", "x": 0.3, "y": 0.66, "w": 0.4, "h": 0.07, "icon": "Storage", "text": { "en": "15 MB", "fr": "15 Mo", "ru": "15 МБ" } },
+          { "id": "small", "kind": "chip", "x": 0.3, "y": 0.66, "w": 0.4, "h": 0.07, "icon": "Storage", "accent": true, "hidden": true, "text": { "en": "0.6 MB", "pt-BR": "0,6 MB", "es": "0,6 MB", "fr": "0,6 Mo", "de": "0,6 MB", "it": "0,6 MB", "ru": "0,6 МБ" } },
+          { "id": "same", "kind": "text", "x": 0.2, "y": 0.78, "w": 0.6, "h": 0.045, "hidden": true,
+            "text": { "en": "Same look", "pt-BR": "Mesma aparência", "es": "Mismo aspecto", "fr": "Même rendu", "de": "Gleicher Look", "it": "Stesso aspetto", "ru": "Тот же вид" } }
+        ],
+        "steps": [
+          { "at": 700, "do": "tap", "x": 0.5, "y": 0.35 },
+          { "at": 1000, "do": "pulse", "id": "wall" },
+          { "at": 1500, "do": "hide", "id": "big" },
+          { "at": 1600, "do": "show", "id": "small" },
+          { "at": 2100, "do": "pulse", "id": "small" },
+          { "at": 2500, "do": "show", "id": "same" }
+        ]
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "RocketLaunch",
+      "title": {
+        "en": "Updates straight from GitHub",
+        "pt-BR": "Atualizações direto do GitHub",
+        "es": "Actualizaciones directas de GitHub",
+        "fr": "Mises à jour depuis GitHub",
+        "de": "Updates direkt von GitHub",
+        "it": "Aggiornamenti diretti da GitHub",
+        "ru": "Обновления прямо с GitHub"
+      },
+      "body": {
+        "en": "This version can arrive through the new updater. Next versions come the same way: Kord tells you, shows what changed and installs only the official, verified file.",
+        "pt-BR": "Esta versão pode chegar pelo novo atualizador. As próximas vêm do mesmo jeito: o Kord avisa, mostra o que mudou e só instala o arquivo oficial e conferido.",
+        "es": "Esta versión puede llegar por el nuevo actualizador. Las próximas llegan igual: Kord te avisa, muestra qué cambió e instala solo el archivo oficial y verificado.",
+        "fr": "Cette version peut arriver par le nouvel outil de mise à jour. Les suivantes aussi : Kord vous prévient, montre ce qui change et n'installe que le fichier officiel vérifié.",
+        "de": "Diese Version kann über den neuen Updater kommen. Die nächsten ebenso: Kord sagt Bescheid, zeigt, was neu ist, und installiert nur die offizielle, geprüfte Datei.",
+        "it": "Questa versione può arrivare dal nuovo aggiornamento interno. Le prossime arrivano allo stesso modo: Kord avvisa, mostra cosa cambia e installa solo il file ufficiale verificato.",
+        "ru": "Эта версия может прийти через новый механизм обновлений. Следующие придут так же: Kord сообщит, покажет изменения и установит только официальный проверенный файл."
+      }
+    },
+    {
+      "kind": "fixed",
+      "icon": "Bolt",
+      "title": {
+        "en": "Tidier inside",
+        "pt-BR": "Mais organizado por dentro",
+        "es": "Más ordenado por dentro",
+        "fr": "Plus soigné à l'intérieur",
+        "de": "Aufgeräumter im Inneren",
+        "it": "Più ordinato dentro",
+        "ru": "Аккуратнее внутри"
+      },
+      "body": {
+        "en": "A clean-up of the code behind every screen: the same app on the outside, with less to load and fewer surprises.",
+        "pt-BR": "Uma limpeza no código de todas as telas: o mesmo app por fora, com menos para carregar e menos surpresas.",
+        "es": "Una limpieza del código de todas las pantallas: la misma app por fuera, con menos que cargar y menos sorpresas.",
+        "fr": "Un nettoyage du code de chaque écran : la même app à l'extérieur, moins à charger et moins de surprises.",
+        "de": "Aufgeräumter Code hinter jedem Bildschirm: außen dieselbe App, mit weniger zu laden und weniger Überraschungen.",
+        "it": "Una pulizia del codice di ogni schermata: la stessa app fuori, con meno da caricare e meno sorprese.",
+        "ru": "Чистка кода всех экранов: снаружи то же приложение, но меньше загрузки и меньше сюрпризов."
+      }
+    }
+  ]
+}

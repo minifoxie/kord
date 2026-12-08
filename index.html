@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="onyx">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kord · Player de música para Android</title>
+<meta name="description" content="Kord: player de música para Android com letras dinâmicas, busca no YouTube e no Spotify, playlists importadas, downloads offline e visual do seu jeito. Baixe a versão mais recente.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Kord">
+<meta property="og:description" content="Player de música para Android com letras dinâmicas, downloads offline e visual do seu jeito.">
+<meta property="og:image" content="img/hero/lyrics-onyx-still.webp">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/nunito.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>
+  // Theme and language before the first paint, so nothing flashes.
+  (function () {
+    try {
+      var t = localStorage.getItem("kord-theme");
+      if (t) document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem("kord-lang") || ((navigator.language || "").toLowerCase().indexOf("pt") === 0 ? "pt-BR" : "en");
+      document.documentElement.lang = l;
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Kord">
+    <img src="img/k.svg" alt="" width="22" height="22"><span>Kord</span>
+  </a>
+  <div class="topbar-actions">
+    <button class="lang" type="button" id="lang" aria-label="Language">EN</button>
+    <a class="top-dl" id="top-dl" href="#instalar" data-i18n="get">Baixar</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="app-name">
+    <div class="hero-info">
+      <div class="app-row">
+        <img class="app-icon" src="img/icon.svg" alt="" width="84" height="84">
+        <div>
+          <h1 id="app-name">Kord</h1>
+          <p class="tagline" data-i18n="tagline">Player de música para Android</p>
+        </div>
+      </div>
+
+      <ul class="stats" aria-label="Kord">
+        <li><strong id="st-version">3.1.1</strong><span data-i18n="st_version">Versão</span></li>
+        <li><strong id="st-size">8,8 MB</strong><span data-i18n="st_size">Tamanho</span></li>
+        <li><strong>8.0+</strong><span data-i18n="st_android">Android</span></li>
+        <li><strong id="st-downloads">–</strong><span data-i18n="st_downloads">Downloads</span></li>
+      </ul>
+
+      <a class="download" id="download" href="https://github.com/minifoxie/kord/releases/latest">
+        <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Download"/></svg>
+        <span class="download-text">
+          <span id="dl-label" data-i18n="download">Baixar o Kord</span>
+          <small id="dl-sub">APK</small>
+        </span>
+      </a>
+      <p class="hero-links">
+        <a href="#versoes" data-tab-link="versoes" data-i18n="all_versions">Todas as versões</a>
+        <span class="sep" aria-hidden="true"></span>
+        <a href="#instalar" data-tab-link="instalar" data-i18n="how_install">Como instalar</a>
+      </p>
+      <p class="lede" data-i18n="lede">Letras que acompanham cada palavra, busca no YouTube e no Spotify, playlists importadas, músicas offline e um visual que você monta do seu jeito.</p>
+
+      <div class="themes" role="radiogroup" aria-labelledby="themes-label">
+        <span id="themes-label" data-i18n="themes_label">Experimente os temas do Kord</span>
+        <div class="theme-dots">
+          <button type="button" role="radio" data-theme-pick="onyx" aria-label="Onyx"></button>
+          <button type="button" role="radio" data-theme-pick="ink" aria-label="Ink"></button>
+          <button type="button" role="radio" data-theme-pick="dune" aria-label="Dune"></button>
+          <button type="button" role="radio" data-theme-pick="fjord" aria-label="Fjord"></button>
+          <button type="button" role="radio" data-theme-pick="moss" aria-label="Moss"></button>
+        </div>
+      </div>
+    </div>
+
+    <figure class="hero-phone" aria-label="Letras dinâmicas no Kord">
+      <img id="hero-img" src="img/hero/lyrics-onyx.webp" alt="" width="432" height="800">
+    </figure>
+  </section>
+
+  <section class="shots" aria-label="Telas">
+    <div class="shots-track" id="shots" tabindex="0"></div>
+  </section>
+
+  <nav class="tabs" aria-label="Seções">
+    <div class="tabs-inner" role="tablist" id="tablist">
+      <button role="tab" id="tab-geral" aria-controls="geral" data-tab="geral" data-i18n="tab_overview">Visão geral</button>
+      <button role="tab" id="tab-recursos" aria-controls="recursos" data-tab="recursos" data-i18n="tab_features">Recursos</button>
+      <button role="tab" id="tab-novidades" aria-controls="novidades" data-tab="novidades" data-i18n="tab_news">Novidades</button>
+      <button role="tab" id="tab-versoes" aria-controls="versoes" data-tab="versoes" data-i18n="tab_versions">Versões</button>
+      <button role="tab" id="tab-instalar" aria-controls="instalar" data-tab="instalar" data-i18n="tab_install">Instalar</button>
+      <span class="tab-ink" aria-hidden="true"></span>
+    </div>
+  </nav>
+
+  <div class="panels">
+    <section class="panel" id="geral" role="tabpanel" aria-labelledby="tab-geral">
+      <h2 data-i18n="about">Sobre o Kord</h2>
+      <p class="prose" data-i18n="about_text">O Kord toca as músicas do seu celular e as que você encontra no YouTube e no Spotify, num app só. As letras andam junto com a música, as playlists ficam organizadas e sincronizadas, e tudo pode ser baixado para ouvir sem internet.</p>
+      <div class="glance" id="glance"></div>
+      <div class="latest-card" id="latest-card"></div>
+    </section>
+
+    <section class="panel" id="recursos" role="tabpanel" aria-labelledby="tab-recursos" hidden>
+      <h2 data-i18n="features">Recursos</h2>
+      <div class="features" id="features"></div>
+      <h3 class="extras-title" data-i18n="also">E também</h3>
+      <ul class="extras" id="extras"></ul>
+    </section>
+
+    <section class="panel" id="novidades" role="tabpanel" aria-labelledby="tab-novidades" hidden>
+      <div class="news-head">
+        <h2 data-i18n="news">Novidades</h2>
+        <p class="muted" id="news-meta"></p>
+      </div>
+      <div class="pages" id="news"></div>
+    </section>
+
+    <section class="panel" id="versoes" role="tabpanel" aria-labelledby="tab-versoes" hidden>
+      <h2 data-i18n="versions">Versões</h2>
+      <p class="muted" data-i18n="versions_text">A mais recente é a recomendada. Toque numa versão para ver o que ela trouxe.</p>
+      <ol class="versions" id="versions"></ol>
+      <p class="muted small" id="source-note"></p>
+    </section>
+
+    <section class="panel" id="instalar" role="tabpanel" aria-labelledby="tab-instalar" hidden>
+      <h2 data-i18n="install">Instalar</h2>
+      <ol class="steps">
+        <li><strong data-i18n="step1">Baixe o APK</strong><span data-i18n="step1_text">Toque em Baixar no celular. O arquivo tem o nome Kord-vX.Y.Z.apk.</span></li>
+        <li><strong data-i18n="step2">Abra o arquivo</strong><span data-i18n="step2_text">Quando o Android pedir, permita instalar apps desta fonte.</span></li>
+        <li><strong data-i18n="step3">Pronto</strong><span data-i18n="step3_text">As próximas versões chegam pelo próprio Kord: ele avisa e atualiza com um toque.</span></li>
+      </ol>
+      <div class="note">
+        <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Verified"/></svg>
+        <div>
+          <strong data-i18n="protect">Aviso do Play Protect</strong>
+          <p data-i18n="protect_text">O Kord não está na Play Store, então o Play Protect pode avisar na primeira instalação. Baixe somente por esta página ou pelo GitHub do Kord.</p>
+        </div>
+      </div>
+      <div class="note">
+        <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Lock"/></svg>
+        <div>
+          <strong data-i18n="verify">Conferir o download</strong>
+          <p data-i18n="verify_text">Cada versão traz o SHA-256 do APK. O Kord também confere o hash e a assinatura antes de instalar uma atualização.</p>
+          <code id="sha" class="sha">–</code>
+        </div>
+      </div>
+      <p class="muted" data-i18n="requires">Requer Android 8.0 ou mais novo.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="footer">
+  <p><span data-i18n="rights">© Kord. Todos os direitos reservados.</span></p>
+  <p class="muted small" data-i18n="footer_note">As versões e as novidades vêm direto do GitHub do Kord. Fonte Nunito (SIL Open Font License).</p>
+</footer>
+
+<dialog class="viewer" id="viewer">
+  <button type="button" class="viewer-close" id="viewer-close" aria-label="Fechar">
+    <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Close"/></svg>
+  </button>
+  <img id="viewer-img" alt="">
+  <p id="viewer-cap"></p>
+</dialog>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+{
+  "version": "3.1.0",
+  "pages": [
+    {
+      "kind": "changed",
+      "icon": "RocketLaunch",
+      "title": {
+        "en": "Updates you cannot miss",
+        "pt-BR": "Atualizações que você não perde",
+        "es": "Actualizaciones que no te pierdes",
+        "fr": "Des mises à jour impossibles à rater",
+        "de": "Updates, die du nicht verpasst",
+        "it": "Aggiornamenti che non ti sfuggono",
+        "ru": "Обновления, которые не пропустить"
+      },
+      "body": {
+        "en": "From now on a new version shows up in the middle of the screen as soon as it is out: Kord looks when it starts, when you come back to it and every 15 minutes while it is open, with one tiny request. Tap Update now and it downloads, installs and closes; a notification then opens the new version with one tap.",
+        "pt-BR": "A partir de agora, uma versão nova aparece no meio da tela assim que sai: o Kord confere ao abrir, quando você volta para ele e a cada 15 minutos enquanto está aberto, com um pedido minúsculo. Toque em Atualizar agora e ele baixa, instala e fecha; depois uma notificação abre a versão nova com um toque.",
+        "es": "A partir de ahora, una versión nueva aparece en el centro de la pantalla en cuanto sale: Kord mira al abrirse, al volver a él y cada 15 minutos mientras está abierto, con una petición mínima. Toca Actualizar ahora y descarga, instala y se cierra; luego una notificación abre la versión nueva con un toque.",
+        "fr": "Désormais, une nouvelle version apparaît au milieu de l'écran dès sa sortie : Kord vérifie à l'ouverture, quand vous y revenez et toutes les 15 minutes tant qu'il est ouvert, avec une toute petite requête. Touchez Mettre à jour et il télécharge, installe et se ferme ; une notification ouvre ensuite la nouvelle version d'un geste.",
+        "de": "Ab jetzt erscheint eine neue Version mitten auf dem Bildschirm, sobald sie da ist: Kord schaut beim Start, wenn du zurückkommst und alle 15 Minuten, solange es offen ist, mit einer winzigen Anfrage. Tippe auf Jetzt aktualisieren: Es lädt, installiert und schließt sich; danach öffnet eine Benachrichtigung die neue Version mit einem Tipp.",
+        "it": "D'ora in poi una nuova versione compare al centro dello schermo appena esce: Kord controlla all'avvio, quando ci torni e ogni 15 minuti mentre è aperto, con una richiesta minuscola. Tocca Aggiorna ora e scarica, installa e si chiude; poi una notifica apre la nuova versione con un tocco.",
+        "ru": "Теперь новая версия появляется посреди экрана, как только выходит: Kord проверяет при запуске, когда вы к нему возвращаетесь, и каждые 15 минут, пока он открыт, одним крошечным запросом. Нажмите «Обновить сейчас» — он скачает, установит и закроется, а уведомление откроет новую версию одним касанием."
+      }
+    },
+    {
+      "kind": "fixed",
+      "icon": "Lyrics",
+      "title": {
+        "en": "The lyrics' note fills the pauses",
+        "pt-BR": "A nota da letra preenche as pausas",
+        "es": "La nota de la letra llena las pausas",
+        "fr": "La note des paroles remplit les pauses",
+        "de": "Die Note der Lyrics füllt die Pausen",
+        "it": "La nota del testo riempie le pause",
+        "ru": "Нота в тексте заполняет паузы"
+      },
+      "body": {
+        "en": "In dynamic lyrics the words gather into a note only when nobody sings: the intro, instrumental breaks and the end of the song now get it too. It no longer stays stuck over lines being sung, and backing vocals at the start or end of a part show as words.",
+        "pt-BR": "Na letra dinâmica, as palavras viram uma nota só quando ninguém canta: a introdução, as pausas instrumentais e o fim da música agora também ganham a nota. Ela não fica mais presa sobre linhas sendo cantadas, e os vocais de apoio no começo ou no fim de uma parte aparecem como palavras.",
+        "es": "En la letra dinámica, las palabras forman una nota solo cuando nadie canta: la intro, las pausas instrumentales y el final de la canción ahora también la tienen. Ya no se queda atascada sobre líneas que se cantan, y los coros al inicio o al final de una parte se muestran como palabras.",
+        "fr": "Dans les paroles dynamiques, les mots ne forment une note que quand personne ne chante : l'intro, les pauses instrumentales et la fin du morceau l'ont aussi maintenant. Elle ne reste plus bloquée sur des lignes chantées, et les chœurs au début ou à la fin d'une partie s'affichent en mots.",
+        "de": "In den dynamischen Lyrics sammeln sich die Wörter nur zu einer Note, wenn niemand singt: Intro, Instrumentalpausen und das Ende des Songs bekommen sie jetzt auch. Sie bleibt nicht mehr über gesungenen Zeilen hängen, und Backgroundgesang am Anfang oder Ende eines Teils erscheint als Wörter.",
+        "it": "Nel testo dinamico le parole formano una nota solo quando nessuno canta: anche l'intro, le pause strumentali e la fine del brano ora ce l'hanno. Non resta più bloccata sopra le righe cantate, e i cori all'inizio o alla fine di una parte compaiono come parole.",
+        "ru": "В динамическом тексте слова собираются в ноту, только когда никто не поёт: теперь это и вступление, и инструментальные паузы, и конец песни. Нота больше не застревает поверх поющихся строк, а бэк-вокал в начале или конце части показывается словами."
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "DragHandle",
+      "title": {
+        "en": "An easier dock handle",
+        "pt-BR": "Puxador do dock mais fácil",
+        "es": "Un tirador del dock más fácil",
+        "fr": "Une poignée du dock plus facile",
+        "de": "Ein leichterer Dock-Griff",
+        "it": "Una maniglia del dock più comoda",
+        "ru": "Ручка дока удобнее"
+      },
+      "body": {
+        "en": "With the dock minimised, the strip at the bottom that brings it back is twice as tall, so a pull or a tap finds it at once.",
+        "pt-BR": "Com o dock minimizado, a faixa embaixo que traz ele de volta ficou duas vezes mais alta, então um puxão ou um toque acerta na hora.",
+        "es": "Con el dock minimizado, la franja de abajo que lo trae de vuelta es el doble de alta, así que un tirón o un toque la encuentra enseguida.",
+        "fr": "Dock réduit, la bande en bas qui le fait revenir est deux fois plus haute : un glissement ou un toucher la trouve tout de suite.",
+        "de": "Bei minimiertem Dock ist der Streifen unten, der es zurückholt, doppelt so hoch: Ein Ziehen oder Tippen trifft sofort.",
+        "it": "Con il dock ridotto, la striscia in basso che lo riporta è alta il doppio, così un trascinamento o un tocco la trova subito.",
+        "ru": "Когда док свёрнут, полоса внизу, которая возвращает его, стала вдвое выше: потянуть или коснуться теперь легко."
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "Speed",
+      "title": {
+        "en": "Smoother song changes",
+        "pt-BR": "Troca de música mais suave",
+        "es": "Cambios de canción más fluidos",
+        "fr": "Changements de morceau plus fluides",
+        "de": "Flüssigere Songwechsel",
+        "it": "Cambi di brano più fluidi",
+        "ru": "Плавнее смена песен"
+      },
+      "body": {
+        "en": "The lyrics of a song are now prepared in the background, and the next song's ahead of time, so changing songs no longer holds up the screen.",
+        "pt-BR": "A letra de cada música agora é preparada em segundo plano, e a da próxima com antecedência, então trocar de música não trava mais a tela.",
+        "es": "La letra de cada canción ahora se prepara en segundo plano, y la de la siguiente por adelantado, así que cambiar de canción ya no frena la pantalla.",
+        "fr": "Les paroles de chaque morceau sont maintenant préparées en arrière-plan, et celles du suivant à l'avance : changer de morceau ne fige plus l'écran.",
+        "de": "Die Lyrics eines Songs werden jetzt im Hintergrund vorbereitet, die des nächsten schon vorab: Ein Songwechsel hält den Bildschirm nicht mehr auf.",
+        "it": "Il testo di ogni brano ora viene preparato in background, e quello del successivo in anticipo, così cambiare brano non blocca più lo schermo.",
+        "ru": "Текст песни теперь готовится в фоне, а следующей — заранее, поэтому смена песни больше не подтормаживает экран."
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "Storage",
+      "title": {
+        "en": "Lighter app, lighter storage",
+        "pt-BR": "App mais leve, armazenamento também",
+        "es": "App más ligera, y su almacenamiento",
+        "fr": "Une app plus légère, et son stockage",
+        "de": "Leichtere App, weniger Speicher",
+        "it": "App più leggera, anche nello spazio",
+        "ru": "Легче приложение и его данные"
+      },
+      "body": {
+        "en": "The download is smaller: Kord's sounds are compressed (they sound the same) and only its seven languages are packed. On the phone, saved lyrics are kept once instead of twice, song loudness maps have a limit, and files left over by an interrupted analysis are cleared.",
+        "pt-BR": "O download ficou menor: os sons do Kord foram comprimidos (soam iguais) e só os sete idiomas dele vão no app. No celular, as letras salvas ficam guardadas uma vez em vez de duas, os mapas de volume das músicas têm limite e os arquivos que sobravam de uma análise interrompida são apagados.",
+        "es": "La descarga es más pequeña: los sonidos de Kord están comprimidos (suenan igual) y solo van sus siete idiomas. En el teléfono, las letras guardadas se conservan una vez en lugar de dos, los mapas de volumen de las canciones tienen un límite y se borran los archivos que dejaba un análisis interrumpido.",
+        "fr": "Le téléchargement est plus léger : les sons de Kord sont compressés (même rendu) et seules ses sept langues sont incluses. Sur le téléphone, les paroles enregistrées sont gardées une fois au lieu de deux, les cartes de volume des morceaux ont une limite et les fichiers laissés par une analyse interrompue sont effacés.",
+        "de": "Der Download ist kleiner: Kords Sounds sind komprimiert (klingen gleich) und nur seine sieben Sprachen sind dabei. Auf dem Handy werden gespeicherte Lyrics einmal statt doppelt abgelegt, die Lautstärkekarten der Songs haben ein Limit und Reste einer abgebrochenen Analyse werden gelöscht.",
+        "it": "Il download è più piccolo: i suoni di Kord sono compressi (suonano uguali) e ci sono solo le sue sette lingue. Sul telefono i testi salvati sono conservati una volta invece di due, le mappe del volume dei brani hanno un limite e i file lasciati da un'analisi interrotta vengono eliminati.",
+        "ru": "Загрузка стала меньше: звуки Kord сжаты (звучат так же), а внутри только его семь языков. На телефоне сохранённые тексты хранятся один раз вместо двух, у карт громкости песен есть предел, а файлы, оставшиеся от прерванного анализа, удаляются."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1305 @@
+{
+  "version": "3.1.1",
+  "pages": [
+    {
+      "kind": "changed",
+      "icon": "RocketLaunch",
+      "title": {
+        "en": "Always the newest version",
+        "pt-BR": "Sempre a versão mais recente",
+        "es": "Siempre la versión más reciente",
+        "fr": "Toujours la version la plus récente",
+        "de": "Immer die neueste Version",
+        "it": "Sempre la versione più recente",
+        "ru": "Всегда самая новая версия"
+      },
+      "body": {
+        "en": "Kord now offers the newest version, not just the next one, and looks again each time you open the update screen. Until you update, a card at the top of Settings and a dot on the dock keep it in view.",
+        "pt-BR": "Agora o Kord oferece a versão mais recente, não só a próxima, e confere de novo toda vez que você abre a tela de atualização. Até você atualizar, um card no topo das Configurações e um ponto no dock deixam isso à vista.",
+        "es": "Ahora Kord ofrece la versión más reciente, no solo la siguiente, y vuelve a mirar cada vez que abres la pantalla de actualización. Hasta que actualices, una tarjeta arriba en Ajustes y un punto en el dock lo mantienen a la vista.",
+        "fr": "Kord propose désormais la version la plus récente, pas seulement la suivante, et vérifie à nouveau chaque fois que vous ouvrez l'écran de mise à jour. Tant que vous n'avez pas mis à jour, une carte en haut des Réglages et un point sur le dock la gardent en vue.",
+        "de": "Kord bietet jetzt die neueste Version an, nicht nur die nächste, und schaut jedes Mal neu nach, wenn du den Update-Bildschirm öffnest. Bis du aktualisierst, halten eine Karte oben in den Einstellungen und ein Punkt im Dock es im Blick.",
+        "it": "Ora Kord propone la versione più recente, non solo la successiva, e ricontrolla ogni volta che apri la schermata di aggiornamento. Finché non aggiorni, una scheda in cima alle Impostazioni e un punto sul dock la tengono in vista.",
+        "ru": "Теперь Kord предлагает самую новую версию, а не только следующую, и проверяет заново каждый раз, когда вы открываете экран обновления. Пока вы не обновитесь, карточка вверху настроек и точка на доке напоминают об этом."
+      },
+      "visual": {
+        "kind": "flow",
+        "items": [
+          {
+            "icon": "Refresh",
+            "label": {
+              "en": "Checks when you open it",
+              "pt-BR": "Confere ao abrir",
+              "es": "Mira al abrirla",
+              "fr": "Vérifie à l'ouverture",
+              "de": "Prüft beim Öffnen",
+              "it": "Controlla all'apertura",
+              "ru": "Проверяет при открытии"
+            }
+          },
+          {
+            "icon": "RocketLaunch",
+            "label": {
+              "en": "Newest version",
+              "pt-BR": "Versão mais recente",
+              "es": "Versión más reciente",
+              "fr": "Version la plus récente",
+              "de": "Neueste Version",
+              "it": "Versione più recente",
+              "ru": "Новейшая версия"
+            },
+            "accent": true
+          },
+          {
+            "icon": "Settings",
+            "label": {
+              "en": "Card in Settings",
+              "pt-BR": "Card nas Configurações",
+              "es": "Tarjeta en Ajustes",
+              "fr": "Carte dans Réglages",
+              "de": "Karte in Einstellungen",
+              "it": "Scheda nelle Impostazioni",
+              "ru": "Карточка в настройках"
+            }
+          },
+          {
+            "icon": "Download",
+            "label": {
+              "en": "One tap to update",
+              "pt-BR": "Um toque para atualizar",
+              "es": "Un toque para actualizar",
+              "fr": "Un geste pour mettre à jour",
+              "de": "Ein Tipp zum Update",
+              "it": "Un tocco per aggiornare",
+              "ru": "В одно касание"
+            }
+          }
+        ]
+      },
+      "demo": {
+        "durationMs": 5600,
+        "parts": [
+          {
+            "id": "head",
+            "kind": "text",
+            "x": 0.07,
+            "y": 0.085,
+            "w": 0.7,
+            "h": 0.045,
+            "text": {
+              "en": "Settings",
+              "pt-BR": "Configurações",
+              "es": "Ajustes",
+              "fr": "Réglages",
+              "de": "Einstellungen",
+              "it": "Impostazioni",
+              "ru": "Настройки"
+            }
+          },
+          {
+            "id": "card",
+            "kind": "card",
+            "style": "update",
+            "x": 0.05,
+            "y": 0.155,
+            "w": 0.9,
+            "h": 0.1,
+            "icon": "RocketLaunch",
+            "text": {
+              "en": "Kord 3.1.1",
+              "pt-BR": "Kord 3.1.1",
+              "es": "Kord 3.1.1",
+              "fr": "Kord 3.1.1",
+              "de": "Kord 3.1.1",
+              "it": "Kord 3.1.1",
+              "ru": "Kord 3.1.1"
+            },
+            "title": {
+              "en": "Update to 3.1.1",
+              "pt-BR": "Atualizar para 3.1.1",
+              "es": "Actualizar a 3.1.1",
+              "fr": "Passer à 3.1.1",
+              "de": "Auf 3.1.1 aktualisieren",
+              "it": "Aggiorna a 3.1.1",
+              "ru": "Обновить до 3.1.1"
+            },
+            "sub": {
+              "en": "Latest version · you have 3.1.0",
+              "pt-BR": "Mais recente · você tem a 3.1.0",
+              "es": "Versión más reciente · tienes la 3.1.0",
+              "fr": "Plus récente · vous avez 3.1.0",
+              "de": "Neueste Version · du hast 3.1.0",
+              "it": "Ultima versione · hai la 3.1.0",
+              "ru": "Новейшая версия · у вас 3.1.0"
+            },
+            "items": [
+              {
+                "en": "Update",
+                "pt-BR": "Atualizar",
+                "es": "Actualizar",
+                "fr": "Mettre à jour",
+                "de": "Updaten",
+                "it": "Aggiorna",
+                "ru": "Обновить"
+              }
+            ]
+          },
+          {
+            "id": "rows",
+            "kind": "lines",
+            "style": "list",
+            "x": 0.05,
+            "y": 0.29,
+            "w": 0.9,
+            "h": 0.25,
+            "items": [
+              {
+                "en": "What's new",
+                "pt-BR": "Novidades",
+                "es": "Novedades",
+                "fr": "Nouveautés",
+                "de": "Neuigkeiten",
+                "it": "Novità",
+                "ru": "Что нового"
+              },
+              {
+                "en": "Language",
+                "pt-BR": "Idioma",
+                "es": "Idioma",
+                "fr": "Langue",
+                "de": "Sprache",
+                "it": "Lingua",
+                "ru": "Язык"
+              },
+              {
+                "en": "About",
+                "pt-BR": "Sobre",
+                "es": "Acerca de",
+                "fr": "À propos",
+                "de": "Über",
+                "it": "Info",
+                "ru": "О приложении"
+              }
+            ],
+            "icons": [
+              "Celebration",
+              "Language",
+              "Info"
+            ]
+          },
+          {
+            "id": "dock",
+            "kind": "bar",
+            "style": "nav",
+            "x": 0.07,
+            "y": 0.865,
+            "w": 0.86,
+            "h": 0.075,
+            "icons": [
+              "Home",
+              "LibraryMusic",
+              "Search",
+              "MoreHoriz"
+            ],
+            "value": 3,
+            "badge": 3
+          },
+          {
+            "id": "ask",
+            "kind": "card",
+            "style": "dialog",
+            "x": 0.08,
+            "y": 0.3,
+            "w": 0.84,
+            "h": 0.3,
+            "hidden": true,
+            "title": {
+              "en": "Kord 3.1.1 is ready",
+              "pt-BR": "O Kord 3.1.1 está pronto",
+              "es": "Kord 3.1.1 está listo",
+              "fr": "Kord 3.1.1 est prêt",
+              "de": "Kord 3.1.1 ist bereit",
+              "it": "Kord 3.1.1 è pronto",
+              "ru": "Kord 3.1.1 готов"
+            },
+            "sub": {
+              "en": "Latest version · you have 3.1.0",
+              "pt-BR": "Mais recente · você tem a 3.1.0",
+              "es": "Versión más reciente · tienes la 3.1.0",
+              "fr": "Plus récente · vous avez 3.1.0",
+              "de": "Neueste Version · du hast 3.1.0",
+              "it": "Ultima versione · hai la 3.1.0",
+              "ru": "Новейшая версия · у вас 3.1.0"
+            },
+            "icons": [
+              "RocketLaunch"
+            ],
+            "items": [
+              {
+                "en": "Later",
+                "pt-BR": "Depois",
+                "es": "Más tarde",
+                "fr": "Plus tard",
+                "de": "Später",
+                "it": "Più tardi",
+                "ru": "Позже"
+              },
+              {
+                "en": "Update now",
+                "pt-BR": "Atualizar agora",
+                "es": "Actualizar ahora",
+                "fr": "Mettre à jour",
+                "de": "Jetzt aktualisieren",
+                "it": "Aggiorna ora",
+                "ru": "Обновить сейчас"
+              }
+            ]
+          },
+          {
+            "id": "busy",
+            "kind": "card",
+            "style": "dialog",
+            "enter": "fade",
+            "x": 0.08,
+            "y": 0.3,
+            "w": 0.84,
+            "h": 0.3,
+            "hidden": true,
+            "title": {
+              "en": "Kord 3.1.1",
+              "pt-BR": "Kord 3.1.1",
+              "es": "Kord 3.1.1",
+              "fr": "Kord 3.1.1",
+              "de": "Kord 3.1.1",
+              "it": "Kord 3.1.1",
+              "ru": "Kord 3.1.1"
+            },
+            "sub": {
+              "en": "Downloading…",
+              "pt-BR": "Baixando…",
+              "es": "Descargando…",
+              "fr": "Téléchargement…",
+              "de": "Wird geladen…",
+              "it": "Download in corso…",
+              "ru": "Загрузка…"
+            },
+            "icons": [
+              "Download"
+            ]
+          },
+          {
+            "id": "bar",
+            "kind": "bar",
+            "style": "progress",
+            "x": 0.16,
+            "y": 0.537,
+            "w": 0.68,
+            "h": 0.014,
+            "hidden": true
+          }
+        ],
+        "steps": [
+          {
+            "at": 300,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1.9,
+            "ms": 800
+          },
+          {
+            "at": 1200,
+            "do": "tap",
+            "x": 0.83,
+            "y": 0.205
+          },
+          {
+            "at": 1300,
+            "do": "pulse",
+            "id": "card"
+          },
+          {
+            "at": 1500,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1,
+            "ms": 700
+          },
+          {
+            "at": 1600,
+            "do": "show",
+            "id": "ask"
+          },
+          {
+            "at": 2700,
+            "do": "tap",
+            "x": 0.68,
+            "y": 0.545
+          },
+          {
+            "at": 2850,
+            "do": "hide",
+            "id": "ask"
+          },
+          {
+            "at": 2850,
+            "do": "show",
+            "id": "busy"
+          },
+          {
+            "at": 2850,
+            "do": "show",
+            "id": "bar"
+          },
+          {
+            "at": 2900,
+            "do": "set",
+            "id": "bar",
+            "value": 1,
+            "ms": 1700
+          },
+          {
+            "at": 4900,
+            "do": "hide",
+            "id": "busy"
+          },
+          {
+            "at": 4900,
+            "do": "hide",
+            "id": "bar"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "fixed",
+      "icon": "Lyrics",
+      "title": {
+        "en": "Lyrics that keep up with every jump",
+        "pt-BR": "Letras que acompanham cada salto",
+        "es": "Letras que siguen cada salto",
+        "fr": "Des paroles qui suivent chaque saut",
+        "de": "Lyrics, die jedem Sprung folgen",
+        "it": "Testi che seguono ogni salto",
+        "ru": "Текст успевает за каждым переходом"
+      },
+      "body": {
+        "en": "Dynamic lyrics stay exact when you seek, drag the timeline, pause or change the speed: the line you land on lights up at once, with no catching up.",
+        "pt-BR": "A letra dinâmica continua exata quando você avança, arrasta a linha do tempo, pausa ou muda a velocidade: a linha onde você cai acende na hora, sem ficar correndo atrás.",
+        "es": "La letra dinámica sigue exacta cuando adelantas, arrastras la línea de tiempo, pausas o cambias la velocidad: la línea en la que caes se ilumina al instante, sin ir a la zaga.",
+        "fr": "Les paroles dynamiques restent exactes quand vous avancez, faites glisser la barre de lecture, mettez en pause ou changez la vitesse : la ligne où vous arrivez s'allume aussitôt, sans rattrapage.",
+        "de": "Dynamische Lyrics bleiben genau, wenn du springst, die Zeitleiste ziehst, pausierst oder das Tempo änderst: Die Zeile, bei der du landest, leuchtet sofort auf, ohne Nachholen.",
+        "it": "Il testo dinamico resta preciso quando salti, trascini la barra, metti in pausa o cambi velocità: la riga su cui arrivi si accende subito, senza rincorrere.",
+        "ru": "Динамический текст остаётся точным, когда вы перематываете, тянете шкалу, ставите паузу или меняете скорость: нужная строка загорается сразу, без догоняния."
+      },
+      "demo": {
+        "durationMs": 5200,
+        "parts": [
+          {
+            "id": "cover",
+            "kind": "cover",
+            "x": 0.22,
+            "y": 0.09,
+            "w": 0.56,
+            "h": 0.25
+          },
+          {
+            "id": "song",
+            "kind": "text",
+            "x": 0.08,
+            "y": 0.365,
+            "w": 0.84,
+            "h": 0.04,
+            "text": {
+              "en": "Paper Moon Avenue"
+            }
+          },
+          {
+            "id": "lyrics",
+            "kind": "lines",
+            "style": "lyrics",
+            "x": 0.08,
+            "y": 0.43,
+            "w": 0.84,
+            "h": 0.27,
+            "items": [
+              {
+                "en": "Streetlights hum a quiet tune"
+              },
+              {
+                "en": "We trace the map back home"
+              },
+              {
+                "en": "Every window holds a moon"
+              },
+              {
+                "en": "And none of us alone"
+              },
+              {
+                "en": "Turn the radio up again"
+              },
+              {
+                "en": "Let the city sing along"
+              }
+            ]
+          },
+          {
+            "id": "seek",
+            "kind": "bar",
+            "style": "slider",
+            "x": 0.08,
+            "y": 0.74,
+            "w": 0.84,
+            "h": 0.03,
+            "value": 0.22,
+            "items": [
+              {
+                "en": "0:47"
+              },
+              {
+                "en": "3:31"
+              }
+            ]
+          },
+          {
+            "id": "prev",
+            "kind": "icon",
+            "x": 0.2,
+            "y": 0.815,
+            "w": 0.12,
+            "h": 0.06,
+            "icon": "SkipPrevious"
+          },
+          {
+            "id": "play",
+            "kind": "icon",
+            "x": 0.42,
+            "y": 0.81,
+            "w": 0.16,
+            "h": 0.07,
+            "icon": "Pause",
+            "accent": true
+          },
+          {
+            "id": "next",
+            "kind": "icon",
+            "x": 0.68,
+            "y": 0.815,
+            "w": 0.12,
+            "h": 0.06,
+            "icon": "SkipNext"
+          }
+        ],
+        "steps": [
+          {
+            "at": 200,
+            "do": "set",
+            "id": "lyrics",
+            "value": 1,
+            "ms": 400
+          },
+          {
+            "at": 900,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.6,
+            "zoom": 1.6,
+            "ms": 700
+          },
+          {
+            "at": 1500,
+            "do": "swipe",
+            "x": 0.265,
+            "y": 0.755,
+            "toX": 0.718,
+            "toY": 0.755,
+            "ms": 700
+          },
+          {
+            "at": 1500,
+            "do": "set",
+            "id": "seek",
+            "value": 0.76,
+            "ms": 700
+          },
+          {
+            "at": 2250,
+            "do": "set",
+            "id": "lyrics",
+            "value": 4,
+            "ms": 300
+          },
+          {
+            "at": 3500,
+            "do": "set",
+            "id": "lyrics",
+            "value": 5,
+            "ms": 400
+          },
+          {
+            "at": 3900,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1,
+            "ms": 700
+          }
+        ]
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "Timer",
+      "title": {
+        "en": "Syncing lyrics, made clear",
+        "pt-BR": "Sincronizar letras ficou claro",
+        "es": "Sincronizar letras, más claro",
+        "fr": "Synchroniser les paroles, en clair",
+        "de": "Lyrics synchronisieren, ganz klar",
+        "it": "Sincronizzare i testi, più chiaro",
+        "ru": "Синхронизация текста — наглядно"
+      },
+      "body": {
+        "en": "The sync panel shows the next line with a countdown, and a timeline of where the lines fall now and fell before. Tap as you hear a few lines: the taps are averaged and it says how well they agree. Hear it again and Undo are one tap away.",
+        "pt-BR": "O painel de sincronização mostra a próxima linha com uma contagem regressiva e uma linha do tempo de onde as linhas caem agora e caíam antes. Toque ao ouvir algumas linhas: os toques viram uma média e ele diz o quanto eles concordam. Ouvir de novo e Desfazer estão a um toque.",
+        "es": "El panel de sincronización muestra la siguiente línea con una cuenta atrás y una línea de tiempo de dónde caen las líneas ahora y dónde caían antes. Toca al oír unas cuantas líneas: los toques se promedian y te dice cuánto coinciden. Escuchar otra vez y Deshacer están a un toque.",
+        "fr": "Le panneau de synchronisation affiche la ligne suivante avec un compte à rebours, et une frise montrant où tombent les lignes maintenant et où elles tombaient avant. Touchez en entendant quelques lignes : les touchers sont moyennés et il indique à quel point ils concordent. Réécouter et Annuler sont à portée de doigt.",
+        "de": "Das Sync-Fenster zeigt die nächste Zeile mit Countdown und eine Zeitleiste, wo die Zeilen jetzt liegen und vorher lagen. Tippe bei ein paar Zeilen mit: Die Tipps werden gemittelt und es zeigt, wie gut sie übereinstimmen. Nochmal hören und Rückgängig sind einen Tipp entfernt.",
+        "it": "Il pannello di sincronizzazione mostra la riga successiva con un conto alla rovescia e una linea del tempo di dove cadono le righe ora e dove cadevano prima. Tocca mentre ascolti qualche riga: i tocchi vengono mediati e ti dice quanto concordano. Riascolta e Annulla sono a un tocco.",
+        "ru": "Панель синхронизации показывает следующую строку с обратным отсчётом и шкалу, где строки стоят сейчас и где стояли раньше. Нажимайте, слушая несколько строк: нажатия усредняются, и видно, насколько они совпадают. «Послушать снова» и «Отменить» — в одно касание."
+      },
+      "visual": {
+        "kind": "steps",
+        "items": [
+          {
+            "icon": "Audiotrack",
+            "label": {
+              "en": "Listen",
+              "pt-BR": "Ouça",
+              "es": "Escucha",
+              "fr": "Écoutez",
+              "de": "Hören",
+              "it": "Ascolta",
+              "ru": "Слушайте"
+            }
+          },
+          {
+            "icon": "TouchApp",
+            "label": {
+              "en": "Tap each line",
+              "pt-BR": "Toque cada linha",
+              "es": "Toca cada línea",
+              "fr": "Touchez chaque ligne",
+              "de": "Jede Zeile tippen",
+              "it": "Tocca ogni riga",
+              "ru": "Нажимайте на строки"
+            },
+            "accent": true
+          },
+          {
+            "icon": "Check",
+            "label": {
+              "en": "Save",
+              "pt-BR": "Salve",
+              "es": "Guarda",
+              "fr": "Enregistrez",
+              "de": "Speichern",
+              "it": "Salva",
+              "ru": "Сохраните"
+            }
+          }
+        ]
+      },
+      "demo": {
+        "durationMs": 5400,
+        "parts": [
+          {
+            "id": "lyrics",
+            "kind": "lines",
+            "style": "lyrics",
+            "x": 0.08,
+            "y": 0.1,
+            "w": 0.84,
+            "h": 0.22,
+            "value": 1,
+            "items": [
+              {
+                "en": "Streetlights hum a quiet tune"
+              },
+              {
+                "en": "We trace the map back home"
+              },
+              {
+                "en": "Every window holds a moon"
+              },
+              {
+                "en": "And none of us alone"
+              },
+              {
+                "en": "Turn the radio up again"
+              },
+              {
+                "en": "Let the city sing along"
+              }
+            ]
+          },
+          {
+            "id": "sheet",
+            "kind": "card",
+            "style": "sheet",
+            "x": 0,
+            "y": 0.36,
+            "w": 1,
+            "h": 0.64,
+            "title": {
+              "en": "Lyrics sync",
+              "pt-BR": "Sincronizar letra",
+              "es": "Sincronizar letra",
+              "fr": "Synchro des paroles",
+              "de": "Lyrics-Sync",
+              "it": "Sincronizza testo",
+              "ru": "Синхронизация"
+            }
+          },
+          {
+            "id": "next",
+            "kind": "text",
+            "x": 0.08,
+            "y": 0.445,
+            "w": 0.84,
+            "h": 0.032,
+            "text": {
+              "en": "Next line in 1.2 s",
+              "pt-BR": "Próxima linha em 1,2 s",
+              "es": "Siguiente línea en 1,2 s",
+              "fr": "Ligne suivante dans 1,2 s",
+              "de": "Nächste Zeile in 1,2 s",
+              "it": "Prossima riga tra 1,2 s",
+              "ru": "Следующая строка через 1,2 с"
+            },
+            "accent": true
+          },
+          {
+            "id": "line",
+            "kind": "text",
+            "x": 0.08,
+            "y": 0.485,
+            "w": 0.84,
+            "h": 0.03,
+            "text": {
+              "en": "We trace the map back home"
+            }
+          },
+          {
+            "id": "tl",
+            "kind": "bar",
+            "style": "timeline",
+            "x": 0.06,
+            "y": 0.535,
+            "w": 0.88,
+            "h": 0.075
+          },
+          {
+            "id": "replay",
+            "kind": "chip",
+            "x": 0.06,
+            "y": 0.64,
+            "w": 0.43,
+            "h": 0.05,
+            "icon": "Replay",
+            "text": {
+              "en": "Hear it again",
+              "pt-BR": "Ouvir de novo",
+              "es": "Otra vez",
+              "fr": "Réécouter",
+              "de": "Nochmal hören",
+              "it": "Riascolta",
+              "ru": "Ещё раз"
+            }
+          },
+          {
+            "id": "undo",
+            "kind": "chip",
+            "x": 0.51,
+            "y": 0.64,
+            "w": 0.43,
+            "h": 0.05,
+            "icon": "Undo",
+            "text": {
+              "en": "Undo",
+              "pt-BR": "Desfazer",
+              "es": "Deshacer",
+              "fr": "Annuler",
+              "de": "Rückgängig",
+              "it": "Annulla",
+              "ru": "Отменить"
+            }
+          },
+          {
+            "id": "tap",
+            "kind": "chip",
+            "style": "button",
+            "x": 0.2,
+            "y": 0.715,
+            "w": 0.6,
+            "h": 0.065,
+            "icon": "TouchApp",
+            "text": {
+              "en": "Tap",
+              "pt-BR": "Toque",
+              "es": "Toca",
+              "fr": "Touchez",
+              "de": "Tippen",
+              "it": "Tocca",
+              "ru": "Нажать"
+            }
+          },
+          {
+            "id": "agree",
+            "kind": "text",
+            "x": 0.08,
+            "y": 0.8,
+            "w": 0.84,
+            "h": 0.028,
+            "text": {
+              "en": "3 taps · they agree within 40 ms",
+              "pt-BR": "3 toques · concordam em até 40 ms",
+              "es": "3 toques · coinciden en 40 ms",
+              "fr": "3 touchers · à 40 ms près",
+              "de": "3 Tipps · bis auf 40 ms einig",
+              "it": "3 tocchi · concordano entro 40 ms",
+              "ru": "3 нажатия · расхождение до 40 мс"
+            },
+            "accent": true,
+            "hidden": true
+          },
+          {
+            "id": "save",
+            "kind": "chip",
+            "x": 0.2,
+            "y": 0.865,
+            "w": 0.6,
+            "h": 0.055,
+            "text": {
+              "en": "Save and apply",
+              "pt-BR": "Salvar e aplicar",
+              "es": "Guardar y aplicar",
+              "fr": "Enregistrer et appliquer",
+              "de": "Speichern und anwenden",
+              "it": "Salva e applica",
+              "ru": "Сохранить и применить"
+            },
+            "accent": true
+          }
+        ],
+        "steps": [
+          {
+            "at": 400,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.6,
+            "zoom": 1.7,
+            "ms": 700
+          },
+          {
+            "at": 1100,
+            "do": "tap",
+            "x": 0.5,
+            "y": 0.748
+          },
+          {
+            "at": 1100,
+            "do": "pulse",
+            "id": "tap"
+          },
+          {
+            "at": 1150,
+            "do": "set",
+            "id": "tl",
+            "value": 0.25,
+            "ms": 350
+          },
+          {
+            "at": 1700,
+            "do": "tap",
+            "x": 0.5,
+            "y": 0.748
+          },
+          {
+            "at": 1700,
+            "do": "pulse",
+            "id": "tap"
+          },
+          {
+            "at": 1750,
+            "do": "set",
+            "id": "tl",
+            "value": 0.45,
+            "ms": 350
+          },
+          {
+            "at": 2300,
+            "do": "tap",
+            "x": 0.5,
+            "y": 0.748
+          },
+          {
+            "at": 2300,
+            "do": "pulse",
+            "id": "tap"
+          },
+          {
+            "at": 2350,
+            "do": "set",
+            "id": "tl",
+            "value": 0.5,
+            "ms": 350
+          },
+          {
+            "at": 2450,
+            "do": "show",
+            "id": "agree"
+          },
+          {
+            "at": 3100,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1,
+            "ms": 700
+          },
+          {
+            "at": 3700,
+            "do": "tap",
+            "x": 0.275,
+            "y": 0.665
+          },
+          {
+            "at": 3800,
+            "do": "set",
+            "id": "lyrics",
+            "value": 0,
+            "ms": 450
+          }
+        ]
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "Info",
+      "title": {
+        "en": "Important messages stay on screen",
+        "pt-BR": "Mensagens importantes ficam na tela",
+        "es": "Los mensajes importantes se quedan",
+        "fr": "Les messages importants restent à l'écran",
+        "de": "Wichtige Meldungen bleiben stehen",
+        "it": "I messaggi importanti restano a schermo",
+        "ru": "Важные сообщения не исчезают"
+      },
+      "body": {
+        "en": "Errors and results you need to act on now open in the middle of the screen, saying what happened and what to do, instead of a note that is gone in seconds. Quick confirmations stay small.",
+        "pt-BR": "Erros e resultados que pedem uma ação agora abrem no meio da tela, dizendo o que aconteceu e o que fazer, em vez de um aviso que some em segundos. Confirmações rápidas continuam pequenas.",
+        "es": "Los errores y resultados que piden que hagas algo ahora se abren en el centro de la pantalla, diciendo qué pasó y qué hacer, en lugar de un aviso que desaparece en segundos. Las confirmaciones rápidas siguen siendo pequeñas.",
+        "fr": "Les erreurs et résultats qui demandent une action s'ouvrent désormais au milieu de l'écran, avec ce qui s'est passé et quoi faire, au lieu d'une note qui disparaît en quelques secondes. Les confirmations rapides restent discrètes.",
+        "de": "Fehler und Ergebnisse, bei denen du handeln musst, öffnen sich jetzt mitten auf dem Bildschirm und sagen, was passiert ist und was zu tun ist, statt einer Notiz, die nach Sekunden weg ist. Kurze Bestätigungen bleiben klein.",
+        "it": "Errori e risultati su cui devi agire ora si aprono al centro dello schermo, dicendo cosa è successo e cosa fare, invece di un avviso che sparisce in pochi secondi. Le conferme rapide restano piccole.",
+        "ru": "Ошибки и результаты, на которые нужно ответить, теперь открываются посреди экрана: что случилось и что делать, — вместо подсказки, которая исчезает за секунды. Быстрые подтверждения остаются маленькими."
+      },
+      "demo": {
+        "durationMs": 5200,
+        "parts": [
+          {
+            "id": "head",
+            "kind": "text",
+            "x": 0.07,
+            "y": 0.085,
+            "w": 0.7,
+            "h": 0.045,
+            "text": {
+              "en": "Library",
+              "pt-BR": "Biblioteca",
+              "es": "Biblioteca",
+              "fr": "Bibliothèque",
+              "de": "Bibliothek",
+              "it": "Libreria",
+              "ru": "Медиатека"
+            }
+          },
+          {
+            "id": "rows",
+            "kind": "lines",
+            "style": "list",
+            "x": 0.05,
+            "y": 0.16,
+            "w": 0.9,
+            "h": 0.4,
+            "items": [
+              {
+                "en": "Late Night Tapes"
+              },
+              {
+                "en": "Paper Moon Avenue"
+              },
+              {
+                "en": "Northern Static"
+              },
+              {
+                "en": "Saltwater Radio"
+              }
+            ],
+            "icons": [
+              "Album",
+              "Album",
+              "Album",
+              "Album"
+            ]
+          },
+          {
+            "id": "dock",
+            "kind": "bar",
+            "style": "nav",
+            "x": 0.07,
+            "y": 0.865,
+            "w": 0.86,
+            "h": 0.075,
+            "icons": [
+              "Home",
+              "LibraryMusic",
+              "Search",
+              "MoreHoriz"
+            ],
+            "value": 1
+          },
+          {
+            "id": "toast",
+            "kind": "chip",
+            "style": "toast",
+            "x": 0.16,
+            "y": 0.75,
+            "w": 0.68,
+            "h": 0.055,
+            "icon": "Check",
+            "text": {
+              "en": "Added to the queue",
+              "pt-BR": "Adicionada à fila",
+              "es": "Añadida a la cola",
+              "fr": "Ajouté à la file",
+              "de": "Zur Warteschlange",
+              "it": "Aggiunto alla coda",
+              "ru": "Добавлено в очередь"
+            },
+            "hidden": true
+          },
+          {
+            "id": "notice",
+            "kind": "card",
+            "style": "dialog",
+            "x": 0.08,
+            "y": 0.27,
+            "w": 0.84,
+            "h": 0.33,
+            "hidden": true,
+            "accent": true,
+            "title": {
+              "en": "Folder not writable",
+              "pt-BR": "Pasta sem permissão de escrita",
+              "es": "Carpeta sin permiso de escritura",
+              "fr": "Dossier non modifiable",
+              "de": "Ordner nicht beschreibbar",
+              "it": "Cartella non scrivibile",
+              "ru": "Папка недоступна для записи"
+            },
+            "sub": {
+              "en": "Kord cannot save to this folder. Pick another one in Settings › Storage.",
+              "pt-BR": "O Kord não pode salvar aqui. Escolha outra pasta em Armazenamento.",
+              "es": "Kord no puede guardar en esta carpeta. Elige otra en Ajustes › Almacenamiento.",
+              "fr": "Kord ne peut pas enregistrer dans ce dossier. Choisissez-en un autre dans Réglages › Stockage.",
+              "de": "Kord kann in diesem Ordner nicht speichern. Wähle einen anderen unter Einstellungen › Speicher.",
+              "it": "Kord non può salvare in questa cartella. Scegline un'altra in Impostazioni › Archiviazione.",
+              "ru": "Kord не может сохранить сюда. Выберите другую папку в «Хранилище»."
+            },
+            "icons": [
+              "Warning"
+            ],
+            "items": [
+              {
+                "en": "Close",
+                "pt-BR": "Fechar",
+                "es": "Cerrar",
+                "fr": "Fermer",
+                "de": "Schließen",
+                "it": "Chiudi",
+                "ru": "Закрыть"
+              },
+              {
+                "en": "Open settings",
+                "pt-BR": "Abrir ajustes",
+                "es": "Abrir ajustes",
+                "fr": "Réglages",
+                "de": "Einstellungen",
+                "it": "Impostazioni",
+                "ru": "Настройки"
+              }
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "at": 500,
+            "do": "tap",
+            "x": 0.5,
+            "y": 0.26
+          },
+          {
+            "at": 700,
+            "do": "show",
+            "id": "toast"
+          },
+          {
+            "at": 1800,
+            "do": "hide",
+            "id": "toast"
+          },
+          {
+            "at": 2100,
+            "do": "show",
+            "id": "notice"
+          },
+          {
+            "at": 2200,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.45,
+            "zoom": 1.4,
+            "ms": 700
+          },
+          {
+            "at": 3700,
+            "do": "tap",
+            "x": 0.68,
+            "y": 0.545
+          },
+          {
+            "at": 4000,
+            "do": "hide",
+            "id": "notice"
+          },
+          {
+            "at": 4000,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1,
+            "ms": 600
+          }
+        ]
+      }
+    },
+    {
+      "kind": "new",
+      "icon": "Celebration",
+      "title": {
+        "en": "What's new, any time",
+        "pt-BR": "Novidades quando quiser",
+        "es": "Novedades cuando quieras",
+        "fr": "Les nouveautés, à tout moment",
+        "de": "Neuigkeiten jederzeit",
+        "it": "Novità quando vuoi",
+        "ru": "«Что нового» в любой момент"
+      },
+      "body": {
+        "en": "Settings › General has a new What's new entry: it opens the notes of the version you have, like these.",
+        "pt-BR": "Configurações › Geral ganhou a opção Novidades: ela abre as notas da versão que você tem, como estas.",
+        "es": "Ajustes › General tiene una nueva opción Novedades: abre las notas de la versión que tienes, como estas.",
+        "fr": "Réglages › Général a une nouvelle entrée Nouveautés : elle ouvre les notes de votre version, comme celles-ci.",
+        "de": "Einstellungen › Allgemein hat einen neuen Eintrag Neuigkeiten: Er öffnet die Notizen deiner Version, so wie diese.",
+        "it": "Impostazioni › Generale ha la nuova voce Novità: apre le note della versione che hai, come queste.",
+        "ru": "В «Настройки › Общие» появился пункт «Что нового»: он открывает заметки вашей версии, как эти."
+      },
+      "demo": {
+        "durationMs": 4800,
+        "parts": [
+          {
+            "id": "head",
+            "kind": "text",
+            "x": 0.07,
+            "y": 0.085,
+            "w": 0.7,
+            "h": 0.045,
+            "text": {
+              "en": "General",
+              "pt-BR": "Geral",
+              "es": "General",
+              "fr": "Général",
+              "de": "Allgemein",
+              "it": "Generale",
+              "ru": "Общие"
+            }
+          },
+          {
+            "id": "rows",
+            "kind": "lines",
+            "style": "list",
+            "x": 0.05,
+            "y": 0.16,
+            "w": 0.9,
+            "h": 0.3,
+            "accent": true,
+            "value": -1,
+            "items": [
+              {
+                "en": "What's new",
+                "pt-BR": "Novidades",
+                "es": "Novedades",
+                "fr": "Nouveautés",
+                "de": "Neuigkeiten",
+                "it": "Novità",
+                "ru": "Что нового"
+              },
+              {
+                "en": "Language",
+                "pt-BR": "Idioma",
+                "es": "Idioma",
+                "fr": "Langue",
+                "de": "Sprache",
+                "it": "Lingua",
+                "ru": "Язык"
+              },
+              {
+                "en": "About",
+                "pt-BR": "Sobre",
+                "es": "Acerca de",
+                "fr": "À propos",
+                "de": "Über",
+                "it": "Info",
+                "ru": "О приложении"
+              }
+            ],
+            "icons": [
+              "Celebration",
+              "Language",
+              "Info"
+            ]
+          },
+          {
+            "id": "dock",
+            "kind": "bar",
+            "style": "nav",
+            "x": 0.07,
+            "y": 0.865,
+            "w": 0.86,
+            "h": 0.075,
+            "icons": [
+              "Home",
+              "LibraryMusic",
+              "Search",
+              "MoreHoriz"
+            ],
+            "value": 3
+          },
+          {
+            "id": "notes",
+            "kind": "card",
+            "style": "sheet",
+            "enter": "up",
+            "x": 0,
+            "y": 0.47,
+            "w": 1,
+            "h": 0.53,
+            "hidden": true,
+            "title": {
+              "en": "What's new in 3.1.1",
+              "pt-BR": "Novidades da 3.1.1",
+              "es": "Novedades de 3.1.1",
+              "fr": "Nouveautés de 3.1.1",
+              "de": "Neu in 3.1.1",
+              "it": "Novità della 3.1.1",
+              "ru": "Что нового в 3.1.1"
+            },
+            "items": [
+              {
+                "en": "Always the newest version",
+                "pt-BR": "Sempre a mais recente",
+                "es": "Siempre la más reciente",
+                "fr": "Toujours la plus récente",
+                "de": "Immer die neueste Version",
+                "it": "Sempre la più recente",
+                "ru": "Всегда новейшая версия"
+              },
+              {
+                "en": "Lyrics that keep up",
+                "pt-BR": "Letras que acompanham",
+                "es": "Letras que siguen el ritmo",
+                "fr": "Des paroles qui suivent",
+                "de": "Lyrics, die mithalten",
+                "it": "Testi che stanno al passo",
+                "ru": "Текст без отставания"
+              },
+              {
+                "en": "Syncing lyrics, made clear",
+                "pt-BR": "Sincronizar letras ficou claro",
+                "es": "Sincronizar letras, más claro",
+                "fr": "Synchro des paroles plus claire",
+                "de": "Lyrics-Sync, ganz klar",
+                "it": "Sincronizzare i testi, più chiaro",
+                "ru": "Наглядная синхронизация"
+              },
+              {
+                "en": "Messages that stay",
+                "pt-BR": "Mensagens que ficam",
+                "es": "Mensajes que se quedan",
+                "fr": "Des messages qui restent",
+                "de": "Meldungen, die bleiben",
+                "it": "Messaggi che restano",
+                "ru": "Сообщения не исчезают"
+              }
+            ],
+            "icons": [
+              "RocketLaunch",
+              "Lyrics",
+              "Timer",
+              "Info"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "at": 300,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.22,
+            "zoom": 1.8,
+            "ms": 700
+          },
+          {
+            "at": 1000,
+            "do": "tap",
+            "x": 0.4,
+            "y": 0.21
+          },
+          {
+            "at": 1050,
+            "do": "set",
+            "id": "rows",
+            "value": 0,
+            "ms": 200
+          },
+          {
+            "at": 1400,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1,
+            "ms": 600
+          },
+          {
+            "at": 1500,
+            "do": "show",
+            "id": "notes"
+          }
+        ]
+      }
+    }
+  ]
+}

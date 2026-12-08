@@ -1,0 +1,227 @@
+{
+  "version": "3.0.0",
+  "pages": [
+    {
+      "kind": "new",
+      "icon": "Lyrics",
+      "title": {
+        "en": "Dynamic lyrics, right away",
+        "pt-BR": "Letra dinâmica na hora",
+        "es": "Letra dinámica al instante",
+        "fr": "Paroles dynamiques tout de suite",
+        "de": "Dynamischer Songtext sofort",
+        "it": "Testo dinamico subito",
+        "ru": "Динамический текст сразу"
+      },
+      "body": {
+        "en": "With \"always dynamic\" on, the lyrics open straight in the dynamic view. Words in parentheses now join the grid as one text that grows with the song.",
+        "pt-BR": "Com \"sempre dinâmica\" ligado, a letra já abre no modo dinâmico. As palavras entre parênteses agora entram na grade como um único texto que cresce com a música.",
+        "es": "Con \"siempre dinámica\" activado, la letra se abre directamente en la vista dinámica. Las palabras entre paréntesis ahora entran en la cuadrícula como un solo texto que crece con la canción.",
+        "fr": "Avec « toujours dynamique » activé, les paroles s'ouvrent directement en vue dynamique. Les mots entre parenthèses rejoignent la grille en un seul texte qui grandit avec la chanson.",
+        "de": "Mit „immer dynamisch“ öffnet sich der Songtext direkt in der dynamischen Ansicht. Wörter in Klammern kommen jetzt als ein Text ins Raster, der mit dem Song wächst.",
+        "it": "Con \"sempre dinamico\" attivo, il testo si apre subito nella vista dinamica. Le parole tra parentesi ora entrano nella griglia come un unico testo che cresce con la canzone.",
+        "ru": "Когда включено «всегда динамический», текст сразу открывается в динамическом виде. Слова в скобках теперь входят в сетку одним текстом, который растёт вместе с песней."
+      },
+      "demo": {
+        "durationMs": 5200,
+        "loop": true,
+        "parts": [
+          { "id": "cover", "kind": "cover", "x": 0.2, "y": 0.1, "w": 0.6, "h": 0.28 },
+          { "id": "song", "kind": "text", "x": 0.2, "y": 0.41, "w": 0.6, "h": 0.05, "text": { "en": "Neon Skies" } },
+          { "id": "open", "kind": "chip", "x": 0.24, "y": 0.82, "w": 0.52, "h": 0.065, "icon": "Lyrics",
+            "text": { "en": "Lyrics", "pt-BR": "Letra", "es": "Letra", "fr": "Paroles", "de": "Songtext", "it": "Testo", "ru": "Текст" } },
+          { "id": "w1", "kind": "chip", "x": 0.08, "y": 0.2, "w": 0.34, "h": 0.07, "hidden": true, "text": { "en": "City" } },
+          { "id": "w2", "kind": "chip", "x": 0.46, "y": 0.2, "w": 0.44, "h": 0.07, "hidden": true, "accent": true, "text": { "en": "lights" } },
+          { "id": "w3", "kind": "chip", "x": 0.2, "y": 0.31, "w": 0.6, "h": 0.08, "hidden": true, "text": { "en": "calling" } },
+          { "id": "echo", "kind": "chip", "x": 0.14, "y": 0.44, "w": 0.72, "h": 0.065, "hidden": true, "accent": true, "text": { "en": "(oh, calling me)" } }
+        ],
+        "steps": [
+          { "at": 900, "do": "tap", "x": 0.5, "y": 0.85 },
+          { "at": 1100, "do": "hide", "id": "cover" },
+          { "at": 1100, "do": "hide", "id": "song" },
+          { "at": 1100, "do": "hide", "id": "open" },
+          { "at": 1400, "do": "show", "id": "w1" },
+          { "at": 1800, "do": "show", "id": "w2" },
+          { "at": 2300, "do": "show", "id": "w3" },
+          { "at": 2900, "do": "show", "id": "echo" },
+          { "at": 3100, "do": "pulse", "id": "echo" },
+          { "at": 3800, "do": "pulse", "id": "w3" }
+        ]
+      }
+    },
+    {
+      "kind": "new",
+      "icon": "Sync",
+      "title": {
+        "en": "Sync the lyrics yourself",
+        "pt-BR": "Sincronize a letra você mesmo",
+        "es": "Sincroniza la letra tú mismo",
+        "fr": "Synchronisez les paroles vous-même",
+        "de": "Songtext selbst synchronisieren",
+        "it": "Sincronizza il testo da te",
+        "ru": "Синхронизируйте текст сами"
+      },
+      "body": {
+        "en": "A new sync panel: nudge the lyrics earlier or later, or tap when the next line starts. Save it and Kord remembers it for that song.",
+        "pt-BR": "Um novo painel de sincronia: adiante ou atrase a letra, ou toque quando a próxima linha começar. Salve e o Kord lembra disso para aquela música.",
+        "es": "Un nuevo panel de sincronización: adelanta o retrasa la letra, o toca cuando empiece la siguiente línea. Guárdalo y Kord lo recuerda para esa canción.",
+        "fr": "Un nouveau panneau de synchro : avancez ou reculez les paroles, ou touchez quand la ligne suivante commence. Enregistrez et Kord s'en souvient pour ce titre.",
+        "de": "Ein neues Sync-Feld: Schiebe den Songtext früher oder später oder tippe, wenn die nächste Zeile beginnt. Speichern, und Kord merkt es sich für diesen Song.",
+        "it": "Un nuovo pannello di sincronizzazione: anticipa o ritarda il testo, oppure tocca quando inizia la riga successiva. Salva e Kord lo ricorda per quel brano.",
+        "ru": "Новая панель синхронизации: сдвиньте текст раньше или позже или нажмите, когда начнётся следующая строка. Сохраните, и Kord запомнит это для песни."
+      },
+      "demo": {
+        "durationMs": 5000,
+        "loop": true,
+        "parts": [
+          { "id": "lines", "kind": "lines", "x": 0.1, "y": 0.14, "w": 0.8, "h": 0.16, "accent": true },
+          { "id": "more", "kind": "lines", "x": 0.1, "y": 0.34, "w": 0.7, "h": 0.14 },
+          { "id": "sheet", "kind": "card", "x": 0.04, "y": 0.55, "w": 0.92, "h": 0.4, "hidden": true },
+          { "id": "title", "kind": "text", "x": 0.1, "y": 0.58, "w": 0.8, "h": 0.05, "hidden": true,
+            "text": { "en": "Sync lyrics", "pt-BR": "Sincronizar letra", "es": "Sincronizar letra", "fr": "Synchroniser", "de": "Synchronisieren", "it": "Sincronizza testo", "ru": "Синхронизация" } },
+          { "id": "earlier", "kind": "chip", "x": 0.1, "y": 0.66, "w": 0.38, "h": 0.065, "hidden": true, "text": { "en": "−0.5 s" } },
+          { "id": "later", "kind": "chip", "x": 0.52, "y": 0.66, "w": 0.38, "h": 0.065, "hidden": true, "text": { "en": "+0.5 s" } },
+          { "id": "tapline", "kind": "bar", "x": 0.1, "y": 0.76, "w": 0.8, "h": 0.075, "hidden": true, "accent": true,
+            "text": { "en": "Tap when it starts", "pt-BR": "Toque quando começar", "es": "Toca cuando empiece", "fr": "Touchez au début", "de": "Tippe beim Start", "it": "Tocca quando inizia", "ru": "Нажмите в начале" } },
+          { "id": "saved", "kind": "chip", "x": 0.22, "y": 0.865, "w": 0.56, "h": 0.055, "hidden": true, "accent": true, "icon": "Check",
+            "text": { "en": "Saved", "pt-BR": "Salvo", "es": "Guardado", "fr": "Enregistré", "de": "Gespeichert", "it": "Salvato", "ru": "Сохранено" } }
+        ],
+        "steps": [
+          { "at": 600, "do": "show", "id": "sheet" },
+          { "at": 650, "do": "show", "id": "title" },
+          { "at": 700, "do": "show", "id": "earlier" },
+          { "at": 700, "do": "show", "id": "later" },
+          { "at": 750, "do": "show", "id": "tapline" },
+          { "at": 1600, "do": "tap", "x": 0.71, "y": 0.69 },
+          { "at": 1600, "do": "pulse", "id": "later" },
+          { "at": 1700, "do": "pulse", "id": "lines" },
+          { "at": 2700, "do": "tap", "x": 0.5, "y": 0.8 },
+          { "at": 2700, "do": "pulse", "id": "tapline" },
+          { "at": 2800, "do": "pulse", "id": "lines" },
+          { "at": 3400, "do": "show", "id": "saved" },
+          { "at": 3500, "do": "pulse", "id": "saved" }
+        ]
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "TouchApp",
+      "title": {
+        "en": "The Dot comes back easier",
+        "pt-BR": "O Dot volta mais fácil",
+        "es": "El Dot vuelve más fácil",
+        "fr": "Le Dot revient plus facilement",
+        "de": "Der Dot kommt leichter zurück",
+        "it": "Il Dot torna più facilmente",
+        "ru": "Dot возвращается проще"
+      },
+      "body": {
+        "en": "When the Dot is minimized, swipe up anywhere along the bottom edge to bring it back. No need to aim for the small handle.",
+        "pt-BR": "Com o Dot minimizado, deslize para cima em qualquer ponto da borda de baixo para trazê-lo de volta. Não precisa mirar na alcinha.",
+        "es": "Con el Dot minimizado, desliza hacia arriba en cualquier punto del borde inferior para traerlo de vuelta. No hace falta apuntar al asa pequeña.",
+        "fr": "Quand le Dot est réduit, balayez vers le haut n'importe où le long du bord inférieur pour le faire revenir. Plus besoin de viser la petite poignée.",
+        "de": "Ist der Dot minimiert, wische irgendwo am unteren Rand nach oben, um ihn zurückzuholen. Du musst den kleinen Griff nicht mehr treffen.",
+        "it": "Con il Dot ridotto, scorri verso l'alto in qualsiasi punto del bordo inferiore per farlo tornare. Non serve mirare alla piccola maniglia.",
+        "ru": "Когда Dot свёрнут, проведите вверх в любом месте нижнего края, чтобы вернуть его. Больше не нужно целиться в маленькую ручку."
+      },
+      "demo": {
+        "durationMs": 4600,
+        "loop": true,
+        "parts": [
+          { "id": "c1", "kind": "card", "x": 0.06, "y": 0.12, "w": 0.88, "h": 0.2 },
+          { "id": "c2", "kind": "card", "x": 0.06, "y": 0.35, "w": 0.42, "h": 0.22 },
+          { "id": "c3", "kind": "card", "x": 0.52, "y": 0.35, "w": 0.42, "h": 0.22 },
+          { "id": "zone", "kind": "card", "x": 0.0, "y": 0.88, "w": 1.0, "h": 0.12, "hidden": true, "accent": true },
+          { "id": "handle", "kind": "bar", "x": 0.38, "y": 0.94, "w": 0.24, "h": 0.014 },
+          { "id": "dock", "kind": "bar", "x": 0.06, "y": 0.86, "w": 0.88, "h": 0.09, "hidden": true },
+          { "id": "i1", "kind": "icon", "x": 0.16, "y": 0.875, "w": 0.12, "h": 0.06, "icon": "Home", "accent": true, "hidden": true },
+          { "id": "i2", "kind": "icon", "x": 0.44, "y": 0.875, "w": 0.12, "h": 0.06, "icon": "Search", "hidden": true },
+          { "id": "i3", "kind": "icon", "x": 0.72, "y": 0.875, "w": 0.12, "h": 0.06, "icon": "LibraryMusic", "hidden": true }
+        ],
+        "steps": [
+          { "at": 500, "do": "show", "id": "zone" },
+          { "at": 800, "do": "pulse", "id": "zone" },
+          { "at": 1600, "do": "swipe", "x": 0.18, "y": 0.96, "toX": 0.2, "toY": 0.78 },
+          { "at": 1800, "do": "hide", "id": "zone" },
+          { "at": 1900, "do": "hide", "id": "handle" },
+          { "at": 2000, "do": "show", "id": "dock" },
+          { "at": 2100, "do": "show", "id": "i1" },
+          { "at": 2150, "do": "show", "id": "i2" },
+          { "at": 2200, "do": "show", "id": "i3" }
+        ]
+      }
+    },
+    {
+      "kind": "new",
+      "icon": "Download",
+      "title": {
+        "en": "Updates inside Kord",
+        "pt-BR": "Atualizações dentro do Kord",
+        "es": "Actualizaciones dentro de Kord",
+        "fr": "Les mises à jour dans Kord",
+        "de": "Updates direkt in Kord",
+        "it": "Aggiornamenti dentro Kord",
+        "ru": "Обновления прямо в Kord"
+      },
+      "body": {
+        "en": "New versions now show up in the app with what changed. Kord checks the file before installing, and you can also look for updates in Settings, About.",
+        "pt-BR": "As novas versões agora aparecem no app com o que mudou. O Kord confere o arquivo antes de instalar, e você também pode procurar atualizações em Configurações, Sobre.",
+        "es": "Las nuevas versiones ahora aparecen en la app con lo que cambió. Kord comprueba el archivo antes de instalar, y también puedes buscar actualizaciones en Ajustes, Acerca de.",
+        "fr": "Les nouvelles versions apparaissent maintenant dans l'app avec ce qui change. Kord vérifie le fichier avant l'installation, et vous pouvez aussi chercher des mises à jour dans Réglages, À propos.",
+        "de": "Neue Versionen erscheinen jetzt in der App, mit allem, was sich ändert. Kord prüft die Datei vor der Installation, und du kannst auch unter Einstellungen, Info nach Updates suchen.",
+        "it": "Le nuove versioni ora compaiono nell'app con le novità. Kord controlla il file prima di installarlo, e puoi anche cercare aggiornamenti in Impostazioni, Info.",
+        "ru": "Новые версии теперь появляются в приложении вместе со списком изменений. Kord проверяет файл перед установкой, а обновления можно искать и в Настройки, О приложении."
+      },
+      "demo": {
+        "durationMs": 4800,
+        "loop": true,
+        "parts": [
+          { "id": "c1", "kind": "card", "x": 0.06, "y": 0.12, "w": 0.88, "h": 0.2 },
+          { "id": "c2", "kind": "card", "x": 0.06, "y": 0.35, "w": 0.88, "h": 0.2 },
+          { "id": "popup", "kind": "card", "x": 0.05, "y": 0.77, "w": 0.9, "h": 0.085, "hidden": true, "accent": true, "icon": "AutoAwesome",
+            "text": { "en": "New version", "pt-BR": "Nova versão", "es": "Nueva versión", "fr": "Nouvelle version", "de": "Neue Version", "it": "Nuova versione", "ru": "Новая версия" } },
+          { "id": "title", "kind": "text", "x": 0.12, "y": 0.26, "w": 0.76, "h": 0.07, "hidden": true,
+            "text": { "en": "What's new", "pt-BR": "Novidades", "es": "Novedades", "fr": "Nouveautés", "de": "Neuerungen", "it": "Novità", "ru": "Что нового" } },
+          { "id": "notes", "kind": "lines", "x": 0.12, "y": 0.38, "w": 0.76, "h": 0.12, "hidden": true },
+          { "id": "update", "kind": "bar", "x": 0.1, "y": 0.8, "w": 0.8, "h": 0.08, "hidden": true, "accent": true, "icon": "Download",
+            "text": { "en": "Update now", "pt-BR": "Atualizar agora", "es": "Actualizar ahora", "fr": "Mettre à jour", "de": "Aktualisieren", "it": "Aggiorna ora", "ru": "Обновить" } }
+        ],
+        "steps": [
+          { "at": 700, "do": "show", "id": "popup" },
+          { "at": 1000, "do": "pulse", "id": "popup" },
+          { "at": 1800, "do": "tap", "x": 0.5, "y": 0.81 },
+          { "at": 2000, "do": "hide", "id": "popup" },
+          { "at": 2000, "do": "hide", "id": "c1" },
+          { "at": 2000, "do": "hide", "id": "c2" },
+          { "at": 2200, "do": "show", "id": "title" },
+          { "at": 2300, "do": "show", "id": "notes" },
+          { "at": 2500, "do": "show", "id": "update" },
+          { "at": 3500, "do": "tap", "x": 0.5, "y": 0.84 },
+          { "at": 3500, "do": "pulse", "id": "update" }
+        ]
+      }
+    },
+    {
+      "kind": "fixed",
+      "icon": "Verified",
+      "title": {
+        "en": "Smoother and more reliable",
+        "pt-BR": "Mais fluido e confiável",
+        "es": "Más fluido y fiable",
+        "fr": "Plus fluide et plus fiable",
+        "de": "Flüssiger und zuverlässiger",
+        "it": "Più fluido e affidabile",
+        "ru": "Плавнее и надёжнее"
+      },
+      "body": {
+        "en": "Icon packs apply on the first tap. Tapping a word in dynamic lyrics jumps there without stutter. Pausing and switching lyric views feel smoother, and \"lyrics not found\" stays long enough to read.",
+        "pt-BR": "Os pacotes de ícones aplicam no primeiro toque. Tocar numa palavra da letra dinâmica pula para ela sem travar. Pausar e trocar de modo de letra ficou mais suave, e o aviso \"letra não encontrada\" fica tempo suficiente para ler.",
+        "es": "Los paquetes de iconos se aplican al primer toque. Tocar una palabra de la letra dinámica salta ahí sin tirones. Pausar y cambiar de vista de letra es más suave, y \"letra no encontrada\" dura lo suficiente para leerse.",
+        "fr": "Les packs d'icônes s'appliquent dès le premier appui. Toucher un mot des paroles dynamiques y saute sans saccade. La pause et le changement de vue sont plus fluides, et « paroles introuvables » reste le temps de le lire.",
+        "de": "Icon-Pakete greifen beim ersten Tippen. Ein Tipp auf ein Wort im dynamischen Songtext springt ohne Ruckeln dorthin. Pausieren und Ansichtswechsel laufen flüssiger, und „Songtext nicht gefunden“ bleibt lange genug zum Lesen.",
+        "it": "I pacchetti di icone si applicano al primo tocco. Toccare una parola del testo dinamico ci salta senza scatti. Pausa e cambio di vista sono più fluidi, e \"testo non trovato\" resta abbastanza da leggerlo.",
+        "ru": "Наборы значков применяются с первого нажатия. Нажатие на слово в динамическом тексте переходит к нему без рывков. Пауза и смена вида текста стали плавнее, а «текст не найден» показывается достаточно долго, чтобы прочитать."
+      }
+    }
+  ]
+}

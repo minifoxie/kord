@@ -1,0 +1,114 @@
+[
+    {
+        "tag_name":  "v3.1.1",
+        "name":  "Kord 3.1.1",
+        "published_at":  "2026-12-08T00:20:43Z",
+        "body":  "- Always the newest version\n- Lyrics that keep up with every jump\n- Syncing lyrics, made clear\n- Important messages stay on screen\n- What\u0027s new, any time",
+        "html_url":  "https://github.com/minifoxie/kord/releases/tag/v3.1.1",
+        "sha256":  "23ee2744edff6b1d7f95f4ac83c649b5d3a64b05b4bbc285921393c302626f41",
+        "assets":  [
+                       {
+                           "name":  "Kord-v3.1.1.apk",
+                           "size":  9230473,
+                           "download_count":  2,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.1.1/Kord-v3.1.1.apk"
+                       },
+                       {
+                           "name":  "Kord-v3.1.1.apk.sha256",
+                           "size":  83,
+                           "download_count":  3,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.1.1/Kord-v3.1.1.apk.sha256"
+                       },
+                       {
+                           "name":  "whatsnew.json",
+                           "size":  42739,
+                           "download_count":  2,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.1.1/whatsnew.json"
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v3.1.0",
+        "name":  "Kord 3.1.0",
+        "published_at":  "2026-12-07T19:21:26Z",
+        "body":  "- Updates you cannot miss\n- The lyrics\u0027 note fills the pauses\n- An easier dock handle\n- Smoother song changes\n- Lighter app, lighter storage",
+        "html_url":  "https://github.com/minifoxie/kord/releases/tag/v3.1.0",
+        "sha256":  "af3c4274864d492f7600fc4468330fa66a3b45e84c6647da67a7511d8db11ecb",
+        "assets":  [
+                       {
+                           "name":  "Kord-v3.1.0.apk",
+                           "size":  9209920,
+                           "download_count":  3,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.1.0/Kord-v3.1.0.apk"
+                       },
+                       {
+                           "name":  "Kord-v3.1.0.apk.sha256",
+                           "size":  83,
+                           "download_count":  3,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.1.0/Kord-v3.1.0.apk.sha256"
+                       },
+                       {
+                           "name":  "whatsnew.json",
+                           "size":  11918,
+                           "download_count":  2,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.1.0/whatsnew.json"
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v3.0.1",
+        "name":  "Kord 3.0.1",
+        "published_at":  "2026-12-07T16:07:08Z",
+        "body":  "- Pictures take less space\n- Updates straight from GitHub\n- Tidier inside",
+        "html_url":  "https://github.com/minifoxie/kord/releases/tag/v3.0.1",
+        "sha256":  "93519ad51e14c634efcd6fdc8cac4b1b1086a680e7adb490bc997c1d3ca26dfd",
+        "assets":  [
+                       {
+                           "name":  "Kord-v3.0.1.apk",
+                           "size":  11503806,
+                           "download_count":  4,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.0.1/Kord-v3.0.1.apk"
+                       },
+                       {
+                           "name":  "Kord-v3.0.1.apk.sha256",
+                           "size":  83,
+                           "download_count":  9,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.0.1/Kord-v3.0.1.apk.sha256"
+                       },
+                       {
+                           "name":  "whatsnew.json",
+                           "size":  6750,
+                           "download_count":  9,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.0.1/whatsnew.json"
+                       }
+                   ]
+    },
+    {
+        "tag_name":  "v3.0.0",
+        "name":  "Kord 3.0.0",
+        "published_at":  "2026-12-07T15:49:13Z",
+        "body":  "- Dynamic lyrics, right away\n- Sync the lyrics yourself\n- The Dot comes back easier\n- Updates inside Kord\n- Smoother and more reliable",
+        "html_url":  "https://github.com/minifoxie/kord/releases/tag/v3.0.0",
+        "sha256":  "580dfd0823371fe60b6aea249ab6928f471d0a1a75cdbe4e3960974c70dd25fc",
+        "assets":  [
+                       {
+                           "name":  "Kord-v3.0.0.apk",
+                           "size":  11536502,
+                           "download_count":  1,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.0.0/Kord-v3.0.0.apk"
+                       },
+                       {
+                           "name":  "Kord-v3.0.0.apk.sha256",
+                           "size":  83,
+                           "download_count":  1,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.0.0/Kord-v3.0.0.apk.sha256"
+                       },
+                       {
+                           "name":  "whatsnew.json",
+                           "size":  17140,
+                           "download_count":  1,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v3.0.0/whatsnew.json"
+                       }
+                   ]
+    }
+]
