@@ -1,0 +1,1450 @@
+{
+  "version": "4.0.6",
+  "pages": [
+    {
+      "kind": "new",
+      "icon": "Share",
+      "title": {
+        "en": "Sharing, live and fast",
+        "pt-BR": "Compartilhar, ao vivo e rápido",
+        "es": "Compartir, en vivo y rápido",
+        "fr": "Partager, en direct et vite",
+        "de": "Teilen, live und schnell",
+        "it": "Condividere, dal vivo e veloce",
+        "ru": "Делиться — вживую и быстро"
+      },
+      "body": {
+        "en": "The preview now plays the real Dynamic Lyrics (lens, particles, 3D turn) and the video keeps them. Songs on your phone open at once, the sound is prepared while you choose, and a new Spectrum background puts the music's bars behind the words.",
+        "pt-BR": "A prévia agora toca a Legenda Dinâmica de verdade (lente, partículas, giro 3D) e o vídeo mantém tudo. Músicas do aparelho abrem na hora, o som é preparado enquanto você escolhe, e o novo fundo Espectro põe as barras da música atrás das palavras.",
+        "es": "La vista previa ahora reproduce la letra dinámica real (lente, partículas, giro 3D) y el video la conserva. Las canciones del teléfono se abren al instante, el sonido se prepara mientras eliges y el nuevo fondo Espectro pone las barras de la música detrás de las palabras.",
+        "fr": "L'aperçu joue désormais les vraies paroles dynamiques (loupe, particules, rotation 3D) et la vidéo les garde. Les morceaux du téléphone s'ouvrent aussitôt, le son se prépare pendant que vous choisissez, et le nouveau fond Spectre place les barres de la musique derrière les mots.",
+        "de": "Die Vorschau spielt jetzt den echten dynamischen Songtext (Lupe, Partikel, 3D-Drehung), und das Video behält ihn. Songs auf dem Handy öffnen sofort, der Ton wird vorbereitet, während du wählst, und der neue Hintergrund Spektrum legt die Balken der Musik hinter die Wörter.",
+        "it": "L'anteprima ora riproduce il vero testo dinamico (lente, particelle, rotazione 3D) e il video lo conserva. I brani sul telefono si aprono subito, l'audio si prepara mentre scegli e il nuovo sfondo Spettro mette le barre della musica dietro le parole.",
+        "ru": "Предпросмотр теперь показывает настоящий динамический текст (линза, частицы, 3D-поворот), и видео его сохраняет. Песни с телефона открываются сразу, звук готовится, пока вы выбираете, а новый фон «Спектр» ставит полосы музыки за словами."
+      }
+    },
+    {
+      "kind": "fixed",
+      "icon": "Sync",
+      "title": {
+        "en": "Lyrics back where they belong",
+        "pt-BR": "A letra volta ao lugar certo",
+        "es": "La letra vuelve a su sitio",
+        "fr": "Les paroles reviennent à leur place",
+        "de": "Der Songtext ist wieder am richtigen Platz",
+        "it": "Il testo torna al suo posto",
+        "ru": "Текст возвращается на место"
+      },
+      "body": {
+        "en": "Leaving sync goes straight to the line being sung, and Dynamic Lyrics come back as Dynamic. The line under the cover returns as soon as the connection does. Repeat counts are never cut, and the 3D turn is easier to see.",
+        "pt-BR": "Sair da sincronia vai direto para a linha cantada, e a Legenda Dinâmica volta como Dinâmica. A linha embaixo da capa volta assim que a conexão volta. A contagem de repetições nunca é cortada, e o giro 3D ficou mais visível.",
+        "es": "Salir de la sincronización va directo a la línea que se canta, y la letra dinámica vuelve como dinámica. La línea bajo la portada regresa en cuanto vuelve la conexión. Los contadores de repetición nunca se cortan y el giro 3D se nota más.",
+        "fr": "Quitter la synchro ramène directement à la ligne chantée, et les paroles dynamiques reviennent en dynamique. La ligne sous la pochette revient dès que la connexion revient. Les compteurs de répétition ne sont jamais coupés, et la rotation 3D se voit mieux.",
+        "de": "Beim Verlassen der Synchronisierung geht es direkt zur gesungenen Zeile, und der dynamische Songtext kommt dynamisch zurück. Die Zeile unter dem Cover kehrt zurück, sobald die Verbindung zurück ist. Wiederholungszähler werden nie abgeschnitten, und die 3D-Drehung ist besser zu sehen.",
+        "it": "Uscendo dalla sincronizzazione si torna subito alla riga cantata, e il testo dinamico torna dinamico. La riga sotto la copertina ritorna appena torna la connessione. I contatori di ripetizione non vengono mai tagliati e la rotazione 3D si vede meglio.",
+        "ru": "Выход из синхронизации сразу ведёт к звучащей строке, а динамический текст возвращается динамическим. Строка под обложкой появляется, как только возвращается связь. Счётчики повторов больше не обрезаются, а 3D-поворот заметнее."
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "QueueMusic",
+      "title": {
+        "en": "A tidier queue",
+        "pt-BR": "Uma fila mais arrumada",
+        "es": "Una cola más ordenada",
+        "fr": "Une file plus claire",
+        "de": "Eine aufgeräumte Warteschlange",
+        "it": "Una coda più ordinata",
+        "ru": "Очередь стала аккуратнее"
+      },
+      "body": {
+        "en": "One “Open queue” in the menu, a clearer queue menu that closes with any tap outside, and a smaller 3D die whose knock lands with it. While the queue is open, the Dot steps aside.",
+        "pt-BR": "Um só “Abrir fila” no menu, um menu da fila mais claro que fecha com qualquer toque fora, e um dado 3D menor com o som batendo junto. Com a fila aberta, o Dot sai da frente.",
+        "es": "Un solo “Abrir cola” en el menú, un menú de la cola más claro que se cierra con cualquier toque fuera y un dado 3D más pequeño cuyo golpe suena a la vez. Con la cola abierta, el Dot se aparta.",
+        "fr": "Un seul « Ouvrir la file » dans le menu, un menu de file plus clair qui se ferme d'un toucher à l'extérieur, et un dé 3D plus petit dont le choc tombe avec lui. File ouverte, le Dot s'efface.",
+        "de": "Nur noch ein „Warteschlange öffnen“ im Menü, ein klareres Warteschlangenmenü, das sich mit jedem Tippen daneben schließt, und ein kleinerer 3D-Würfel, dessen Klopfen genau mit ihm landet. Bei offener Warteschlange tritt der Dot zur Seite.",
+        "it": "Un solo “Apri coda” nel menu, un menu della coda più chiaro che si chiude con un tocco fuori e un dado 3D più piccolo il cui colpo arriva con lui. Con la coda aperta, il Dot si fa da parte.",
+        "ru": "Один пункт «Открыть очередь» в меню, понятное меню очереди, которое закрывается касанием снаружи, и кубик 3D поменьше, стук которого звучит вместе с ним. Пока очередь открыта, Dot уходит в сторону."
+      }
+    },
+    {
+      "kind": "new",
+      "icon": "Lyrics",
+      "title": {
+        "en": "Dynamic Lyrics take shape",
+        "pt-BR": "A Legenda Dinâmica ganha forma",
+        "es": "La letra dinámica toma forma",
+        "fr": "Les paroles dynamiques prennent forme",
+        "de": "Dynamischer Songtext nimmt Form an",
+        "it": "Il testo dinamico prende forma",
+        "ru": "Динамический текст обретает форму"
+      },
+      "body": {
+        "en": "Words glide in as they are sung, with a lens on the line, and the whole view turns lightly with the song (Dynamic rotation). Prefer calm? Try Simple Dynamic Lyrics. In instrumental parts, three dots wait with the music.",
+        "pt-BR": "As palavras entram enquanto são cantadas, com uma lente na linha, e tudo gira de leve com a música (Rotação dinâmica). Prefere calma? Experimente a Legenda Dinâmica Simples. Nas partes instrumentais, três pontos esperam com a música.",
+        "es": "Las palabras entran mientras se cantan, con una lente sobre la línea, y toda la vista gira suavemente con la música (Rotación dinámica). ¿Prefieres calma? Prueba la letra dinámica simple. En las partes instrumentales, tres puntos esperan con la música.",
+        "fr": "Les mots arrivent au fil du chant, avec une loupe sur la ligne, et toute la vue tourne doucement avec la musique (Rotation dynamique). Envie de calme ? Essayez les paroles dynamiques simples. Pendant les passages instrumentaux, trois points attendent avec la musique.",
+        "de": "Die Wörter gleiten herein, während sie gesungen werden, mit einer Lupe auf der Zeile, und die ganze Ansicht dreht sich sanft mit der Musik (Dynamische Drehung). Lieber ruhig? Probier die einfachen dynamischen Lyrics. In instrumentalen Teilen warten drei Punkte mit der Musik.",
+        "it": "Le parole entrano mentre vengono cantate, con una lente sulla riga, e tutta la vista ruota leggermente con la musica (Rotazione dinamica). Preferisci la calma? Prova il testo dinamico semplice. Nelle parti strumentali, tre puntini aspettano con la musica.",
+        "ru": "Слова появляются по мере пения, с линзой на строке, а весь экран слегка поворачивается вместе с музыкой («Динамический поворот»). Хотите спокойнее? Попробуйте простой динамический текст. В инструментальных частях три точки ждут вместе с музыкой."
+      },
+      "demo": {
+        "durationMs": 6000,
+        "still": 1900,
+        "parts": [
+          {
+            "id": "top",
+            "kind": "bar",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.075,
+            "w": 0.5,
+            "h": 0.022
+          },
+          {
+            "id": "cover",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.27,
+            "y": 0.12,
+            "w": 0.46,
+            "h": 0.2
+          },
+          {
+            "id": "song",
+            "kind": "bar",
+            "style": "skeleton",
+            "x": 0.3,
+            "y": 0.345,
+            "w": 0.4,
+            "h": 0.018
+          },
+          {
+            "id": "dyn",
+            "kind": "lines",
+            "style": "dynamic",
+            "x": 0.05,
+            "y": 0.39,
+            "w": 0.9,
+            "h": 0.22,
+            "on": true,
+            "items": [
+              {
+                "en": "Paper lanterns drift over the quiet bay"
+              },
+              {
+                "en": ""
+              },
+              {
+                "en": "We wake the morning tide"
+              }
+            ]
+          },
+          {
+            "id": "seek",
+            "kind": "bar",
+            "style": "skeleton",
+            "x": 0.08,
+            "y": 0.66,
+            "w": 0.84,
+            "h": 0.012
+          },
+          {
+            "id": "prev",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.22,
+            "y": 0.715,
+            "w": 0.1,
+            "h": 0.04
+          },
+          {
+            "id": "play",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.42,
+            "y": 0.7,
+            "w": 0.16,
+            "h": 0.07
+          },
+          {
+            "id": "next",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.68,
+            "y": 0.715,
+            "w": 0.1,
+            "h": 0.04
+          }
+        ],
+        "steps": [
+          {
+            "at": 200,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1.5,
+            "ms": 700
+          },
+          {
+            "at": 2500,
+            "do": "set",
+            "id": "dyn",
+            "value": 1,
+            "ms": 0
+          },
+          {
+            "at": 3300,
+            "do": "set",
+            "id": "dyn",
+            "value": 2,
+            "ms": 0
+          },
+          {
+            "at": 5100,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1,
+            "ms": 600
+          }
+        ]
+      }
+    },
+    {
+      "kind": "new",
+      "icon": "Share",
+      "title": {
+        "en": "Share the moment",
+        "pt-BR": "Compartilhar experiência",
+        "es": "Compartir el momento",
+        "fr": "Partager le moment",
+        "de": "Den Moment teilen",
+        "it": "Condividi il momento",
+        "ru": "Поделиться моментом"
+      },
+      "body": {
+        "en": "Pick up to 60 seconds of a song, as a video or an image. Dynamic Lyrics look just like in your player, effects included; change the background, text and format in a full-screen editor. Quick share does it in three steps. Nothing goes to your gallery unless you save it.",
+        "pt-BR": "Escolha até 60 segundos de uma música, em vídeo ou imagem. A Legenda Dinâmica fica igual à do seu player, com efeitos e tudo; mude fundo, texto e formato num editor em tela cheia. O compartilhamento rápido faz isso em três passos. Nada vai para a galeria se você não salvar.",
+        "es": "Elige hasta 60 segundos de una canción, en vídeo o imagen. La letra dinámica se ve igual que en tu reproductor, efectos incluidos; cambia fondo, texto y formato en un editor a pantalla completa. Compartir rápido lo hace en tres pasos. Nada va a tu galería si no lo guardas.",
+        "fr": "Choisissez jusqu'à 60 secondes d'un morceau, en vidéo ou en image. Les paroles dynamiques sont identiques à celles du lecteur, effets compris ; changez fond, texte et format dans un éditeur plein écran. Le partage rapide le fait en trois étapes. Rien ne va dans votre galerie sans que vous l'enregistriez.",
+        "de": "Wähle bis zu 60 Sekunden eines Songs, als Video oder Bild. Der dynamische Songtext sieht aus wie in deinem Player, mit allen Effekten; Hintergrund, Text und Format änderst du im Vollbild-Editor. Schnell teilen schafft es in drei Schritten. Nichts landet in deiner Galerie, außer du speicherst es.",
+        "it": "Scegli fino a 60 secondi di un brano, come video o immagine. Il testo dinamico è identico a quello del player, effetti inclusi; cambia sfondo, testo e formato in un editor a schermo intero. La condivisione rapida lo fa in tre passaggi. Niente finisce in galleria se non lo salvi tu.",
+        "ru": "Выберите до 60 секунд песни — видео или картинку. Динамический текст выглядит как в плеере, со всеми эффектами; фон, текст и формат меняются в полноэкранном редакторе. Быстрая отправка — за три шага. В галерею ничего не попадёт, пока вы сами не сохраните."
+      },
+      "demo": {
+        "durationMs": 5600,
+        "still": 4400,
+        "parts": [
+          {
+            "id": "top",
+            "kind": "bar",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.075,
+            "w": 0.5,
+            "h": 0.022
+          },
+          {
+            "id": "rg",
+            "kind": "bar",
+            "style": "range",
+            "x": 0.06,
+            "y": 0.16,
+            "w": 0.88,
+            "h": 0.06,
+            "value": 0.1,
+            "title": {
+              "en": "0:42 – 1:42 · 60 s",
+              "pt-BR": "0:42 – 1:42 · 60 s",
+              "es": "0:42 – 1:42 · 60 s",
+              "fr": "0:42 – 1:42 · 60 s",
+              "de": "0:42 – 1:42 · 60 s",
+              "it": "0:42 – 1:42 · 60 s",
+              "ru": "0:42 – 1:42 · 60 с"
+            }
+          },
+          {
+            "id": "m1",
+            "kind": "card",
+            "x": 0.06,
+            "y": 0.27,
+            "w": 0.88,
+            "h": 0.065,
+            "accent": true,
+            "text": {
+              "en": "Dynamic Lyrics",
+              "pt-BR": "Legenda Dinâmica",
+              "es": "Letra dinámica",
+              "fr": "Paroles dynamiques",
+              "de": "Dynamischer Songtext",
+              "it": "Testo dinamico",
+              "ru": "Динамический текст"
+            }
+          },
+          {
+            "id": "m2",
+            "kind": "card",
+            "x": 0.06,
+            "y": 0.35,
+            "w": 0.88,
+            "h": 0.065,
+            "text": {
+              "en": "Image card",
+              "pt-BR": "Card de imagem",
+              "es": "Tarjeta de imagen",
+              "fr": "Carte image",
+              "de": "Bildkarte",
+              "it": "Card immagine",
+              "ru": "Карточка"
+            }
+          },
+          {
+            "id": "m3",
+            "kind": "card",
+            "x": 0.06,
+            "y": 0.43,
+            "w": 0.88,
+            "h": 0.065,
+            "text": {
+              "en": "Waves",
+              "pt-BR": "Ondas",
+              "es": "Ondas",
+              "fr": "Ondes",
+              "de": "Wellen",
+              "it": "Onde",
+              "ru": "Волны"
+            }
+          },
+          {
+            "id": "sh",
+            "kind": "card",
+            "style": "sheet",
+            "x": 0,
+            "y": 0.68,
+            "w": 1,
+            "h": 0.32,
+            "hidden": true,
+            "title": {
+              "en": "Lantern Bay"
+            },
+            "items": [
+              {
+                "en": "Save to the phone",
+                "pt-BR": "Salvar no aparelho",
+                "es": "Guardar en el teléfono",
+                "fr": "Enregistrer sur le téléphone",
+                "de": "Auf dem Handy speichern",
+                "it": "Salva sul telefono",
+                "ru": "Сохранить на телефон"
+              },
+              {
+                "en": "Share",
+                "pt-BR": "Compartilhar",
+                "es": "Compartir",
+                "fr": "Partager",
+                "de": "Teilen",
+                "it": "Condividi",
+                "ru": "Поделиться"
+              }
+            ],
+            "icons": [
+              "Download",
+              "Share"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "at": 100,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.27,
+            "zoom": 1.6,
+            "ms": 500
+          },
+          {
+            "at": 600,
+            "do": "swipe",
+            "x": 0.298,
+            "y": 0.19,
+            "toX": 0.606,
+            "toY": 0.19,
+            "ms": 900
+          },
+          {
+            "at": 600,
+            "do": "set",
+            "id": "rg",
+            "value": 0.45,
+            "ms": 900
+          },
+          {
+            "at": 1600,
+            "do": "pulse",
+            "id": "rg"
+          },
+          {
+            "at": 2000,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1,
+            "ms": 600
+          },
+          {
+            "at": 2700,
+            "do": "tap",
+            "x": 0.5,
+            "y": 0.3025
+          },
+          {
+            "at": 2800,
+            "do": "pulse",
+            "id": "m1"
+          },
+          {
+            "at": 3400,
+            "do": "show",
+            "id": "sh"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "new",
+      "icon": "QueueMusic",
+      "title": {
+        "en": "Your queue, in your order",
+        "pt-BR": "Sua fila, na sua ordem",
+        "es": "Tu cola, en tu orden",
+        "fr": "Votre file, dans votre ordre",
+        "de": "Deine Warteschlange, deine Reihenfolge",
+        "it": "La tua coda, nel tuo ordine",
+        "ru": "Ваша очередь — ваш порядок"
+      },
+      "body": {
+        "en": "The queue opens in its own panel: drag it up to see it all. Hold a song's handle to move it, roll the 3D die to shuffle the rest, and hold Previous or Next to move through the song at 2×.",
+        "pt-BR": "A fila abre num painel próprio: arraste para cima para ver tudo. Segure a alça de uma música para movê-la, role o dado 3D para embaralhar o resto, e segure Anterior ou Próxima para andar pela música em 2×.",
+        "es": "La cola se abre en su propio panel: deslízalo hacia arriba para verla entera. Mantén el asa de una canción para moverla, lanza el dado 3D para mezclar el resto y mantén Anterior o Siguiente para recorrer la canción a 2×.",
+        "fr": "La file s'ouvre dans son propre panneau : faites-le glisser vers le haut pour tout voir. Maintenez la poignée d'un titre pour le déplacer, lancez le dé 3D pour mélanger le reste, et maintenez Précédent ou Suivant pour parcourir le titre à 2×.",
+        "de": "Die Warteschlange öffnet sich in einem eigenen Bereich: Zieh ihn hoch, um alles zu sehen. Halte den Griff eines Songs, um ihn zu verschieben, wirf den 3D-Würfel, um den Rest zu mischen, und halte Zurück oder Weiter, um mit 2× durch den Song zu gehen.",
+        "it": "La coda si apre in un pannello tutto suo: trascinalo in alto per vederla intera. Tieni premuta la maniglia di un brano per spostarlo, lancia il dado 3D per mescolare il resto e tieni premuto Precedente o Successivo per scorrere il brano a 2×.",
+        "ru": "Очередь открывается в отдельной панели: потяните её вверх, чтобы увидеть всю. Удерживайте ручку песни, чтобы переместить её, бросьте 3D-кубик, чтобы перемешать остальное, и удерживайте «Назад» или «Далее», чтобы идти по песне на 2×."
+      },
+      "demo": {
+        "durationMs": 5400,
+        "still": 2900,
+        "parts": [
+          {
+            "id": "top",
+            "kind": "bar",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.075,
+            "w": 0.5,
+            "h": 0.022
+          },
+          {
+            "id": "player",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.11,
+            "w": 0.88,
+            "h": 0.08
+          },
+          {
+            "id": "upnext",
+            "kind": "text",
+            "x": 0.06,
+            "y": 0.215,
+            "w": 0.6,
+            "h": 0.035,
+            "text": {
+              "en": "Up next",
+              "pt-BR": "A seguir",
+              "es": "A continuación",
+              "fr": "À suivre",
+              "de": "Als Nächstes",
+              "it": "A seguire",
+              "ru": "Далее"
+            }
+          },
+          {
+            "id": "q",
+            "kind": "card",
+            "style": "queue",
+            "x": 0.06,
+            "y": 0.27,
+            "w": 0.88,
+            "h": 0.3,
+            "badge": 2,
+            "value": 2,
+            "items": [
+              {
+                "en": "Morning Static"
+              },
+              {
+                "en": "Copper Sky"
+              },
+              {
+                "en": "Lantern Bay"
+              },
+              {
+                "en": "Slow Orbit"
+              }
+            ]
+          },
+          {
+            "id": "again",
+            "kind": "chip",
+            "x": 0.1,
+            "y": 0.612,
+            "w": 0.6,
+            "h": 0.045,
+            "text": {
+              "en": "Shuffle again",
+              "pt-BR": "Embaralhar de novo",
+              "es": "Mezclar de nuevo",
+              "fr": "Remélanger",
+              "de": "Neu mischen",
+              "it": "Rimescola",
+              "ru": "Перемешать снова"
+            }
+          },
+          {
+            "id": "dice",
+            "kind": "icon",
+            "style": "dice",
+            "x": 0.76,
+            "y": 0.6,
+            "w": 0.16,
+            "h": 0.07,
+            "icons": [
+              "Shuffle"
+            ],
+            "value": 5
+          }
+        ],
+        "steps": [
+          {
+            "at": 300,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.42,
+            "zoom": 1.4,
+            "ms": 700
+          },
+          {
+            "at": 900,
+            "do": "swipe",
+            "x": 0.878,
+            "y": 0.4575,
+            "toX": 0.878,
+            "toY": 0.3075,
+            "ms": 900
+          },
+          {
+            "at": 900,
+            "do": "set",
+            "id": "q",
+            "value": 0,
+            "ms": 900
+          },
+          {
+            "at": 2300,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1,
+            "ms": 600
+          },
+          {
+            "at": 3100,
+            "do": "tap",
+            "x": 0.84,
+            "y": 0.635
+          },
+          {
+            "at": 3100,
+            "do": "set",
+            "id": "dice",
+            "value": 2,
+            "ms": 700
+          },
+          {
+            "at": 3150,
+            "do": "pulse",
+            "id": "again"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "new",
+      "icon": "Translate",
+      "title": {
+        "en": "Lyrics in your language",
+        "pt-BR": "Letras no seu idioma",
+        "es": "Letras en tu idioma",
+        "fr": "Les paroles dans votre langue",
+        "de": "Songtexte in deiner Sprache",
+        "it": "Testi nella tua lingua",
+        "ru": "Тексты на вашем языке"
+      },
+      "body": {
+        "en": "Open a song's menu and tap Translate this song, or translate a whole playlist or a selection at once (saved lyrics, or fetch and translate). The chip on the lyrics goes back to the original any time.",
+        "pt-BR": "Abra o menu da música e toque em Traduzir esta música, ou traduza uma playlist inteira ou uma seleção de uma vez (letras salvas, ou baixar e traduzir). O chip na letra volta ao original quando quiser.",
+        "es": "Abre el menú de una canción y toca Traducir esta canción, o traduce una playlist entera o una selección de una vez (letras guardadas, o descargar y traducir). El chip de la letra vuelve al original cuando quieras.",
+        "fr": "Ouvrez le menu d'un morceau et touchez Traduire ce morceau, ou traduisez toute une playlist ou une sélection d'un coup (paroles enregistrées, ou télécharger et traduire). La puce des paroles revient à l'original à tout moment.",
+        "de": "Öffne das Menü eines Songs und tippe auf „Diesen Song übersetzen“ – oder übersetze eine ganze Playlist oder Auswahl auf einmal (gespeicherte Texte oder laden und übersetzen). Der Chip am Text schaltet jederzeit zum Original zurück.",
+        "it": "Apri il menu di un brano e tocca Traduci questo brano, oppure traduci un'intera playlist o una selezione in una volta (testi salvati, o scarica e traduci). Il chip sul testo torna all'originale quando vuoi.",
+        "ru": "Откройте меню песни и нажмите «Перевести эту песню» или переведите сразу весь плейлист или выбранное (сохранённые тексты либо загрузить и перевести). Чип над текстом в любой момент вернёт оригинал."
+      },
+      "demo": {
+        "durationMs": 5600,
+        "still": 4200,
+        "parts": [
+          {
+            "id": "top",
+            "kind": "bar",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.075,
+            "w": 0.5,
+            "h": 0.022
+          },
+          {
+            "id": "chip",
+            "kind": "chip",
+            "style": "translate",
+            "x": 0.28,
+            "y": 0.13,
+            "w": 0.44,
+            "h": 0.045,
+            "items": [
+              {
+                "en": "Original",
+                "pt-BR": "Original",
+                "es": "Original",
+                "fr": "Original",
+                "de": "Original",
+                "it": "Originale",
+                "ru": "Оригинал"
+              },
+              {
+                "en": "EN",
+                "pt-BR": "PT",
+                "es": "ES",
+                "fr": "FR",
+                "de": "DE",
+                "it": "IT",
+                "ru": "RU"
+              }
+            ]
+          },
+          {
+            "id": "more",
+            "kind": "icon",
+            "x": 0.84,
+            "y": 0.068,
+            "w": 0.1,
+            "h": 0.036,
+            "icon": "MoreVert"
+          },
+          {
+            "id": "o1",
+            "kind": "text",
+            "x": 0.06,
+            "y": 0.23,
+            "w": 0.88,
+            "h": 0.04,
+            "text": {
+              "en": "Lyktor flyter över viken"
+            }
+          },
+          {
+            "id": "o2",
+            "kind": "text",
+            "x": 0.06,
+            "y": 0.285,
+            "w": 0.88,
+            "h": 0.04,
+            "text": {
+              "en": "Vi väcker morgonens tidvatten"
+            }
+          },
+          {
+            "id": "t1",
+            "kind": "text",
+            "x": 0.06,
+            "y": 0.23,
+            "w": 0.88,
+            "h": 0.04,
+            "hidden": true,
+            "enter": "fade",
+            "text": {
+              "en": "Lanterns drift over the bay",
+              "pt-BR": "Lanternas flutuam sobre a baía",
+              "es": "Faroles flotan sobre la bahía",
+              "fr": "Des lanternes flottent sur la baie",
+              "de": "Laternen treiben über die Bucht",
+              "it": "Lanterne fluttuano sulla baia",
+              "ru": "Фонари плывут над заливом"
+            }
+          },
+          {
+            "id": "t2",
+            "kind": "text",
+            "x": 0.06,
+            "y": 0.285,
+            "w": 0.88,
+            "h": 0.04,
+            "hidden": true,
+            "enter": "fade",
+            "text": {
+              "en": "We wake the morning tide",
+              "pt-BR": "Acordamos a maré da manhã",
+              "es": "Despertamos la marea del alba",
+              "fr": "Nous réveillons la marée du matin",
+              "de": "Wir wecken die Morgenflut",
+              "it": "Svegliamo la marea del mattino",
+              "ru": "Мы будим утренний прилив"
+            }
+          },
+          {
+            "id": "play",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.42,
+            "y": 0.42,
+            "w": 0.16,
+            "h": 0.07
+          },
+          {
+            "id": "menu",
+            "kind": "card",
+            "style": "sheet",
+            "x": 0,
+            "y": 0.62,
+            "w": 1,
+            "h": 0.38,
+            "hidden": true,
+            "title": {
+              "en": "Lantern Bay"
+            },
+            "items": [
+              {
+                "en": "Up next",
+                "pt-BR": "A seguir",
+                "es": "A continuación",
+                "fr": "À suivre",
+                "de": "Als Nächstes",
+                "it": "A seguire",
+                "ru": "Далее"
+              },
+              {
+                "en": "Translate this song",
+                "pt-BR": "Traduzir esta música",
+                "es": "Traducir esta canción",
+                "fr": "Traduire ce morceau",
+                "de": "Diesen Song übersetzen",
+                "it": "Traduci questo brano",
+                "ru": "Перевести эту песню"
+              }
+            ],
+            "icons": [
+              "QueueMusic",
+              "Translate"
+            ]
+          }
+        ],
+        "steps": [
+          {
+            "at": 100,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1.4,
+            "ms": 600
+          },
+          {
+            "at": 500,
+            "do": "tap",
+            "x": 0.88,
+            "y": 0.086
+          },
+          {
+            "at": 700,
+            "do": "show",
+            "id": "menu"
+          },
+          {
+            "at": 1500,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1,
+            "ms": 500
+          },
+          {
+            "at": 2000,
+            "do": "tap",
+            "x": 0.4,
+            "y": 0.785
+          },
+          {
+            "at": 2300,
+            "do": "hide",
+            "id": "menu"
+          },
+          {
+            "at": 2800,
+            "do": "hide",
+            "id": "o1"
+          },
+          {
+            "at": 2800,
+            "do": "hide",
+            "id": "o2"
+          },
+          {
+            "at": 2800,
+            "do": "show",
+            "id": "t1"
+          },
+          {
+            "at": 2800,
+            "do": "show",
+            "id": "t2"
+          },
+          {
+            "at": 2800,
+            "do": "on",
+            "id": "chip"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "Sync",
+      "title": {
+        "en": "Sync with one tap",
+        "pt-BR": "Sincronia num toque",
+        "es": "Sincroniza con un toque",
+        "fr": "Synchroniser d'un geste",
+        "de": "Synchron mit einem Tipp",
+        "it": "Sincronia con un tocco",
+        "ru": "Синхронизация одним касанием"
+      },
+      "body": {
+        "en": "When a song's lyrics run early or late, tap The voice started now as the singing begins, or sync inside the player: drag the strip of lines and pauses until they match, and save. Kord marks the song Synced.",
+        "pt-BR": "Se a letra adianta ou atrasa, toque em A voz começou agora quando o canto começar, ou sincronize dentro do player: arraste a faixa de linhas e pausas até casar e salve. O Kord marca a música como Sincronizada.",
+        "es": "Si la letra va adelantada o atrasada, toca La voz empezó ahora cuando empiece el canto, o sincroniza dentro del reproductor: arrastra la tira de líneas y pausas hasta que encaje y guarda. Kord marca la canción como Sincronizada.",
+        "fr": "Si les paroles sont en avance ou en retard, touchez La voix commence maintenant au début du chant, ou synchronisez dans le lecteur : faites glisser la bande de lignes et de pauses jusqu'à ce qu'elle colle, puis enregistrez. Kord marque le titre Synchronisé.",
+        "de": "Läuft der Text zu früh oder zu spät, tippe auf „Der Gesang beginnt jetzt“, sobald gesungen wird, oder synchronisiere direkt im Player: Zieh den Streifen aus Zeilen und Pausen, bis er passt, und speichere. Kord markiert den Song als synchron.",
+        "it": "Se il testo è in anticipo o in ritardo, tocca La voce è iniziata ora quando parte il canto, oppure sincronizza nel player: trascina la striscia di righe e pause finché combacia e salva. Kord segna il brano come Sincronizzato.",
+        "ru": "Если текст спешит или отстаёт, нажмите «Голос начался сейчас», когда начнётся пение, или синхронизируйте прямо в плеере: двигайте полосу строк и пауз, пока всё не совпадёт, и сохраните. Kord отметит песню как синхронную."
+      },
+      "demo": {
+        "durationMs": 5400,
+        "still": 2700,
+        "parts": [
+          {
+            "id": "top",
+            "kind": "bar",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.075,
+            "w": 0.5,
+            "h": 0.022
+          },
+          {
+            "id": "cover",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.35,
+            "y": 0.11,
+            "w": 0.3,
+            "h": 0.14
+          },
+          {
+            "id": "ly",
+            "kind": "lines",
+            "style": "lyrics",
+            "x": 0.06,
+            "y": 0.29,
+            "w": 0.88,
+            "h": 0.22,
+            "items": [
+              {
+                "en": "Streetlamps blink along the shore"
+              },
+              {
+                "en": "Your footsteps count the waves"
+              },
+              {
+                "en": "The night is ours once more"
+              },
+              {
+                "en": "We walk where silver fades"
+              }
+            ]
+          },
+          {
+            "id": "voice",
+            "kind": "chip",
+            "style": "button",
+            "x": 0.12,
+            "y": 0.58,
+            "w": 0.76,
+            "h": 0.055,
+            "text": {
+              "en": "The voice started now",
+              "pt-BR": "A voz começou agora",
+              "es": "La voz empezó ahora",
+              "fr": "La voix commence maintenant",
+              "de": "Der Gesang beginnt jetzt",
+              "it": "La voce è iniziata ora",
+              "ru": "Голос начался сейчас"
+            }
+          },
+          {
+            "id": "ok",
+            "kind": "chip",
+            "x": 0.32,
+            "y": 0.665,
+            "w": 0.36,
+            "h": 0.042,
+            "accent": true,
+            "hidden": true,
+            "enter": "scale",
+            "icon": "Check",
+            "text": {
+              "en": "Synced",
+              "pt-BR": "Sincronizada",
+              "es": "Sincronizada",
+              "fr": "Synchronisées",
+              "de": "Synchron",
+              "it": "Sincronizzato",
+              "ru": "Синхронный"
+            }
+          },
+          {
+            "id": "seek",
+            "kind": "bar",
+            "style": "skeleton",
+            "x": 0.08,
+            "y": 0.76,
+            "w": 0.84,
+            "h": 0.012
+          }
+        ],
+        "steps": [
+          {
+            "at": 200,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.55,
+            "zoom": 1.35,
+            "ms": 700
+          },
+          {
+            "at": 1400,
+            "do": "tap",
+            "x": 0.2,
+            "y": 0.6075
+          },
+          {
+            "at": 1450,
+            "do": "pulse",
+            "id": "voice"
+          },
+          {
+            "at": 1500,
+            "do": "set",
+            "id": "ly",
+            "value": 1,
+            "ms": 300
+          },
+          {
+            "at": 2000,
+            "do": "show",
+            "id": "ok"
+          },
+          {
+            "at": 3300,
+            "do": "set",
+            "id": "ly",
+            "value": 2,
+            "ms": 400
+          },
+          {
+            "at": 4500,
+            "do": "set",
+            "id": "ly",
+            "value": 3,
+            "ms": 400
+          }
+        ]
+      }
+    },
+    {
+      "kind": "fixed",
+      "icon": "Speed",
+      "title": {
+        "en": "Steadier everywhere",
+        "pt-BR": "Mais estável",
+        "es": "Más estable",
+        "fr": "Plus stable",
+        "de": "Stabiler",
+        "it": "Più stabile",
+        "ru": "Стабильнее"
+      },
+      "body": {
+        "en": "Speed goes back to 1× when you open a song, Previous goes straight back, Kord stops retrying while you are offline, and crossfades run smooth.",
+        "pt-BR": "A velocidade volta a 1× ao abrir uma música, Anterior volta direto, o Kord para de tentar de novo sem internet, e as transições ficam suaves.",
+        "es": "La velocidad vuelve a 1× al abrir una canción, Anterior vuelve directo, Kord deja de reintentar sin conexión y las transiciones son suaves.",
+        "fr": "La vitesse revient à 1× à l'ouverture d'un titre, Précédent revient directement, Kord arrête de réessayer hors ligne et les fondus sont fluides.",
+        "de": "Das Tempo springt beim Öffnen eines Songs auf 1× zurück, Zurück geht sofort zurück, Kord versucht es offline nicht endlos, und Überblendungen laufen sanft.",
+        "it": "La velocità torna a 1× quando apri un brano, Precedente torna subito indietro, Kord smette di riprovare offline e le dissolvenze sono fluide.",
+        "ru": "Скорость возвращается к 1× при открытии песни, «Назад» сразу переходит назад, Kord не пытается без конца без сети, а переходы идут плавно."
+      },
+      "visual": {
+        "kind": "steps",
+        "items": [
+          {
+            "label": {
+              "en": "Speed back to 1×",
+              "pt-BR": "Velocidade volta a 1×",
+              "es": "Velocidad vuelve a 1×",
+              "fr": "Vitesse remise à 1×",
+              "de": "Tempo zurück auf 1×",
+              "it": "Velocità torna a 1×",
+              "ru": "Скорость снова 1×"
+            }
+          },
+          {
+            "label": {
+              "en": "Previous goes straight back",
+              "pt-BR": "Anterior volta direto",
+              "es": "Anterior vuelve directo",
+              "fr": "Précédent revient direct",
+              "de": "Zurück springt sofort",
+              "it": "Precedente torna subito",
+              "ru": "«Назад» — сразу назад"
+            }
+          },
+          {
+            "label": {
+              "en": "No endless retries offline",
+              "pt-BR": "Sem tentar sem fim offline",
+              "es": "Sin reintentos sin fin offline",
+              "fr": "Fini les essais sans fin hors ligne",
+              "de": "Offline keine Endlosversuche",
+              "it": "Niente tentativi infiniti offline",
+              "ru": "Без бесконечных попыток офлайн"
+            }
+          },
+          {
+            "label": {
+              "en": "Smooth crossfade",
+              "pt-BR": "Transição suave",
+              "es": "Transición suave",
+              "fr": "Fondu enchaîné fluide",
+              "de": "Sanfte Überblendung",
+              "it": "Dissolvenza fluida",
+              "ru": "Плавный переход"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "Layers",
+      "title": {
+        "en": "A tidier interface",
+        "pt-BR": "Interface mais organizada",
+        "es": "Una interfaz más ordenada",
+        "fr": "Une interface plus claire",
+        "de": "Aufgeräumtere Oberfläche",
+        "it": "Interfaccia più ordinata",
+        "ru": "Интерфейс стал аккуратнее"
+      },
+      "body": {
+        "en": "Messages stack instead of covering each other, Back returns to the exact spot you left, and Settings show only the options that can apply.",
+        "pt-BR": "Os avisos se empilham em vez de se cobrirem, Voltar retorna ao ponto exato onde você estava, e as Configurações mostram só o que pode ser usado.",
+        "es": "Los avisos se apilan en lugar de taparse, Atrás vuelve al punto exacto donde estabas y los Ajustes muestran solo lo que se puede usar.",
+        "fr": "Les messages s'empilent au lieu de se cacher, Retour revient exactement où vous étiez, et les Réglages ne montrent que ce qui s'applique.",
+        "de": "Hinweise stapeln sich, statt sich zu verdecken, Zurück bringt dich genau dorthin, wo du warst, und die Einstellungen zeigen nur, was gerade gilt.",
+        "it": "Gli avvisi si impilano invece di coprirsi, Indietro torna esattamente dove eri e le Impostazioni mostrano solo ciò che si può usare.",
+        "ru": "Уведомления складываются стопкой, а не перекрывают друг друга, «Назад» возвращает точно туда, где вы были, а в настройках видно только то, что применимо."
+      },
+      "demo": {
+        "durationMs": 5000,
+        "still": 2600,
+        "parts": [
+          {
+            "id": "top",
+            "kind": "bar",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.075,
+            "w": 0.5,
+            "h": 0.022
+          },
+          {
+            "id": "row",
+            "kind": "card",
+            "x": 0.06,
+            "y": 0.13,
+            "w": 0.88,
+            "h": 0.065,
+            "text": {
+              "en": "Dynamic Lyrics",
+              "pt-BR": "Legenda Dinâmica",
+              "es": "Letra dinámica",
+              "fr": "Paroles dynamiques",
+              "de": "Dynamische Lyrics",
+              "it": "Testo dinamico",
+              "ru": "Динамический текст"
+            }
+          },
+          {
+            "id": "sw",
+            "kind": "toggle",
+            "x": 0.75,
+            "y": 0.1475,
+            "w": 0.14,
+            "h": 0.03
+          },
+          {
+            "id": "d1",
+            "kind": "card",
+            "x": 0.06,
+            "y": 0.205,
+            "w": 0.88,
+            "h": 0.06,
+            "hidden": true,
+            "enter": "fade",
+            "text": {
+              "en": "Simple Dynamic Lyrics",
+              "pt-BR": "Legenda Dinâmica Simples",
+              "es": "Letra dinámica simple",
+              "fr": "Paroles dynamiques simples",
+              "de": "Einfache dynamische Lyrics",
+              "it": "Testo dinamico semplice",
+              "ru": "Простой динамический текст"
+            }
+          },
+          {
+            "id": "d2",
+            "kind": "card",
+            "x": 0.06,
+            "y": 0.272,
+            "w": 0.88,
+            "h": 0.06,
+            "hidden": true,
+            "enter": "fade",
+            "text": {
+              "en": "Dynamic rotation",
+              "pt-BR": "Rotação dinâmica",
+              "es": "Rotación dinámica",
+              "fr": "Rotation dynamique",
+              "de": "Dynamische Drehung",
+              "it": "Rotazione dinamica",
+              "ru": "Динамический поворот"
+            }
+          },
+          {
+            "id": "o1",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.36,
+            "w": 0.88,
+            "h": 0.06
+          },
+          {
+            "id": "o2",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.43,
+            "w": 0.88,
+            "h": 0.06
+          },
+          {
+            "id": "o3",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.5,
+            "w": 0.88,
+            "h": 0.06
+          }
+        ],
+        "steps": [
+          {
+            "at": 200,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.2,
+            "zoom": 1.4,
+            "ms": 600
+          },
+          {
+            "at": 900,
+            "do": "tap",
+            "x": 0.82,
+            "y": 0.1625
+          },
+          {
+            "at": 1000,
+            "do": "on",
+            "id": "sw"
+          },
+          {
+            "at": 1200,
+            "do": "show",
+            "id": "d1"
+          },
+          {
+            "at": 1350,
+            "do": "show",
+            "id": "d2"
+          },
+          {
+            "at": 3400,
+            "do": "tap",
+            "x": 0.82,
+            "y": 0.1625
+          },
+          {
+            "at": 3500,
+            "do": "off",
+            "id": "sw"
+          },
+          {
+            "at": 3600,
+            "do": "hide",
+            "id": "d2"
+          },
+          {
+            "at": 3700,
+            "do": "hide",
+            "id": "d1"
+          }
+        ]
+      },
+      "visual": {
+        "kind": "flow",
+        "items": [
+          {
+            "icon": "Layers",
+            "label": {
+              "en": "Stacked messages",
+              "pt-BR": "Avisos empilhados",
+              "es": "Avisos apilados",
+              "fr": "Messages empilés",
+              "de": "Gestapelte Hinweise",
+              "it": "Avvisi impilati",
+              "ru": "Уведомления стопкой"
+            }
+          },
+          {
+            "icon": "ArrowBack",
+            "label": {
+              "en": "Back keeps your place",
+              "pt-BR": "Voltar mantém seu lugar",
+              "es": "Atrás guarda tu sitio",
+              "fr": "Retour garde votre place",
+              "de": "Zurück merkt die Stelle",
+              "it": "Indietro tiene il posto",
+              "ru": "«Назад» помнит место"
+            }
+          },
+          {
+            "icon": "Tune",
+            "label": {
+              "en": "Only what applies",
+              "pt-BR": "Só o que se aplica",
+              "es": "Solo lo que aplica",
+              "fr": "Seulement l'utile",
+              "de": "Nur was passt",
+              "it": "Solo ciò che serve",
+              "ru": "Только нужное"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "kind": "fixed",
+      "icon": "Refresh",
+      "title": {
+        "en": "Let's fix it for you!",
+        "pt-BR": "Vamos consertar pra você!",
+        "es": "¡Lo arreglamos por ti!",
+        "fr": "On s'en occupe pour vous !",
+        "de": "Wir reparieren das für dich!",
+        "it": "Lo sistemiamo noi!",
+        "ru": "Мы всё исправим!"
+      },
+      "body": {
+        "en": "Older versions saved some songs in a format the gallery shows as video. Kord only ever downloads audio: one tap renames them so they show as music again.",
+        "pt-BR": "Versões antigas salvaram algumas músicas num formato que a galeria mostra como vídeo. O Kord só baixa áudio: um toque corrige o nome e elas voltam a aparecer como música.",
+        "es": "Versiones anteriores guardaron algunas canciones en un formato que la galería muestra como vídeo. Kord solo descarga audio: un toque las renombra para que vuelvan a verse como música.",
+        "fr": "D'anciennes versions ont enregistré certains titres dans un format que la galerie affiche comme vidéo. Kord ne télécharge que de l'audio : un appui les renomme pour qu'ils redeviennent de la musique.",
+        "de": "Ältere Versionen haben manche Songs in einem Format gespeichert, das die Galerie als Video zeigt. Kord lädt nur Audio herunter: Ein Tippen benennt sie um, damit sie wieder als Musik erscheinen.",
+        "it": "Le versioni precedenti hanno salvato alcuni brani in un formato che la galleria mostra come video. Kord scarica solo audio: un tocco li rinomina perché tornino a essere musica.",
+        "ru": "Старые версии сохраняли некоторые песни в формате, который галерея показывает как видео. Kord скачивает только аудио: одно касание переименует их, и они снова станут музыкой."
+      },
+      "demo": {
+        "durationMs": 5400,
+        "still": 4200,
+        "parts": [
+          {
+            "id": "top",
+            "kind": "bar",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.075,
+            "w": 0.5,
+            "h": 0.022
+          },
+          {
+            "id": "row",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.12,
+            "w": 0.88,
+            "h": 0.07
+          },
+          {
+            "id": "fix",
+            "kind": "icon",
+            "style": "fixit",
+            "x": 0.28,
+            "y": 0.22,
+            "w": 0.44,
+            "h": 0.25,
+            "icons": [
+              "Movie",
+              "MusicNote",
+              "Check"
+            ]
+          },
+          {
+            "id": "bar",
+            "kind": "bar",
+            "style": "progress",
+            "x": 0.1,
+            "y": 0.53,
+            "w": 0.8,
+            "h": 0.014,
+            "value": 0,
+            "text": {
+              "en": "Fixing songs",
+              "pt-BR": "Corrigindo músicas",
+              "es": "Corrigiendo canciones",
+              "fr": "Correction des titres",
+              "de": "Songs werden repariert",
+              "it": "Correzione dei brani",
+              "ru": "Исправляем песни"
+            }
+          },
+          {
+            "id": "s1",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.6,
+            "w": 0.88,
+            "h": 0.05
+          },
+          {
+            "id": "s2",
+            "kind": "card",
+            "style": "skeleton",
+            "x": 0.06,
+            "y": 0.665,
+            "w": 0.88,
+            "h": 0.05
+          },
+          {
+            "id": "done",
+            "kind": "chip",
+            "style": "toast",
+            "x": 0.15,
+            "y": 0.8,
+            "w": 0.7,
+            "h": 0.05,
+            "icon": "Check",
+            "hidden": true,
+            "text": {
+              "en": "Songs fixed",
+              "pt-BR": "Músicas corrigidas",
+              "es": "Canciones corregidas",
+              "fr": "Titres corrigés",
+              "de": "Songs repariert",
+              "it": "Brani corretti",
+              "ru": "Песни исправлены"
+            }
+          }
+        ],
+        "steps": [
+          {
+            "at": 100,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.36,
+            "zoom": 1.5,
+            "ms": 700
+          },
+          {
+            "at": 800,
+            "do": "set",
+            "id": "bar",
+            "value": 1,
+            "ms": 2600
+          },
+          {
+            "at": 3000,
+            "do": "camera",
+            "x": 0.5,
+            "y": 0.5,
+            "zoom": 1,
+            "ms": 600
+          },
+          {
+            "at": 3600,
+            "do": "show",
+            "id": "done"
+          },
+          {
+            "at": 5000,
+            "do": "hide",
+            "id": "done"
+          }
+        ]
+      },
+      "action": {
+        "id": "open_videofix",
+        "label": {
+          "en": "Check and fix",
+          "pt-BR": "Verificar e corrigir",
+          "es": "Revisar y corregir",
+          "fr": "Vérifier et corriger",
+          "de": "Prüfen und reparieren",
+          "it": "Controlla e correggi",
+          "ru": "Проверить и исправить"
+        }
+      }
+    }
+  ]
+}

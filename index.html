@@ -1,182 +1,169 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="onyx">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kord · Player de música para Android</title>
-<meta name="description" content="Kord: player de música para Android com letras dinâmicas, busca no YouTube e no Spotify, playlists importadas, downloads offline e visual do seu jeito. Baixe a versão mais recente.">
-<meta name="theme-color" content="#000000">
+<title>Kord · Music player for Android</title>
+<meta name="description" content="Kord is a music player for Android with Dynamic Lyrics, translated and tap-synced lyrics, a share studio for song videos, a tidy queue, offline downloads, themes and icon packs. Download the latest version.">
+<meta name="theme-color" content="#10161D">
 <meta property="og:title" content="Kord">
-<meta property="og:description" content="Player de música para Android com letras dinâmicas, downloads offline e visual do seu jeito.">
-<meta property="og:image" content="img/hero/lyrics-onyx-still.webp">
+<meta property="og:description" content="Music player for Android with Dynamic Lyrics, a share studio, offline downloads and a look that is yours.">
+<meta property="og:image" content="img/clips/dyn-poster.png">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/nunito.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <script>
-  // Theme and language before the first paint, so nothing flashes.
+  // The language before the first paint (the words themselves are in js/i18n.js; the HTML below is English).
   (function () {
     try {
-      var t = localStorage.getItem("kord-theme");
-      if (t) document.documentElement.dataset.theme = t;
-      var l = localStorage.getItem("kord-lang") || ((navigator.language || "").toLowerCase().indexOf("pt") === 0 ? "pt-BR" : "en");
-      document.documentElement.lang = l;
+      var l = localStorage.getItem("kord-lang");
+      if (!l) {
+        var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+        for (var i = 0; i < list.length && !l; i++) {
+          var c = String(list[i]).toLowerCase();
+          if (c.indexOf("pt") === 0) l = "pt-BR";
+          else if (["es", "fr", "de", "it", "ru", "en"].indexOf(c.slice(0, 2)) >= 0) l = c.slice(0, 2);
+        }
+      }
+      if (l) document.documentElement.lang = l;
     } catch (e) {}
+    document.documentElement.className = "js";
   })();
 </script>
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-<header class="topbar">
-  <a class="brand" href="#" aria-label="Kord">
-    <img src="img/k.svg" alt="" width="22" height="22"><span>Kord</span>
-  </a>
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top" aria-label="Kord"><img src="img/icon.svg" alt="" width="28" height="28"><span>Kord</span></a>
+  <nav class="sections" aria-label="Sections" data-i18n-label="nav_label">
+    <a href="#features" data-i18n="nav_features">Features</a>
+    <a href="#versions" data-i18n="nav_versions">Versions</a>
+    <a href="#faq" data-i18n="nav_faq">FAQ</a>
+    <a href="#install" data-i18n="nav_install">Install</a>
+  </nav>
   <div class="topbar-actions">
-    <button class="lang" type="button" id="lang" aria-label="Language">EN</button>
-    <a class="top-dl" id="top-dl" href="#instalar" data-i18n="get">Baixar</a>
+    <label class="lang-wrap"><span class="sr" data-i18n="language">Language</span>
+      <select id="lang" class="lang" aria-label="Language">
+        <option value="en">English</option>
+        <option value="pt-BR">Português</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="it">Italiano</option>
+        <option value="ru">Русский</option>
+      </select>
+    </label>
+    <a class="top-dl" id="top-dl" href="https://github.com/minifoxie/kord/releases/latest" data-i18n="get">Download</a>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero" aria-labelledby="app-name">
-    <div class="hero-info">
-      <div class="app-row">
-        <img class="app-icon" src="img/icon.svg" alt="" width="84" height="84">
-        <div>
-          <h1 id="app-name">Kord</h1>
-          <p class="tagline" data-i18n="tagline">Player de música para Android</p>
-        </div>
-      </div>
-
-      <ul class="stats" aria-label="Kord">
-        <li><strong id="st-version">3.1.1</strong><span data-i18n="st_version">Versão</span></li>
-        <li><strong id="st-size">8,8 MB</strong><span data-i18n="st_size">Tamanho</span></li>
-        <li><strong>8.0+</strong><span data-i18n="st_android">Android</span></li>
-        <li><strong id="st-downloads">–</strong><span data-i18n="st_downloads">Downloads</span></li>
-      </ul>
-
-      <a class="download" id="download" href="https://github.com/minifoxie/kord/releases/latest">
-        <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Download"/></svg>
-        <span class="download-text">
-          <span id="dl-label" data-i18n="download">Baixar o Kord</span>
-          <small id="dl-sub">APK</small>
-        </span>
-      </a>
-      <p class="hero-links">
-        <a href="#versoes" data-tab-link="versoes" data-i18n="all_versions">Todas as versões</a>
-        <span class="sep" aria-hidden="true"></span>
-        <a href="#instalar" data-tab-link="instalar" data-i18n="how_install">Como instalar</a>
-      </p>
-      <p class="lede" data-i18n="lede">Letras que acompanham cada palavra, busca no YouTube e no Spotify, playlists importadas, músicas offline e um visual que você monta do seu jeito.</p>
-
-      <div class="themes" role="radiogroup" aria-labelledby="themes-label">
-        <span id="themes-label" data-i18n="themes_label">Experimente os temas do Kord</span>
-        <div class="theme-dots">
-          <button type="button" role="radio" data-theme-pick="onyx" aria-label="Onyx"></button>
-          <button type="button" role="radio" data-theme-pick="ink" aria-label="Ink"></button>
-          <button type="button" role="radio" data-theme-pick="dune" aria-label="Dune"></button>
-          <button type="button" role="radio" data-theme-pick="fjord" aria-label="Fjord"></button>
-          <button type="button" role="radio" data-theme-pick="moss" aria-label="Moss"></button>
-        </div>
-      </div>
+  <!-- The app: icon, name, one line, the facts, the one download button. -->
+  <section class="app" id="top" aria-labelledby="app-name">
+    <img class="app-icon" src="img/icon.svg" alt="" width="88" height="88">
+    <div class="app-id">
+      <h1 id="app-name">Kord</h1>
+      <p class="app-tag" data-i18n="tagline">Music player for Android</p>
     </div>
-
-    <figure class="hero-phone" aria-label="Letras dinâmicas no Kord">
-      <img id="hero-img" src="img/hero/lyrics-onyx.webp" alt="" width="540" height="1170">
-    </figure>
+    <ul class="facts" id="facts">
+      <li id="fact-version" hidden><b></b><span data-i18n="f_version">Version</span></li>
+      <li id="fact-size" hidden><b></b><span data-i18n="f_size">Size</span></li>
+      <li id="fact-android"><b>8.0+</b><span data-i18n="f_android">Android</span></li>
+      <li id="fact-count" hidden><b></b><span data-i18n="f_downloads">Downloads</span></li>
+    </ul>
+    <a class="dl" id="download" href="https://github.com/minifoxie/kord/releases/latest">
+      <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Download"/></svg>
+      <span data-i18n="download">Download APK</span>
+    </a>
   </section>
 
-  <section class="shots" aria-label="Telas">
-    <div class="shots-track" id="shots" tabindex="0"></div>
+  <!-- The screens: a swipeable strip, each one cropped to its top and faded out. The loops start when seen. -->
+  <section class="screens" aria-label="Screenshots" data-i18n-label="screens">
+    <ul class="shots" tabindex="0">
+      <li class="shot"><div class="crop"><img class="clip" src="img/clips/dyn-poster.webp" data-clip="img/clips/dyn.webp" width="360" height="780" alt="Dynamic Lyrics" data-i18n-alt="c_dyn_t"></div></li>
+      <li class="shot"><div class="crop"><img class="clip" loading="lazy" src="img/clips/tr-poster.webp" data-clip="img/clips/tr.webp" width="360" height="780" alt="Translated lyrics" data-i18n-alt="c_tr_t"></div></li>
+      <li class="shot"><div class="crop"><img loading="lazy" src="img/shots/share-editor.webp" width="360" height="780" alt="Turn a line into a video" data-i18n-alt="c_share_t"></div></li>
+      <li class="shot"><div class="crop"><img class="clip" loading="lazy" src="img/clips/sync-poster.webp" data-clip="img/clips/sync.webp" width="360" height="780" alt="Sync by tap" data-i18n-alt="c_sync_t"></div></li>
+      <li class="shot"><div class="crop"><img class="clip" loading="lazy" src="img/clips/queue-poster.webp" data-clip="img/clips/queue.webp" width="360" height="780" alt="A tidy queue" data-i18n-alt="c_queue_t"></div></li>
+      <li class="shot"><div class="crop"><img loading="lazy" src="img/shots/downloads.webp" width="360" height="780" alt="Downloads, audio only" data-i18n-alt="c_dl_t"></div></li>
+      <li class="shot"><div class="crop"><img loading="lazy" src="img/shots/appearance.webp" width="360" height="780" alt="Themes, icon packs and openings" data-i18n-alt="c_look_t"></div></li>
+      <li class="shot"><div class="crop"><img loading="lazy" src="img/shots/player.webp" width="360" height="780" alt="The player" data-i18n-alt="s_player"></div></li>
+      <li class="shot"><div class="crop"><img loading="lazy" src="img/shots/search.webp" width="360" height="780" alt="Search" data-i18n-alt="s_search"></div></li>
+      <li class="shot"><div class="crop"><img loading="lazy" src="img/shots/import.webp" width="360" height="780" alt="Playlist import" data-i18n-alt="s_import"></div></li>
+      <li class="shot"><div class="crop"><img loading="lazy" src="img/shots/library.webp" width="360" height="780" alt="Library" data-i18n-alt="s_library"></div></li>
+      <li class="shot"><div class="crop"><img loading="lazy" src="img/shots/eq.webp" width="360" height="780" alt="Equalizer" data-i18n-alt="s_eq"></div></li>
+    </ul>
   </section>
 
-  <nav class="tabs" aria-label="Seções">
-    <div class="tabs-inner" role="tablist" id="tablist">
-      <button role="tab" id="tab-geral" aria-controls="geral" data-tab="geral" data-i18n="tab_overview">Visão geral</button>
-      <button role="tab" id="tab-recursos" aria-controls="recursos" data-tab="recursos" data-i18n="tab_features">Recursos</button>
-      <button role="tab" id="tab-novidades" aria-controls="novidades" data-tab="novidades" data-i18n="tab_news">Novidades</button>
-      <button role="tab" id="tab-versoes" aria-controls="versoes" data-tab="versoes" data-i18n="tab_versions">Versões</button>
-      <button role="tab" id="tab-instalar" aria-controls="instalar" data-tab="instalar" data-i18n="tab_install">Instalar</button>
-      <span class="tab-ink" aria-hidden="true"></span>
+  <section class="block about" aria-labelledby="headline">
+    <h2 id="headline" data-i18n="headline">Every word, right on the beat.</h2>
+    <p data-i18n="lede">Lyrics that turn and bend with the music, translated and synced by a tap. Make a video of your favorite line, keep a tidy queue, listen offline.</p>
+  </section>
+
+  <section class="block" id="features" aria-labelledby="features-title">
+    <h2 id="features-title" data-i18n="features">Everything the player does</h2>
+    <ul class="features">
+      <li><span class="badge"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Lyrics"/></svg></span><div><h3 data-i18n="c_dyn_t">Dynamic Lyrics</h3><p data-i18n="c_dyn_d">The words turn in 3D and bend through a glass lens, lighting up in time with the song. Pick the font, how strong the lens is, and whether the whole picture turns.</p></div></li>
+      <li><span class="badge"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Language"/></svg></span><div><h3 data-i18n="c_tr_t">Translated lyrics</h3><p data-i18n="c_tr_d">Read a song in your language, line by line, and switch back to the original any time. Translations are saved on your phone.</p></div></li>
+      <li><span class="badge"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Sync"/></svg></span><div><h3 data-i18n="c_sync_t">Sync by tap</h3><p data-i18n="c_sync_d">Lyrics early or late? Tap along with the song, nudge them in small steps, and save.</p></div></li>
+      <li><span class="badge"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Animation"/></svg></span><div><h3 data-i18n="c_share_t">Turn a line into a video</h3><p data-i18n="c_share_d">Choose an excerpt of a song and make a video or an image in Kord's look. Tap any element in the preview to edit it.</p></div></li>
+      <li><span class="badge"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-QueueMusic"/></svg></span><div><h3 data-i18n="c_queue_t">A tidy queue</h3><p data-i18n="c_queue_d">Drag songs into place, swipe to remove, and throw the die to shuffle again.</p></div></li>
+      <li><span class="badge"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-DownloadForOffline"/></svg></span><div><h3 data-i18n="c_dl_t">Downloads, audio only</h3><p data-i18n="c_dl_d">Save a song or a whole playlist as audio. They keep downloading in the background and play with no internet.</p></div></li>
+      <li><span class="badge"><svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Palette"/></svg></span><div><h3 data-i18n="c_look_t">Themes, icon packs and openings</h3><p data-i18n="c_look_d">Dark and light themes or your own colors, icon packs for the whole app, and 19 animated openings to start it with.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="block" id="versions" aria-labelledby="versions-title">
+    <h2 id="versions-title" data-i18n="versions">Versions</h2>
+    <p class="lead" data-i18n="versions_text">The newest one is the one to get. Open a version to see what it brought.</p>
+    <ol class="versions" id="versions-list"></ol>
+    <p class="muted small" id="source-note"></p>
+  </section>
+
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title" data-i18n="faq">Questions</h2>
+    <div class="faq">
+      <details><summary data-i18n="q2">Is Kord on the Play Store?</summary><p data-i18n="a2">No. Download it here or from Kord's GitHub only.</p></details>
+      <details><summary data-i18n="q4">Can I listen without internet?</summary><p data-i18n="a4">Yes. Download a song or a whole playlist as audio and it plays offline.</p></details>
+      <details><summary data-i18n="q5">Which languages does it speak?</summary><p data-i18n="a5">English, Portuguese (Brazil), Spanish, French, German, Italian and Russian.</p></details>
+      <details><summary data-i18n="q6">Are the songs in the pictures real?</summary><p data-i18n="a6">No. The screens are real, recorded from the app, but every song, artist and lyric in them is invented.</p></details>
     </div>
-  </nav>
+  </section>
 
-  <div class="panels">
-    <section class="panel" id="geral" role="tabpanel" aria-labelledby="tab-geral">
-      <h2 data-i18n="about">Sobre o Kord</h2>
-      <p class="prose" data-i18n="about_text">O Kord toca as músicas do seu celular e as que você encontra no YouTube e no Spotify, num app só. As letras andam junto com a música, as playlists ficam organizadas e sincronizadas, e tudo pode ser baixado para ouvir sem internet.</p>
-      <div class="glance" id="glance"></div>
-      <div class="latest-card" id="latest-card"></div>
-    </section>
-
-    <section class="panel" id="recursos" role="tabpanel" aria-labelledby="tab-recursos" hidden>
-      <h2 data-i18n="features">Recursos</h2>
-      <div class="features" id="features"></div>
-      <h3 class="extras-title" data-i18n="also">E também</h3>
-      <ul class="extras" id="extras"></ul>
-    </section>
-
-    <section class="panel" id="novidades" role="tabpanel" aria-labelledby="tab-novidades" hidden>
-      <div class="news-head">
-        <h2 data-i18n="news">Novidades</h2>
-        <p class="muted" id="news-meta"></p>
-      </div>
-      <div class="pages" id="news"></div>
-    </section>
-
-    <section class="panel" id="versoes" role="tabpanel" aria-labelledby="tab-versoes" hidden>
-      <h2 data-i18n="versions">Versões</h2>
-      <p class="muted" data-i18n="versions_text">A mais recente é a recomendada. Toque numa versão para ver o que ela trouxe.</p>
-      <ol class="versions" id="versions"></ol>
-      <p class="muted small" id="source-note"></p>
-    </section>
-
-    <section class="panel" id="instalar" role="tabpanel" aria-labelledby="tab-instalar" hidden>
-      <h2 data-i18n="install">Instalar</h2>
-      <ol class="steps">
-        <li><strong data-i18n="step1">Baixe o APK</strong><span data-i18n="step1_text">Toque em Baixar no celular. O arquivo tem o nome Kord-vX.Y.Z.apk.</span></li>
-        <li><strong data-i18n="step2">Abra o arquivo</strong><span data-i18n="step2_text">Quando o Android pedir, permita instalar apps desta fonte.</span></li>
-        <li><strong data-i18n="step3">Pronto</strong><span data-i18n="step3_text">As próximas versões chegam pelo próprio Kord: ele avisa e atualiza com um toque.</span></li>
-      </ol>
+  <section class="block" id="install" aria-labelledby="install-title">
+    <h2 id="install-title" data-i18n="install">Install</h2>
+    <ol class="steps">
+      <li><strong data-i18n="step1">Download the APK</strong><span data-i18n="step1_text">Tap Download on your phone. The file is called Kord-vX.Y.Z.apk.</span></li>
+      <li><strong data-i18n="step2">Open the file</strong><span data-i18n="step2_text">When Android asks, allow installing apps from this source.</span></li>
+      <li><strong data-i18n="step3">Done</strong><span data-i18n="step3_text">Later versions arrive through Kord itself: it tells you and updates with one tap.</span></li>
+    </ol>
+    <div class="notes">
       <div class="note">
         <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Verified"/></svg>
-        <div>
-          <strong data-i18n="protect">Aviso do Play Protect</strong>
-          <p data-i18n="protect_text">O Kord não está na Play Store, então o Play Protect pode avisar na primeira instalação. Baixe somente por esta página ou pelo GitHub do Kord.</p>
-        </div>
+        <div><strong data-i18n="protect">Play Protect warning</strong><p data-i18n="protect_text">Kord is not on the Play Store, so Play Protect may warn on the first install. Download only from this page or Kord's GitHub.</p></div>
       </div>
       <div class="note">
         <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Lock"/></svg>
-        <div>
-          <strong data-i18n="verify">Conferir o download</strong>
-          <p data-i18n="verify_text">Cada versão traz o SHA-256 do APK. O Kord também confere o hash e a assinatura antes de instalar uma atualização.</p>
-          <code id="sha" class="sha">–</code>
-        </div>
+        <div><strong data-i18n="verify">Check the download</strong><p data-i18n="verify_text">Every version carries the APK's SHA-256. Kord also checks the hash and the signature before installing an update.</p><code id="sha" class="sha">–</code></div>
       </div>
-      <p class="muted" data-i18n="requires">Requer Android 8.0 ou mais novo.</p>
-    </section>
-  </div>
+    </div>
+    <a class="dl dl-end" id="download-end" href="https://github.com/minifoxie/kord/releases/latest">
+      <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Download"/></svg>
+      <span data-i18n="download">Download APK</span>
+    </a>
+  </section>
 </main>
 
 <footer class="footer">
-  <p><span data-i18n="rights">© Kord. Todos os direitos reservados.</span></p>
-  <p class="muted small" data-i18n="footer_note">As versões e as novidades vêm direto do GitHub do Kord. Fonte Nunito (SIL Open Font License).</p>
+  <img src="img/icon.svg" alt="" width="24" height="24">
+  <div>
+    <p data-i18n="rights">© Kord. All rights reserved.</p>
+    <p class="muted small" data-i18n="footer_note">Versions and notes come straight from Kord's GitHub. Nunito font (SIL Open Font License).</p>
+  </div>
 </footer>
 
-<dialog class="viewer" id="viewer">
-  <button type="button" class="viewer-close" id="viewer-close" aria-label="Fechar">
-    <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-Close"/></svg>
-  </button>
-  <button type="button" class="viewer-nav viewer-prev" id="viewer-prev" aria-label="Anterior">
-    <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-ExpandMore"/></svg>
-  </button>
-  <button type="button" class="viewer-nav viewer-next" id="viewer-next" aria-label="Próximo">
-    <svg class="ic" aria-hidden="true"><use href="img/icons.svg#i-ExpandMore"/></svg>
-  </button>
-  <img id="viewer-img" alt="">
-  <p id="viewer-cap"></p>
-</dialog>
-
+<script src="js/i18n.js" defer></script>
 <script src="js/site.js" defer></script>
 </body>
 </html>
