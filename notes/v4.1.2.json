@@ -1,0 +1,93 @@
+{
+  "version": "4.1.2",
+  "pages": [
+    {
+      "kind": "new",
+      "icon": "TouchApp",
+      "title": {
+        "en": "The share editor is an editor now",
+        "pt-BR": "Edite o compartilhamento do seu jeito",
+        "es": "Edita el compartir a tu manera",
+        "fr": "Modifiez le partage à votre façon",
+        "de": "Der Share-Editor ist jetzt ein Editor",
+        "it": "Modifica la condivisione a modo tuo",
+        "ru": "Редактор публикации стал настоящим"
+      },
+      "body": {
+        "en": "Drag every part (cover, name, lyrics, timeline, buttons, mark) with a finger, resize with two fingers or a slider, align and fade it.",
+        "pt-BR": "Arraste cada parte (capa, nome, letra, linha do tempo, botões, marca) com o dedo, redimensione com dois dedos ou um controle, alinhe e esmaeça.",
+        "es": "Arrastra cada parte (portada, nombre, letra, línea de tiempo, botones, marca) con el dedo, cambia su tamaño con dos dedos o un control, alinéala y atenúala.",
+        "fr": "Déplacez chaque élément (pochette, titre, paroles, chronologie, boutons, marque) du doigt, redimensionnez à deux doigts ou au curseur, alignez et atténuez.",
+        "de": "Ziehe jedes Teil (Cover, Name, Text, Zeitleiste, Tasten, Marke) mit dem Finger, ändere die Größe mit zwei Fingern oder per Regler, richte aus und blende ab.",
+        "it": "Trascina ogni parte (copertina, nome, testo, timeline, pulsanti, marchio) con il dito, ridimensiona con due dita o con un cursore, allinea e attenua.",
+        "ru": "Двигайте каждую часть (обложку, название, текст, шкалу, кнопки, метку) пальцем, меняйте размер двумя пальцами или ползунком, выравнивайте, затемняйте."
+      }
+    },
+    {
+      "kind": "new",
+      "icon": "Layers",
+      "title": {
+        "en": "Layers and groups",
+        "pt-BR": "Camadas e grupos",
+        "es": "Capas y grupos",
+        "fr": "Calques et groupes",
+        "de": "Ebenen und Gruppen",
+        "it": "Livelli e gruppi",
+        "ru": "Слои и группы"
+      },
+      "body": {
+        "en": "A Layers panel to reorder, lock and group parts and restore the template. Layouts are templates you can rearrange, and they remember it.",
+        "pt-BR": "Um painel de Camadas para reordenar, travar e agrupar partes e restaurar o modelo. Os layouts são modelos que você reorganiza, e eles lembram.",
+        "es": "Un panel de Capas para reordenar, bloquear y agrupar partes y restaurar la plantilla. Los diseños son plantillas que reorganizas, y lo recuerdan.",
+        "fr": "Un panneau Calques pour réordonner, verrouiller, grouper et restaurer le modèle. Les mises en page sont des modèles modifiables, et elles s'en souviennent.",
+        "de": "Ein Ebenen-Panel zum Umsortieren, Sperren und Gruppieren und um die Vorlage wiederherzustellen. Layouts sind Vorlagen, die du anordnest und die es sich merken.",
+        "it": "Un pannello Livelli per riordinare, bloccare e raggruppare le parti e ripristinare il modello. I layout sono modelli che riorganizzi e che si ricordano.",
+        "ru": "Панель слоёв: менять порядок, блокировать, группировать части и восстанавливать шаблон. Макеты это шаблоны, их можно переставлять, и они это помнят."
+      }
+    },
+    {
+      "kind": "new",
+      "icon": "Lyrics",
+      "title": {
+        "en": "Two lyric looks, faster video",
+        "pt-BR": "Duas letras, vídeo mais rápido",
+        "es": "Dos estilos de letra, vídeo más rápido",
+        "fr": "Deux paroles, vidéo plus rapide",
+        "de": "Zwei Textstile, schnelleres Video",
+        "it": "Due stili di testo, video più veloce",
+        "ru": "Два вида текста, видео быстрее"
+      },
+      "body": {
+        "en": "Choose the player's own lyrics list or the full line. The video now starts rendering while you edit, and quick share ends on the share screen with saving.",
+        "pt-BR": "Escolha a letra do player ou a linha inteira. O vídeo é feito enquanto você edita, e o compartilhar rápido termina na tela de compartilhar, com salvar.",
+        "es": "Elige la letra del reproductor o la línea completa. El video se hace mientras editas, y el compartir rápido termina en la pantalla de compartir, con guardado.",
+        "fr": "Paroles du lecteur ou ligne entière : au choix. La vidéo se prépare pendant que vous modifiez, et le partage rapide finit sur l'écran de partage.",
+        "de": "Wähle die Textliste des Players oder die ganze Zeile. Das Video entsteht schon beim Bearbeiten, Schnell-Teilen endet auf dem Teilen-Bildschirm mit Speichern.",
+        "it": "Scegli il testo del player o la riga intera. Il video si prepara mentre modifichi, e la condivisione rapida finisce nella schermata di condivisione.",
+        "ru": "Выберите список текста плеера или всю строку. Видео готовится уже во время правки, а быстрая публикация завершается на экране публикации с сохранением."
+      }
+    },
+    {
+      "kind": "changed",
+      "icon": "Album",
+      "title": {
+        "en": "Gallery saves and a new theme",
+        "pt-BR": "Salva na galeria, tema novo",
+        "es": "Guardado en galería y tema nuevo",
+        "fr": "Galerie et nouveau thème",
+        "de": "Galerie-Speichern und neues Thema",
+        "it": "Salvataggio in galleria e nuovo tema",
+        "ru": "Сохранение в галерею и новая тема"
+      },
+      "body": {
+        "en": "Saving now goes to the gallery (DCIM/Kord). Fjord is the new default theme: change it in Settings › Look.",
+        "pt-BR": "Salvar agora vai para a galeria (DCIM/Kord). Fjord é o novo tema padrão: mude em Ajustes › Aparência.",
+        "es": "Guardar ahora va a la galería (DCIM/Kord). Fjord es el nuevo tema por defecto: cámbialo en Ajustes › Apariencia.",
+        "fr": "L'enregistrement va maintenant dans la galerie (DCIM/Kord). Fjord est le nouveau thème par défaut : changez-le dans Réglages › Apparence.",
+        "de": "Gespeichert wird jetzt in der Galerie (DCIM/Kord). Fjord ist das neue Standardthema: Ändere es unter Einstellungen › Look.",
+        "it": "Il salvataggio ora va in galleria (DCIM/Kord). Fjord è il nuovo tema predefinito: cambialo in Impostazioni › Aspetto.",
+        "ru": "Теперь сохранение идёт в галерею (DCIM/Kord). Fjord новая тема по умолчанию: смените её в Настройках › Вид."
+      }
+    }
+  ]
+}

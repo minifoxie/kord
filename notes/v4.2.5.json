@@ -1,0 +1,641 @@
+{
+ "version": "4.2.5",
+ "pages": [
+  {
+   "kind": "new",
+   "icon": "Wallpaper",
+   "title": {
+    "en": "Moving wallpapers",
+    "pt-BR": "Papéis de parede dinâmicos",
+    "es": "Fondos dinámicos",
+    "fr": "Fonds animés",
+    "de": "Bewegte Hintergründe",
+    "it": "Sfondi dinamici",
+    "ru": "Живые обои"
+   },
+   "body": {
+    "en": "Ten wallpapers drawn live: slime, liquid void, hacker digits, space, aurora, rain on glass, vinyl, fireflies, skyline and ink. They take the song's colours and move with the beat or your finger.",
+    "pt-BR": "Dez papéis desenhados ao vivo: massinha, void líquido, dígitos hacker, espaço, aurora, chuva no vidro, vinil, vaga-lumes, skyline e tinta. Eles pegam as cores da música e se mexem no ritmo ou com o seu dedo.",
+    "es": "Diez fondos dibujados en vivo: plastilina, vacío líquido, dígitos hacker, espacio, aurora, lluvia en el cristal, vinilo, luciérnagas, horizonte y tinta. Toman los colores de la canción y se mueven al ritmo o con tu dedo.",
+    "fr": "Dix fonds dessinés en direct : pâte, vide liquide, chiffres hacker, espace, aurore, pluie sur la vitre, vinyle, lucioles, skyline et encre. Ils prennent les couleurs du titre et bougent au rythme ou sous le doigt.",
+    "de": "Zehn live gezeichnete Hintergründe: Knete, flüssige Leere, Hacker-Ziffern, All, Polarlicht, Regen am Fenster, Vinyl, Glühwürmchen, Skyline und Tinte. Sie nehmen die Farben des Songs und bewegen sich im Takt oder mit deinem Finger.",
+    "it": "Dieci sfondi disegnati dal vivo: pongo, vuoto liquido, cifre hacker, spazio, aurora, pioggia sul vetro, vinile, lucciole, skyline e inchiostro. Prendono i colori del brano e si muovono a ritmo o col dito.",
+    "ru": "Десять живых обоев: слайм, жидкая пустота, хакерские цифры, космос, сияние, дождь на стекле, винил, светлячки, город и чернила. Берут цвета трека и двигаются в ритм или за пальцем."
+   },
+   "demo": {
+    "durationMs": 5600,
+    "backdrop": "wallpaper",
+    "still": 3350,
+    "parts": [
+     {
+      "id": "top",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.075,
+      "w": 0.5,
+      "h": 0.022
+     },
+     {
+      "id": "a",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.13,
+      "w": 0.42,
+      "h": 0.16
+     },
+     {
+      "id": "b",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.52,
+      "y": 0.13,
+      "w": 0.42,
+      "h": 0.16
+     },
+     {
+      "id": "btn",
+      "kind": "chip",
+      "style": "button",
+      "x": 0.3,
+      "y": 0.36,
+      "w": 0.4,
+      "h": 0.05,
+      "text": {
+       "en": "Moving",
+       "pt-BR": "Dinâmico",
+       "es": "Dinámico",
+       "fr": "Animé",
+       "de": "Bewegt",
+       "it": "Dinamico",
+       "ru": "Живые"
+      },
+      "icon": "Wallpaper"
+     },
+     {
+      "id": "sheet",
+      "kind": "card",
+      "style": "sheet",
+      "x": 0,
+      "y": 0.6,
+      "w": 1,
+      "h": 0.45,
+      "hidden": true,
+      "title": {
+       "en": "Moving wallpapers",
+       "pt-BR": "Papéis dinâmicos",
+       "es": "Fondos dinámicos",
+       "fr": "Fonds animés",
+       "de": "Bewegte Hintergründe",
+       "it": "Sfondi dinamici",
+       "ru": "Живые обои"
+      },
+      "items": [
+       {
+        "en": "Slime",
+        "pt-BR": "Massinha",
+        "es": "Plastilina",
+        "fr": "Pâte",
+        "de": "Knete",
+        "it": "Pongo",
+        "ru": "Слайм"
+       },
+       {
+        "en": "Aurora",
+        "pt-BR": "Aurora",
+        "es": "Aurora",
+        "fr": "Aurore",
+        "de": "Polarlicht",
+        "it": "Aurora",
+        "ru": "Сияние"
+       },
+       {
+        "en": "Rain on glass",
+        "pt-BR": "Chuva no vidro",
+        "es": "Lluvia en el cristal",
+        "fr": "Pluie sur la vitre",
+        "de": "Regen am Fenster",
+        "it": "Pioggia sul vetro",
+        "ru": "Дождь на стекле"
+       }
+      ],
+      "icons": [
+       "Wallpaper",
+       "Wallpaper",
+       "Wallpaper"
+      ]
+     },
+     {
+      "id": "done",
+      "kind": "chip",
+      "style": "toast",
+      "x": 0.22,
+      "y": 0.86,
+      "w": 0.56,
+      "h": 0.05,
+      "hidden": true,
+      "text": {
+       "en": "Wallpaper set",
+       "pt-BR": "Papel aplicado",
+       "es": "Fondo aplicado",
+       "fr": "Fond appliqué",
+       "de": "Hintergrund gesetzt",
+       "it": "Sfondo impostato",
+       "ru": "Обои установлены"
+      },
+      "icon": "Check"
+     }
+    ],
+    "steps": [
+     {
+      "at": 800,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.385,
+      "ms": 0
+     },
+     {
+      "at": 1000,
+      "do": "show",
+      "id": "sheet"
+     },
+     {
+      "at": 2400,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.8,
+      "ms": 0
+     },
+     {
+      "at": 2700,
+      "do": "hide",
+      "id": "sheet"
+     },
+     {
+      "at": 2900,
+      "do": "show",
+      "id": "done"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "done"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "Repeat",
+   "title": {
+    "en": "Loop just one part",
+    "pt-BR": "Repita só um trecho",
+    "es": "Repite solo un tramo",
+    "fr": "Bouclez un passage",
+    "de": "Nur einen Teil wiederholen",
+    "it": "Ripeti solo un tratto",
+    "ru": "Повтор фрагмента"
+   },
+   "body": {
+    "en": "Tap repeat until the stretch icon shows, then drag across the wave: that part plays over and over until you leave it.",
+    "pt-BR": "Toque em repetir até aparecer o ícone de trecho e arraste pela onda: aquela parte toca sem parar até você sair dela.",
+    "es": "Toca repetir hasta que aparezca el icono de tramo y arrastra por la onda: esa parte suena una y otra vez hasta que salgas de ella.",
+    "fr": "Touchez répéter jusqu'à l'icône de passage, puis glissez sur l'onde : ce passage rejoue jusqu'à ce que vous en sortiez.",
+    "de": "Tippe auf Wiederholen, bis das Abschnitt-Symbol erscheint, und ziehe über die Welle: Dieser Teil läuft immer wieder, bis du ihn verlässt.",
+    "it": "Tocca ripeti finché appare l'icona del tratto e trascina sull'onda: quella parte suona a ripetizione finché non ne esci.",
+    "ru": "Нажимайте повтор до значка фрагмента и проведите по волне: эта часть играет по кругу, пока вы из неё не выйдете."
+   },
+   "demo": {
+    "durationMs": 5400,
+    "still": 3200,
+    "parts": [
+     {
+      "id": "cover",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.2,
+      "y": 0.12,
+      "w": 0.6,
+      "h": 0.27
+     },
+     {
+      "id": "song",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.25,
+      "y": 0.42,
+      "w": 0.5,
+      "h": 0.02
+     },
+     {
+      "id": "range",
+      "kind": "bar",
+      "style": "range",
+      "x": 0.08,
+      "y": 0.52,
+      "w": 0.84,
+      "h": 0.08,
+      "value": 0.05,
+      "title": {
+       "en": "Loop 1:12 – 1:31",
+       "pt-BR": "Trecho 1:12 – 1:31",
+       "es": "Tramo 1:12 – 1:31",
+       "fr": "Boucle 1:12 – 1:31",
+       "de": "Schleife 1:12 – 1:31",
+       "it": "Tratto 1:12 – 1:31",
+       "ru": "Фрагмент 1:12 – 1:31"
+      }
+     },
+     {
+      "id": "prev",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.22,
+      "y": 0.68,
+      "w": 0.1,
+      "h": 0.04
+     },
+     {
+      "id": "play",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.42,
+      "y": 0.665,
+      "w": 0.16,
+      "h": 0.07
+     },
+     {
+      "id": "rep",
+      "kind": "icon",
+      "x": 0.7,
+      "y": 0.675,
+      "w": 0.1,
+      "h": 0.05,
+      "icon": "Repeat",
+      "accent": true
+     },
+     {
+      "id": "on",
+      "kind": "chip",
+      "style": "toast",
+      "x": 0.2,
+      "y": 0.84,
+      "w": 0.6,
+      "h": 0.05,
+      "hidden": true,
+      "text": {
+       "en": "Looping this part",
+       "pt-BR": "Repetindo o trecho",
+       "es": "Repitiendo el tramo",
+       "fr": "Passage en boucle",
+       "de": "Teil in Schleife",
+       "it": "Tratto in loop",
+       "ru": "Фрагмент по кругу"
+      },
+      "icon": "Repeat"
+     }
+    ],
+    "steps": [
+     {
+      "at": 600,
+      "do": "tap",
+      "x": 0.75,
+      "y": 0.7,
+      "ms": 0
+     },
+     {
+      "at": 700,
+      "do": "pulse",
+      "id": "rep"
+     },
+     {
+      "at": 1500,
+      "do": "swipe",
+      "x": 0.35,
+      "y": 0.56,
+      "toX": 0.62,
+      "toY": 0.56,
+      "ms": 900
+     },
+     {
+      "at": 1500,
+      "do": "set",
+      "id": "range",
+      "value": 0.35,
+      "ms": 900
+     },
+     {
+      "at": 2500,
+      "do": "show",
+      "id": "on"
+     },
+     {
+      "at": 2600,
+      "do": "pulse",
+      "id": "range"
+     },
+     {
+      "at": 4500,
+      "do": "hide",
+      "id": "on"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "AutoAwesome",
+   "title": {
+    "en": "Six new openings",
+    "pt-BR": "Seis aberturas novas",
+    "es": "Seis aperturas nuevas",
+    "fr": "Six nouvelles ouvertures",
+    "de": "Sechs neue Intros",
+    "it": "Sei nuove aperture",
+    "ru": "Шесть новых заставок"
+   },
+   "body": {
+    "en": "A UFO spits the K out, Christmas snow and a Santa hat, the K in ASCII, graffiti on a brick wall, the K getting up, and a light bulb. Settings › Start.",
+    "pt-BR": "Um OVNI cospe o K, neve e gorro de Natal, o K em ASCII, grafite num muro de tijolos, o K se levantando e uma lâmpada. Ajustes › Início.",
+    "es": "Un OVNI escupe la K, nieve y gorro de Navidad, la K en ASCII, grafiti en un muro, la K levantándose y una bombilla. Ajustes › Inicio.",
+    "fr": "Un OVNI crache le K, neige et bonnet de Noël, le K en ASCII, un graffiti sur des briques, le K qui se relève et une ampoule. Réglages › Démarrage.",
+    "de": "Ein UFO spuckt das K aus, Weihnachtsschnee mit Mütze, das K in ASCII, Graffiti auf Backstein, das K steht auf, und eine Glühbirne. Einstellungen › Start.",
+    "it": "Un UFO sputa la K, neve e cappello di Natale, la K in ASCII, graffiti su un muro, la K che si alza e una lampadina. Impostazioni › Avvio.",
+    "ru": "НЛО выплёвывает K, рождественский снег и колпак, K в ASCII, граффити на кирпичах, K встаёт и лампочка. Настройки › Запуск."
+   },
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "RocketLaunch",
+      "label": {
+       "en": "UFO",
+       "pt-BR": "OVNI",
+       "es": "OVNI",
+       "fr": "OVNI",
+       "de": "UFO",
+       "it": "UFO",
+       "ru": "НЛО"
+      }
+     },
+     {
+      "icon": "AcUnit",
+      "label": {
+       "en": "Christmas",
+       "pt-BR": "Natal",
+       "es": "Navidad",
+       "fr": "Noël",
+       "de": "Weihnachten",
+       "it": "Natale",
+       "ru": "Рождество"
+      }
+     },
+     {
+      "icon": "Code",
+      "label": {
+       "en": "ASCII",
+       "pt-BR": "ASCII",
+       "es": "ASCII",
+       "fr": "ASCII",
+       "de": "ASCII",
+       "it": "ASCII",
+       "ru": "ASCII"
+      }
+     },
+     {
+      "icon": "Palette",
+      "label": {
+       "en": "Graffiti",
+       "pt-BR": "Grafite",
+       "es": "Grafiti",
+       "fr": "Graffiti",
+       "de": "Graffiti",
+       "it": "Graffiti",
+       "ru": "Граффити"
+      },
+      "accent": true
+     },
+     {
+      "icon": "Lightbulb",
+      "label": {
+       "en": "Bulb",
+       "pt-BR": "Lâmpada",
+       "es": "Bombilla",
+       "fr": "Ampoule",
+       "de": "Birne",
+       "it": "Lampadina",
+       "ru": "Лампа"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "Album",
+   "title": {
+    "en": "Your player, your way",
+    "pt-BR": "Seu player do seu jeito",
+    "es": "Tu reproductor a tu manera",
+    "fr": "Votre lecteur, à votre façon",
+    "de": "Dein Player, wie du willst",
+    "it": "Il tuo player, a modo tuo",
+    "ru": "Плеер под вас"
+   },
+   "body": {
+    "en": "Seven new cover styles, a queue button beside the Dot (right, left or off), pinch to zoom the Dynamic Lyrics, and a cartoon die for shuffle.",
+    "pt-BR": "Sete estilos novos de capa, um botão da fila ao lado do Dot (direita, esquerda ou desligado), pinça para dar zoom na Letra Dinâmica e um dado cartoon no aleatório.",
+    "es": "Siete estilos nuevos de portada, un botón de cola junto al Dot (derecha, izquierda o apagado), pellizca para ampliar la Letra Dinámica y un dado de dibujos para el aleatorio.",
+    "fr": "Sept nouveaux styles de pochette, un bouton de file à côté du Dot (droite, gauche ou masqué), pincez pour zoomer les Paroles dynamiques et un dé cartoon pour l'aléatoire.",
+    "de": "Sieben neue Cover-Stile, eine Warteschlangen-Taste neben dem Dot (rechts, links oder aus), Zoom mit zwei Fingern in den Dynamischen Lyrics und ein Comic-Würfel für Zufall.",
+    "it": "Sette nuovi stili di copertina, un pulsante coda accanto al Dot (destra, sinistra o spento), pizzica per lo zoom nel Testo dinamico e un dado cartoon per la riproduzione casuale.",
+    "ru": "Семь новых стилей обложки, кнопка очереди рядом с Dot (справа, слева или нет), зум щипком в Динамическом тексте и мультяшный кубик для перемешивания."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "Album",
+      "label": {
+       "en": "Cover styles",
+       "pt-BR": "Estilos de capa",
+       "es": "Estilos de portada",
+       "fr": "Styles de pochette",
+       "de": "Cover-Stile",
+       "it": "Stili copertina",
+       "ru": "Стили обложки"
+      }
+     },
+     {
+      "icon": "QueueMusic",
+      "label": {
+       "en": "Queue button",
+       "pt-BR": "Botão da fila",
+       "es": "Botón de cola",
+       "fr": "Bouton de file",
+       "de": "Warteschlange",
+       "it": "Pulsante coda",
+       "ru": "Кнопка очереди"
+      }
+     },
+     {
+      "icon": "Fullscreen",
+      "label": {
+       "en": "Lyrics zoom",
+       "pt-BR": "Zoom na letra",
+       "es": "Zoom en la letra",
+       "fr": "Zoom des paroles",
+       "de": "Lyrics-Zoom",
+       "it": "Zoom del testo",
+       "ru": "Зум текста"
+      }
+     },
+     {
+      "icon": "Shuffle",
+      "label": {
+       "en": "Cartoon die",
+       "pt-BR": "Dado cartoon",
+       "es": "Dado de dibujos",
+       "fr": "Dé cartoon",
+       "de": "Comic-Würfel",
+       "it": "Dado cartoon",
+       "ru": "Мультяшный кубик"
+      },
+      "accent": true
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "TextFields",
+   "title": {
+    "en": "15 fonts and 5 icon packs",
+    "pt-BR": "15 fontes e 5 pacotes de ícones",
+    "es": "15 fuentes y 5 paquetes de iconos",
+    "fr": "15 polices et 5 packs d'icônes",
+    "de": "15 Schriften und 5 Icon-Pakete",
+    "it": "15 font e 5 pacchetti di icone",
+    "ru": "15 шрифтов и 5 наборов иконок"
+   },
+   "body": {
+    "en": "Pixel, horror, retro, neon and clean fonts, plus Tabler, Remix, Iconoir, Hugeicons and Bootstrap icons, all free to use. Settings › Look.",
+    "pt-BR": "Fontes pixel, terror, retrô, neon e limpas, e ícones Tabler, Remix, Iconoir, Hugeicons e Bootstrap, todos livres. Ajustes › Aparência.",
+    "es": "Fuentes pixel, terror, retro, neón y limpias, más iconos Tabler, Remix, Iconoir, Hugeicons y Bootstrap, todos libres. Ajustes › Apariencia.",
+    "fr": "Polices pixel, horreur, rétro, néon et sobres, plus les icônes Tabler, Remix, Iconoir, Hugeicons et Bootstrap, toutes libres. Réglages › Apparence.",
+    "de": "Pixel-, Horror-, Retro-, Neon- und klare Schriften, dazu Tabler-, Remix-, Iconoir-, Hugeicons- und Bootstrap-Icons, alle frei. Einstellungen › Look.",
+    "it": "Font pixel, horror, retrò, neon e pulite, più le icone Tabler, Remix, Iconoir, Hugeicons e Bootstrap, tutte libere. Impostazioni › Aspetto.",
+    "ru": "Пиксельные, хоррор, ретро, неоновые и строгие шрифты, а также иконки Tabler, Remix, Iconoir, Hugeicons и Bootstrap, все свободные. Настройки › Вид."
+   },
+   "visual": {
+    "kind": "stat",
+    "items": [
+     {
+      "icon": "TextFields",
+      "value": "15",
+      "label": {
+       "en": "fonts",
+       "pt-BR": "fontes",
+       "es": "fuentes",
+       "fr": "polices",
+       "de": "Schriften",
+       "it": "font",
+       "ru": "шрифтов"
+      },
+      "accent": true
+     },
+     {
+      "icon": "Category",
+      "value": "5",
+      "label": {
+       "en": "icon packs",
+       "pt-BR": "pacotes de ícones",
+       "es": "paquetes de iconos",
+       "fr": "packs d'icônes",
+       "de": "Icon-Pakete",
+       "it": "pacchetti di icone",
+       "ru": "наборов иконок"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "fixed",
+   "icon": "Verified",
+   "title": {
+    "en": "Steadier on every phone",
+    "pt-BR": "Mais estável em todo celular",
+    "es": "Más estable en cada móvil",
+    "fr": "Plus stable sur chaque téléphone",
+    "de": "Stabiler auf jedem Handy",
+    "it": "Più stabile su ogni telefono",
+    "ru": "Стабильнее на любом телефоне"
+   },
+   "body": {
+    "en": "Songs play on the first try. Fixes for older phones (Android 9 lens, covers, share editor, widget), faster sharing, a queue that follows shuffle, previous restarts the song, songs removed from synced playlists stay out, and better song matching.",
+    "pt-BR": "As músicas tocam de primeira. Correções para celulares antigos (lente no Android 9, capas, editor de compartilhar, widget), compartilhar mais rápido, fila que respeita o aleatório, voltar reinicia a música, músicas removidas de playlists sincronizadas não voltam, e busca de músicas mais certeira.",
+    "es": "Las canciones suenan a la primera. Arreglos para móviles antiguos (lente en Android 9, portadas, editor de compartir, widget), compartir más rápido, una cola que respeta el aleatorio, anterior reinicia la canción, las quitadas de listas sincronizadas no vuelven, y mejor búsqueda de canciones.",
+    "fr": "Les titres se lancent du premier coup. Correctifs pour les anciens téléphones (loupe sous Android 9, pochettes, éditeur de partage, widget), partage plus rapide, file qui suit l'aléatoire, précédent relance le titre, les titres retirés des playlists synchronisées n'y reviennent pas, et meilleure correspondance.",
+    "de": "Songs starten beim ersten Mal. Fixes für ältere Handys (Linse unter Android 9, Cover, Share-Editor, Widget), schnelleres Teilen, eine Warteschlange, die Zufall folgt, Zurück startet den Song neu, aus synchronisierten Playlists entfernte Songs bleiben draußen, und bessere Song-Zuordnung.",
+    "it": "I brani partono al primo colpo. Correzioni per telefoni datati (lente su Android 9, copertine, editor di condivisione, widget), condivisione più veloce, coda che segue la riproduzione casuale, indietro riavvia il brano, i brani tolti dalle playlist sincronizzate restano fuori, e abbinamento migliore.",
+    "ru": "Треки играют с первого раза. Исправления для старых телефонов (линза на Android 9, обложки, редактор публикации, виджет), быстрее публикация, очередь учитывает перемешивание, «назад» перезапускает трек, удалённые из синхронизированных плейлистов не возвращаются, точнее поиск треков."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "PlayArrow",
+      "label": {
+       "en": "First-try playback",
+       "pt-BR": "Toca de primeira",
+       "es": "Suena a la primera",
+       "fr": "Lecture immédiate",
+       "de": "Startet sofort",
+       "it": "Parte subito",
+       "ru": "С первого раза"
+      },
+      "accent": true
+     },
+     {
+      "icon": "PhoneAndroid",
+      "label": {
+       "en": "Old phones",
+       "pt-BR": "Celulares antigos",
+       "es": "Móviles antiguos",
+       "fr": "Anciens téléphones",
+       "de": "Ältere Handys",
+       "it": "Telefoni datati",
+       "ru": "Старые телефоны"
+      }
+     },
+     {
+      "icon": "Share",
+      "label": {
+       "en": "Faster sharing",
+       "pt-BR": "Compartilhar rápido",
+       "es": "Compartir rápido",
+       "fr": "Partage rapide",
+       "de": "Schneller teilen",
+       "it": "Condivisione rapida",
+       "ru": "Быстрее публикация"
+      }
+     },
+     {
+      "icon": "Shuffle",
+      "label": {
+       "en": "Queue and shuffle",
+       "pt-BR": "Fila e aleatório",
+       "es": "Cola y aleatorio",
+       "fr": "File et aléatoire",
+       "de": "Warteschlange",
+       "it": "Coda e casuale",
+       "ru": "Очередь"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

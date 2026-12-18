@@ -1,5 +1,33 @@
 [
     {
+        "tag_name":  "v4.3.0",
+        "name":  "Kord 4.3.0",
+        "published_at":  "2026-12-18T07:36:49Z",
+        "body":  "## Novidades\n- Um Dot novo\n- Segure para repetir um trecho\n- Chuva em vidro de verdade\n- Aberturas em 3D de verdade\n- Seu player, do seu jeito\n- Mais rápido e estável\n\n## What\u0027s new\n- A new Dot\n- Hold to loop a part\n- Rain on real glass\n- Openings in real 3D\n- Your player, your way\n- Quicker and steadier\n\nBaixe o arquivo Kord-v4.3.0.apk. Os arquivos \"Source code\" são gerados pelo GitHub automaticamente e não contêm o app.\nDownload Kord-v4.3.0.apk. The \"Source code\" files are added by GitHub automatically and do not contain the app.",
+        "html_url":  "https://github.com/minifoxie/kord/releases/tag/v4.3.0",
+        "sha256":  "d504e2f3789b14340841cd7195178965c740d4130b4b848723d2cddd90eb6f04",
+        "assets":  [
+                       {
+                           "name":  "Kord-v4.3.0.apk",
+                           "size":  11097964,
+                           "download_count":  0,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v4.3.0/Kord-v4.3.0.apk"
+                       },
+                       {
+                           "name":  "Kord-v4.3.0.apk.sha256",
+                           "size":  82,
+                           "download_count":  0,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v4.3.0/Kord-v4.3.0.apk.sha256"
+                       },
+                       {
+                           "name":  "whatsnew.json",
+                           "size":  26634,
+                           "download_count":  0,
+                           "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v4.3.0/whatsnew.json"
+                       }
+                   ]
+    },
+    {
         "tag_name":  "v4.1.1",
         "name":  "Kord 4.1.1",
         "published_at":  "2026-12-12T17:31:03Z",
@@ -10,19 +38,19 @@
                        {
                            "name":  "Kord-v4.1.1.apk",
                            "size":  9857857,
-                           "download_count":  0,
+                           "download_count":  18,
                            "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v4.1.1/Kord-v4.1.1.apk"
                        },
                        {
                            "name":  "Kord-v4.1.1.apk.sha256",
                            "size":  82,
-                           "download_count":  0,
+                           "download_count":  13,
                            "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v4.1.1/Kord-v4.1.1.apk.sha256"
                        },
                        {
                            "name":  "whatsnew.json",
                            "size":  76332,
-                           "download_count":  0,
+                           "download_count":  12,
                            "browser_download_url":  "https://github.com/minifoxie/kord/releases/download/v4.1.1/whatsnew.json"
                        }
                    ]
