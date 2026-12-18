@@ -1,0 +1,608 @@
+{
+ "version": "4.4.0",
+ "pages": [
+  {
+   "kind": "new",
+   "icon": "Wallpaper",
+   "title": {
+    "en": "A tidier wallpaper picker",
+    "pt-BR": "Escolha de wallpaper organizada",
+    "es": "Selector de fondos ordenado",
+    "fr": "Choix du fond mieux rangé",
+    "de": "Aufgeräumte Hintergrundwahl",
+    "it": "Scelta dello sfondo ordinata",
+    "ru": "Удобный выбор обоев"
+   },
+   "body": {
+    "en": "Moving wallpapers open in a sheet like the playlist editor: the chosen one big and moving with what it does, then style, colours, motion and adjustments in their own groups. Every change shows at once.",
+    "pt-BR": "Os wallpapers animados abrem numa folha como a criação de playlist: o escolhido grande e em movimento, com o que ele faz, e depois estilo, cores, movimento e ajustes, cada um no seu grupo. Toda mudança aparece na hora.",
+    "es": "Los fondos animados se abren en una hoja como el editor de listas: el elegido en grande y en movimiento, con lo que hace, y luego estilo, colores, movimiento y ajustes, cada uno en su grupo. Cada cambio se ve al instante.",
+    "fr": "Les fonds animés s'ouvrent dans un panneau comme l'éditeur de playlist : celui choisi en grand et en mouvement, avec ce qu'il fait, puis style, couleurs, mouvement et réglages, chacun dans son groupe. Chaque changement se voit tout de suite.",
+    "de": "Bewegte Hintergründe öffnen sich in einem Blatt wie der Playlist-Editor: der gewählte groß und in Bewegung, mit dem, was er tut, dann Stil, Farben, Bewegung und Anpassen in eigenen Gruppen. Jede Änderung wirkt sofort.",
+    "it": "Gli sfondi animati si aprono in un pannello come l'editor delle playlist: quello scelto in grande e in movimento, con cosa fa, poi stile, colori, movimento e regolazioni, ognuno nel suo gruppo. Ogni modifica si vede subito.",
+    "ru": "Живые обои открываются в панели, как редактор плейлиста: выбранные крупно и в движении, с описанием, а ниже стиль, цвета, движение и настройки, каждое в своей группе. Изменения видны сразу."
+   },
+   "demo": {
+    "durationMs": 5400,
+    "backdrop": "wallpaper",
+    "still": 3000,
+    "parts": [
+     {
+      "id": "top",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.075,
+      "w": 0.5,
+      "h": 0.022
+     },
+     {
+      "id": "a",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.13,
+      "w": 0.88,
+      "h": 0.12
+     },
+     {
+      "id": "btn",
+      "kind": "chip",
+      "style": "button",
+      "x": 0.3,
+      "y": 0.3,
+      "w": 0.4,
+      "h": 0.05,
+      "text": {
+       "en": "Moving",
+       "pt-BR": "Dinâmico",
+       "es": "Dinámico",
+       "fr": "Animé",
+       "de": "Bewegt",
+       "it": "Dinamico",
+       "ru": "Живые"
+      },
+      "icon": "Wallpaper"
+     },
+     {
+      "id": "sheet",
+      "kind": "card",
+      "style": "sheet",
+      "x": 0,
+      "y": 0.5,
+      "w": 1,
+      "h": 0.55,
+      "hidden": true,
+      "title": {
+       "en": "Moving wallpapers",
+       "pt-BR": "Papéis de parede dinâmicos",
+       "es": "Fondos dinámicos",
+       "fr": "Fonds animés",
+       "de": "Bewegte Hintergründe",
+       "it": "Sfondi dinamici",
+       "ru": "Живые обои"
+      },
+      "items": [
+       {
+        "en": "Style",
+        "pt-BR": "Estilo",
+        "es": "Estilo",
+        "fr": "Style",
+        "de": "Stil",
+        "it": "Stile",
+        "ru": "Стиль"
+       },
+       {
+        "en": "Colours",
+        "pt-BR": "Cores",
+        "es": "Colores",
+        "fr": "Couleurs",
+        "de": "Farben",
+        "it": "Colori",
+        "ru": "Цвета"
+       },
+       {
+        "en": "Movement",
+        "pt-BR": "Movimento",
+        "es": "Movimiento",
+        "fr": "Mouvement",
+        "de": "Bewegung",
+        "it": "Movimento",
+        "ru": "Движение"
+       },
+       {
+        "en": "Adjust",
+        "pt-BR": "Ajustes",
+        "es": "Ajustes",
+        "fr": "Réglages",
+        "de": "Anpassen",
+        "it": "Regolazioni",
+        "ru": "Настройки"
+       }
+      ],
+      "icons": [
+       "Wallpaper",
+       "Palette",
+       "AutoAwesome",
+       "Tune"
+      ]
+     }
+    ],
+    "steps": [
+     {
+      "at": 800,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.325,
+      "ms": 0
+     },
+     {
+      "at": 1000,
+      "do": "show",
+      "id": "sheet"
+     },
+     {
+      "at": 2300,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.69,
+      "ms": 0
+     },
+     {
+      "at": 4500,
+      "do": "hide",
+      "id": "sheet"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "WaterDrop",
+   "title": {
+    "en": "Rain that really runs",
+    "pt-BR": "Chuva que escorre de verdade",
+    "es": "Lluvia que corre de verdad",
+    "fr": "Une pluie qui coule vraiment",
+    "de": "Regen, der wirklich rinnt",
+    "it": "Pioggia che scorre davvero",
+    "ru": "Дождь, который правда стекает"
+   },
+   "body": {
+    "en": "The drops are clear water that bend the fogged glass, and they come apart as they slide: bits stay behind on the glass and the drop melts away. Each one leaves a clear, visible trail through the fog.",
+    "pt-BR": "As gotas são água transparente que entorta o vidro embaçado e se desfazem enquanto escorrem: pedacinhos ficam no vidro e a gota vai derretendo. Cada uma deixa um rastro limpo e bem visível no embaçado.",
+    "es": "Las gotas son agua transparente que curva el cristal empañado y se deshacen al bajar: quedan trocitos en el cristal y la gota se va derritiendo. Cada una deja un rastro limpio y bien visible.",
+    "fr": "Les gouttes sont de l'eau claire qui courbe la vitre embuée, et elles se défont en glissant : des morceaux restent sur la vitre et la goutte fond. Chacune laisse une trace nette et bien visible.",
+    "de": "Die Tropfen sind klares Wasser, das das beschlagene Glas biegt, und sie zerfallen beim Rinnen: Stückchen bleiben am Glas, der Tropfen schmilzt. Jeder hinterlässt eine klare, gut sichtbare Spur.",
+    "it": "Le gocce sono acqua chiara che piega il vetro appannato e si sfaldano scendendo: pezzetti restano sul vetro e la goccia si scioglie. Ognuna lascia una scia pulita e ben visibile.",
+    "ru": "Капли — прозрачная вода, искажающая запотевшее стекло, и они распадаются на ходу: кусочки остаются на стекле, а капля тает. Каждая оставляет чистый, хорошо заметный след."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "WaterDrop",
+      "label": {
+       "en": "Clear drops",
+       "pt-BR": "Gotas transparentes",
+       "es": "Gotas transparentes",
+       "fr": "Gouttes claires",
+       "de": "Klare Tropfen",
+       "it": "Gocce chiare",
+       "ru": "Прозрачные капли"
+      },
+      "accent": true
+     },
+     {
+      "icon": "Layers",
+      "label": {
+       "en": "Visible trail",
+       "pt-BR": "Rastro visível",
+       "es": "Rastro visible",
+       "fr": "Trace visible",
+       "de": "Sichtbare Spur",
+       "it": "Scia visibile",
+       "ru": "Видимый след"
+      }
+     },
+     {
+      "icon": "AutoAwesome",
+      "label": {
+       "en": "They come apart",
+       "pt-BR": "Elas se desfazem",
+       "es": "Se deshacen",
+       "fr": "Elles se défont",
+       "de": "Sie zerfallen",
+       "it": "Si sfaldano",
+       "ru": "Распадаются"
+      }
+     },
+     {
+      "icon": "PhotoLibrary",
+      "label": {
+       "en": "Your own photo",
+       "pt-BR": "Sua própria foto",
+       "es": "Tu propia foto",
+       "fr": "Votre photo",
+       "de": "Dein Foto",
+       "it": "La tua foto",
+       "ru": "Ваше фото"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "BlurOn",
+   "title": {
+    "en": "Blur in more places",
+    "pt-BR": "Blur em mais lugares",
+    "es": "Desenfoque en más sitios",
+    "fr": "Du flou à plus d'endroits",
+    "de": "Unschärfe an mehr Stellen",
+    "it": "Sfocatura in più punti",
+    "ru": "Размытие в новых местах"
+   },
+   "body": {
+    "en": "Over a wallpaper, the settings cards and the quick tiles at the top are frosted glass now. The blur under the Dot no longer goes missing when you close the player quickly, and pop-ups blur again as soon as the phone allows it.",
+    "pt-BR": "Sobre um wallpaper, os cartões das configurações e os atalhos rápidos do topo agora são vidro fosco. O blur do Dot não some mais quando você fecha o player rápido, e os pop-ups voltam a desfocar assim que o celular permite.",
+    "es": "Sobre un fondo, las tarjetas de ajustes y los accesos rápidos de arriba ahora son cristal esmerilado. El desenfoque del Dot ya no desaparece al cerrar el reproductor rápido, y las ventanas vuelven a desenfocar en cuanto el móvil lo permite.",
+    "fr": "Sur un fond, les cartes des réglages et les raccourcis du haut sont maintenant en verre dépoli. Le flou du Dot ne disparaît plus quand vous fermez vite le lecteur, et les fenêtres floutent à nouveau dès que le téléphone le permet.",
+    "de": "Über einem Hintergrund sind die Einstellungskarten und die Schnellkacheln oben jetzt Milchglas. Die Unschärfe unter dem Dot verschwindet nicht mehr, wenn du den Player schnell schließt, und Pop-ups werden wieder unscharf, sobald das Handy es erlaubt.",
+    "it": "Sopra uno sfondo, le schede delle impostazioni e le scorciatoie in alto ora sono vetro smerigliato. La sfocatura del Dot non sparisce più chiudendo in fretta il player, e i popup tornano a sfocare appena il telefono lo consente.",
+    "ru": "Поверх обоев карточки настроек и быстрые плитки сверху теперь из матового стекла. Размытие под Dot больше не пропадает при быстром закрытии плеера, а всплывающие окна снова размываются, как только телефон это позволяет."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "Settings",
+      "label": {
+       "en": "Settings cards",
+       "pt-BR": "Cartões de ajustes",
+       "es": "Tarjetas de ajustes",
+       "fr": "Cartes réglages",
+       "de": "Einstellungskarten",
+       "it": "Schede impostazioni",
+       "ru": "Карточки настроек"
+      },
+      "accent": true
+     },
+     {
+      "icon": "GridView",
+      "label": {
+       "en": "Quick tiles",
+       "pt-BR": "Atalhos rápidos",
+       "es": "Accesos rápidos",
+       "fr": "Raccourcis",
+       "de": "Schnellkacheln",
+       "it": "Scorciatoie",
+       "ru": "Быстрые плитки"
+      }
+     },
+     {
+      "icon": "MoreVert",
+      "label": {
+       "en": "Steady under the Dot",
+       "pt-BR": "Firme sob o Dot",
+       "es": "Firme bajo el Dot",
+       "fr": "Stable sous le Dot",
+       "de": "Stabil unterm Dot",
+       "it": "Stabile sotto il Dot",
+       "ru": "Стабильно под Dot"
+      }
+     },
+     {
+      "icon": "Layers",
+      "label": {
+       "en": "Pop-ups blur again",
+       "pt-BR": "Pop-ups desfocam",
+       "es": "Ventanas desenfocan",
+       "fr": "Fenêtres floutées",
+       "de": "Pop-ups unscharf",
+       "it": "Popup sfocati",
+       "ru": "Окна размыты"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "MoreVert",
+   "title": {
+    "en": "A tidier player menu",
+    "pt-BR": "Menu do player organizado",
+    "es": "Menú del reproductor ordenado",
+    "fr": "Menu du lecteur mieux rangé",
+    "de": "Aufgeräumtes Player-Menü",
+    "it": "Menu del player ordinato",
+    "ru": "Удобное меню плеера"
+   },
+   "body": {
+    "en": "The player's ⋮ menu is in groups: Song (playlist, artist's channel), Tools (speed, sleep timer, equalizer, with what is on shown beside them), Lyrics with its look inside, and Share.",
+    "pt-BR": "O menu ⋮ do player está em grupos: Música (playlist, canal do artista), Ferramentas (velocidade, timer, equalizador, mostrando o que está ligado), Letra com o estilo dentro, e Compartilhar.",
+    "es": "El menú ⋮ del reproductor está en grupos: Canción (lista, canal del artista), Herramientas (velocidad, temporizador, ecualizador, con lo activo al lado), Letra con su estilo dentro, y Compartir.",
+    "fr": "Le menu ⋮ du lecteur est en groupes : Titre (playlist, chaîne de l'artiste), Outils (vitesse, minuterie, égaliseur, avec ce qui est actif à côté), Paroles avec leur style dedans, et Partager.",
+    "de": "Das ⋮-Menü des Players ist gruppiert: Song (Playlist, Kanal des Künstlers), Werkzeuge (Tempo, Timer, Equalizer, Aktives daneben), Songtext mit seinem Stil darin, und Teilen.",
+    "it": "Il menu ⋮ del player è a gruppi: Brano (playlist, canale dell'artista), Strumenti (velocità, timer, equalizzatore, con ciò che è attivo accanto), Testo con il suo stile dentro, e Condividi.",
+    "ru": "Меню ⋮ плеера разбито на группы: Трек (плейлист, канал артиста), Инструменты (скорость, таймер, эквалайзер, с включённым рядом), Текст со стилем внутри и Поделиться."
+   },
+   "demo": {
+    "durationMs": 5200,
+    "still": 2800,
+    "parts": [
+     {
+      "id": "cover",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.2,
+      "y": 0.1,
+      "w": 0.6,
+      "h": 0.27
+     },
+     {
+      "id": "song",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.25,
+      "y": 0.4,
+      "w": 0.5,
+      "h": 0.02
+     },
+     {
+      "id": "more",
+      "kind": "icon",
+      "x": 0.82,
+      "y": 0.39,
+      "w": 0.1,
+      "h": 0.045,
+      "icon": "MoreVert"
+     },
+     {
+      "id": "play",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.42,
+      "y": 0.47,
+      "w": 0.16,
+      "h": 0.07
+     },
+     {
+      "id": "sheet",
+      "kind": "card",
+      "style": "sheet",
+      "x": 0,
+      "y": 0.5,
+      "w": 1,
+      "h": 0.55,
+      "hidden": true,
+      "items": [
+       {
+        "en": "Song",
+        "pt-BR": "Música",
+        "es": "Canción",
+        "fr": "Morceau",
+        "de": "Song",
+        "it": "Brano",
+        "ru": "Трек"
+       },
+       {
+        "en": "Tools",
+        "pt-BR": "Ferramentas",
+        "es": "Herramientas",
+        "fr": "Outils",
+        "de": "Werkzeuge",
+        "it": "Strumenti",
+        "ru": "Инструменты"
+       },
+       {
+        "en": "Lyrics",
+        "pt-BR": "Letra",
+        "es": "Letra",
+        "fr": "Paroles",
+        "de": "Songtext",
+        "it": "Testo",
+        "ru": "Текст"
+       },
+       {
+        "en": "Share",
+        "pt-BR": "Compartilhar",
+        "es": "Compartir",
+        "fr": "Partager",
+        "de": "Teilen",
+        "it": "Condividi",
+        "ru": "Поделиться"
+       }
+      ],
+      "icons": [
+       "MusicNote",
+       "Tune",
+       "Lyrics",
+       "Share"
+      ]
+     }
+    ],
+    "steps": [
+     {
+      "at": 700,
+      "do": "tap",
+      "x": 0.87,
+      "y": 0.41,
+      "ms": 0
+     },
+     {
+      "at": 900,
+      "do": "show",
+      "id": "sheet"
+     },
+     {
+      "at": 2200,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.66,
+      "ms": 0
+     },
+     {
+      "at": 4400,
+      "do": "hide",
+      "id": "sheet"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "Share",
+   "title": {
+    "en": "Sharing tells you each step",
+    "pt-BR": "O compartilhamento diz cada etapa",
+    "es": "Compartir te dice cada paso",
+    "fr": "Le partage dit chaque étape",
+    "de": "Teilen zeigt jeden Schritt",
+    "it": "La condivisione dice ogni passo",
+    "ru": "Отправка показывает каждый шаг"
+   },
+   "body": {
+    "en": "Making a video now shows what it is doing (getting the song with its %, the sound, the lyrics, the video), how long so far, and a light runs along its bar. It also gets the frames ready ahead, so it starts sooner.",
+    "pt-BR": "Ao gerar um vídeo, ele mostra o que está fazendo (buscando a música com o %, o som, a letra, o vídeo), quanto tempo já passou, e uma luz corre pela barra. Ele também prepara os quadros antes, então começa mais rápido.",
+    "es": "Al crear un vídeo muestra qué está haciendo (buscando la canción con su %, el sonido, la letra, el vídeo), cuánto lleva, y una luz recorre la barra. También prepara los cuadros antes, así empieza antes.",
+    "fr": "En créant une vidéo, il montre ce qu'il fait (récupère le titre avec son %, le son, les paroles, la vidéo), depuis combien de temps, et une lumière parcourt la barre. Il prépare aussi les images à l'avance, donc démarre plus vite.",
+    "de": "Beim Erstellen eines Videos zeigt es, was es gerade tut (Song holen mit %, Ton, Songtext, Video), wie lange schon, und ein Licht läuft über den Balken. Es bereitet die Bilder vorher vor und startet so schneller.",
+    "it": "Creando un video mostra cosa sta facendo (prende il brano con la %, il suono, il testo, il video), da quanto tempo, e una luce scorre sulla barra. Prepara anche i fotogrammi prima, quindi parte prima.",
+    "ru": "При создании видео видно, что происходит (загрузка трека с %, звук, текст, видео), сколько прошло времени, а по полосе бежит свет. Кадры готовятся заранее, поэтому старт быстрее."
+   },
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "Download",
+      "label": {
+       "en": "Getting the song",
+       "pt-BR": "Buscando a música",
+       "es": "Obteniendo la canción",
+       "fr": "Récupération du morceau",
+       "de": "Song wird geladen",
+       "it": "Recupero del brano",
+       "ru": "Загрузка трека"
+      },
+      "accent": true
+     },
+     {
+      "icon": "MusicNote",
+      "label": {
+       "en": "Preparing the sound",
+       "pt-BR": "Preparando o som",
+       "es": "Preparando el sonido",
+       "fr": "Préparation du son",
+       "de": "Ton wird vorbereitet",
+       "it": "Preparazione del suono",
+       "ru": "Подготовка звука"
+      }
+     },
+     {
+      "icon": "Lyrics",
+      "label": {
+       "en": "Laying out the lyrics",
+       "pt-BR": "Montando a letra",
+       "es": "Componiendo la letra",
+       "fr": "Mise en page des paroles",
+       "de": "Songtext wird gesetzt",
+       "it": "Impaginazione del testo",
+       "ru": "Раскладка текста"
+      }
+     },
+     {
+      "icon": "Movie",
+      "label": {
+       "en": "Drawing the video",
+       "pt-BR": "Desenhando o vídeo",
+       "es": "Dibujando el vídeo",
+       "fr": "Dessin de la vidéo",
+       "de": "Video wird gezeichnet",
+       "it": "Disegno del video",
+       "ru": "Отрисовка видео"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "fixed",
+   "icon": "Verified",
+   "title": {
+    "en": "Smoother",
+    "pt-BR": "Mais fluido",
+    "es": "Más fluido",
+    "fr": "Plus fluide",
+    "de": "Flüssiger",
+    "it": "Più fluido",
+    "ru": "Плавнее"
+   },
+   "body": {
+    "en": "The hacker digits glide instead of jumping row by row. The loop bar is thicker, shorter and higher, and shows only when you hold the timeline. The download window opens in the middle of the screen.",
+    "pt-BR": "Os dígitos hacker deslizam em vez de pular de linha em linha. A barrinha do loop está mais grossa, mais curta e mais alta, e só aparece quando você segura a linha do tempo. A janela de download abre no meio da tela.",
+    "es": "Los dígitos hacker se deslizan en vez de saltar de fila en fila. La barrita del bucle es más gruesa, corta y alta, y solo aparece al mantener la línea de tiempo. La ventana de descarga se abre en el centro.",
+    "fr": "Les chiffres hacker glissent au lieu de sauter de ligne en ligne. La barre de boucle est plus épaisse, plus courte et plus haute, et n'apparaît qu'en maintenant la barre de lecture. La fenêtre de téléchargement s'ouvre au centre.",
+    "de": "Die Hacker-Ziffern gleiten statt Zeile für Zeile zu springen. Der Schleifenbalken ist dicker, kürzer und höher und erscheint nur beim Halten der Zeitleiste. Das Download-Fenster öffnet sich in der Mitte.",
+    "it": "Le cifre hacker scorrono invece di saltare di riga in riga. La barra del loop è più spessa, corta e alta, e appare solo tenendo premuta la barra. La finestra di download si apre al centro.",
+    "ru": "Хакерские цифры скользят, а не прыгают по строкам. Полоска повтора толще, короче и выше и появляется только при удержании шкалы. Окно загрузки открывается по центру."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "Code",
+      "label": {
+       "en": "Hacker glides",
+       "pt-BR": "Hacker desliza",
+       "es": "Hacker fluido",
+       "fr": "Hacker fluide",
+       "de": "Hacker gleitet",
+       "it": "Hacker fluido",
+       "ru": "Хакер плавно"
+      },
+      "accent": true
+     },
+     {
+      "icon": "Repeat",
+      "label": {
+       "en": "Clearer loop bar",
+       "pt-BR": "Barra do loop",
+       "es": "Barra del bucle",
+       "fr": "Barre de boucle",
+       "de": "Schleifenbalken",
+       "it": "Barra del loop",
+       "ru": "Полоска повтора"
+      }
+     },
+     {
+      "icon": "Download",
+      "label": {
+       "en": "Download centered",
+       "pt-BR": "Download no centro",
+       "es": "Descarga centrada",
+       "fr": "Téléchargement centré",
+       "de": "Download mittig",
+       "it": "Download al centro",
+       "ru": "Загрузка по центру"
+      }
+     },
+     {
+      "icon": "Bolt",
+      "label": {
+       "en": "Faster start",
+       "pt-BR": "Começa mais rápido",
+       "es": "Arranca antes",
+       "fr": "Démarre plus vite",
+       "de": "Startet schneller",
+       "it": "Parte prima",
+       "ru": "Быстрый старт"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
