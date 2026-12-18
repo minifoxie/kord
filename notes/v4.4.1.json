@@ -1,0 +1,1859 @@
+{
+ "version": "4.4.1",
+ "pages": [
+  {
+   "kind": "new",
+   "icon": "Wallpaper",
+   "title": {
+    "en": "Swipe through wallpapers",
+    "pt-BR": "Deslize pelos wallpapers",
+    "es": "Desliza entre fondos",
+    "fr": "Faites défiler les fonds",
+    "de": "Durch Hintergründe wischen",
+    "it": "Scorri tra gli sfondi",
+    "ru": "Листайте обои"
+   },
+   "body": {
+    "en": "Moving wallpapers open as a gallery: swipe and the one in the middle comes alive. Its options are folded in drawers, only the ones it really uses, and nothing changes until you tap Apply.",
+    "pt-BR": "Os wallpapers animados abrem como uma galeria: deslize e o do meio ganha vida. As opções ficam em gavetas, só as que ele usa de verdade, e nada muda até você tocar em Aplicar.",
+    "es": "Los fondos animados se abren como una galería: desliza y el del centro cobra vida. Sus opciones van en cajones, solo las que usa de verdad, y nada cambia hasta que tocas Aplicar.",
+    "fr": "Les fonds animés s'ouvrent en galerie : faites glisser et celui du milieu s'anime. Ses options sont rangées dans des tiroirs, seulement celles qu'il utilise, et rien ne change avant Appliquer.",
+    "de": "Bewegte Hintergründe öffnen sich als Galerie: wische, und der mittlere wird lebendig. Seine Optionen liegen in Schubladen, nur die, die er wirklich nutzt, und nichts ändert sich vor Anwenden.",
+    "it": "Gli sfondi animati si aprono come una galleria: scorri e quello al centro prende vita. Le opzioni sono in cassetti, solo quelle che usa davvero, e nulla cambia finché non tocchi Applica.",
+    "ru": "Живые обои открываются галереей: листайте, и средние оживают. Настройки сложены в ящики, только те, что реально работают, и ничего не меняется до кнопки «Применить»."
+   },
+   "demo": {
+    "durationMs": 6400,
+    "backdrop": "wallpaper",
+    "still": 3300,
+    "parts": [
+     {
+      "id": "sheet",
+      "kind": "card",
+      "style": "sheet",
+      "x": 0,
+      "y": 0.113,
+      "w": 1,
+      "h": 0.89
+     },
+     {
+      "id": "al",
+      "kind": "card",
+      "style": "skeleton",
+      "x": -0.08,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294
+     },
+     {
+      "id": "ac",
+      "kind": "cover",
+      "x": 0.312,
+      "y": 0.147,
+      "w": 0.378,
+      "h": 0.35
+     },
+     {
+      "id": "ar",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.78,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294
+     },
+     {
+      "id": "bl",
+      "kind": "card",
+      "style": "skeleton",
+      "x": -0.08,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "bc",
+      "kind": "cover",
+      "x": 0.312,
+      "y": 0.147,
+      "w": 0.378,
+      "h": 0.35,
+      "hidden": true
+     },
+     {
+      "id": "br",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.78,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "na",
+      "kind": "text",
+      "x": 0.3,
+      "y": 0.515,
+      "w": 0.4,
+      "h": 0.03,
+      "text": {
+       "en": "Black space",
+       "pt-BR": "Espaço negro",
+       "es": "Espacio negro",
+       "fr": "Espace noir",
+       "de": "Schwarzes All",
+       "it": "Spazio nero",
+       "ru": "Чёрный космос"
+      }
+     },
+     {
+      "id": "nb",
+      "kind": "text",
+      "x": 0.38,
+      "y": 0.515,
+      "w": 0.24,
+      "h": 0.03,
+      "text": {
+       "en": "Aurora",
+       "pt-BR": "Aurora",
+       "es": "Aurora",
+       "fr": "Aurore",
+       "de": "Polarlicht",
+       "it": "Aurora",
+       "ru": "Сияние"
+      },
+      "hidden": true
+     },
+     {
+      "id": "dots",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.4,
+      "y": 0.597,
+      "w": 0.2,
+      "h": 0.01
+     },
+     {
+      "id": "box",
+      "kind": "card",
+      "x": 0.054,
+      "y": 0.625,
+      "w": 0.892,
+      "h": 0.209
+     },
+     {
+      "id": "box2",
+      "kind": "card",
+      "x": 0.054,
+      "y": 0.625,
+      "w": 0.892,
+      "h": 0.272,
+      "hidden": true
+     },
+     {
+      "id": "top",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.07,
+      "y": 0.627,
+      "w": 0.86,
+      "h": 0.138,
+      "items": [
+       {
+        "en": "Colours",
+        "pt-BR": "Cores",
+        "es": "Colores",
+        "fr": "Couleurs",
+        "de": "Farben",
+        "it": "Colori",
+        "ru": "Цвета"
+       },
+       {
+        "en": "Movement",
+        "pt-BR": "Movimento",
+        "es": "Movimiento",
+        "fr": "Mouvement",
+        "de": "Bewegung",
+        "it": "Movimento",
+        "ru": "Движение"
+       }
+      ],
+      "icons": [
+       "Palette",
+       "AutoAwesome"
+      ],
+      "accent": true,
+      "value": -1
+     },
+     {
+      "id": "adj",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.07,
+      "y": 0.765,
+      "w": 0.86,
+      "h": 0.069,
+      "items": [
+       {
+        "en": "Adjust",
+        "pt-BR": "Ajustes",
+        "es": "Ajustes",
+        "fr": "Réglages",
+        "de": "Anpassen",
+        "it": "Regolazioni",
+        "ru": "Настройки"
+       }
+      ],
+      "icons": [
+       "Tune"
+      ]
+     },
+     {
+      "id": "adj2",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.07,
+      "y": 0.828,
+      "w": 0.86,
+      "h": 0.069,
+      "items": [
+       {
+        "en": "Adjust",
+        "pt-BR": "Ajustes",
+        "es": "Ajustes",
+        "fr": "Réglages",
+        "de": "Anpassen",
+        "it": "Regolazioni",
+        "ru": "Настройки"
+       }
+      ],
+      "icons": [
+       "Tune"
+      ],
+      "hidden": true
+     },
+     {
+      "id": "calm",
+      "kind": "chip",
+      "x": 0.2,
+      "y": 0.767,
+      "w": 0.33,
+      "h": 0.042,
+      "text": {
+       "en": "Calm",
+       "pt-BR": "Calmo",
+       "es": "Tranquilo",
+       "fr": "Calme",
+       "de": "Ruhig",
+       "it": "Calmo",
+       "ru": "Спокойно"
+      },
+      "hidden": true
+     },
+     {
+      "id": "beat",
+      "kind": "chip",
+      "x": 0.55,
+      "y": 0.767,
+      "w": 0.35,
+      "h": 0.042,
+      "text": {
+       "en": "With the beat",
+       "pt-BR": "No ritmo",
+       "es": "Al ritmo",
+       "fr": "Au rythme",
+       "de": "Im Takt",
+       "it": "A ritmo",
+       "ru": "В ритм"
+      },
+      "accent": true,
+      "hidden": true
+     },
+     {
+      "id": "apply",
+      "kind": "chip",
+      "style": "button",
+      "x": 0.051,
+      "y": 0.852,
+      "w": 0.898,
+      "h": 0.056,
+      "text": {
+       "en": "Apply",
+       "pt-BR": "Aplicar",
+       "es": "Aplicar",
+       "fr": "Appliquer",
+       "de": "Anwenden",
+       "it": "Applica",
+       "ru": "Применить"
+      },
+      "icons": [
+       "Check"
+      ]
+     },
+     {
+      "id": "apply2",
+      "kind": "chip",
+      "style": "button",
+      "x": 0.051,
+      "y": 0.915,
+      "w": 0.898,
+      "h": 0.056,
+      "text": {
+       "en": "Apply",
+       "pt-BR": "Aplicar",
+       "es": "Aplicar",
+       "fr": "Appliquer",
+       "de": "Anwenden",
+       "it": "Applica",
+       "ru": "Применить"
+      },
+      "icons": [
+       "Check"
+      ],
+      "hidden": true
+     }
+    ],
+    "steps": [
+     {
+      "at": 500,
+      "do": "swipe",
+      "x": 0.72,
+      "y": 0.32,
+      "toX": 0.28,
+      "toY": 0.32,
+      "ms": 500
+     },
+     {
+      "at": 950,
+      "do": "hide",
+      "id": "al"
+     },
+     {
+      "at": 950,
+      "do": "hide",
+      "id": "ac"
+     },
+     {
+      "at": 950,
+      "do": "hide",
+      "id": "ar"
+     },
+     {
+      "at": 950,
+      "do": "hide",
+      "id": "na"
+     },
+     {
+      "at": 1000,
+      "do": "show",
+      "id": "bl"
+     },
+     {
+      "at": 1000,
+      "do": "show",
+      "id": "bc"
+     },
+     {
+      "at": 1000,
+      "do": "show",
+      "id": "br"
+     },
+     {
+      "at": 1000,
+      "do": "show",
+      "id": "nb"
+     },
+     {
+      "at": 2000,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.728,
+      "ms": 0
+     },
+     {
+      "at": 2100,
+      "do": "set",
+      "id": "top",
+      "value": 1,
+      "ms": 0
+     },
+     {
+      "at": 2100,
+      "do": "hide",
+      "id": "box"
+     },
+     {
+      "at": 2100,
+      "do": "hide",
+      "id": "adj"
+     },
+     {
+      "at": 2100,
+      "do": "hide",
+      "id": "apply"
+     },
+     {
+      "at": 2120,
+      "do": "show",
+      "id": "box2"
+     },
+     {
+      "at": 2120,
+      "do": "show",
+      "id": "adj2"
+     },
+     {
+      "at": 2120,
+      "do": "show",
+      "id": "apply2"
+     },
+     {
+      "at": 2120,
+      "do": "show",
+      "id": "calm"
+     },
+     {
+      "at": 2120,
+      "do": "show",
+      "id": "beat"
+     },
+     {
+      "at": 4300,
+      "do": "tap",
+      "x": 0.6,
+      "y": 0.943,
+      "ms": 0
+     },
+     {
+      "at": 4400,
+      "do": "pulse",
+      "id": "apply2"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "sheet"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "bl"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "bc"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "br"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "nb"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "dots"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "box2"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "top"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "adj2"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "calm"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "beat"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "apply2"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "Delete",
+   "title": {
+    "en": "Clearer wallpaper slots",
+    "pt-BR": "Wallpapers mais claros",
+    "es": "Fondos más claros",
+    "fr": "Emplacements plus clairs",
+    "de": "Klarere Hintergrund-Plätze",
+    "it": "Sfondi più chiari",
+    "ru": "Понятные слоты обоев"
+   },
+   "body": {
+    "en": "Each wallpaper slot shows what is set (a picture, or which moving one), a picture and a moving button with icons, the one in use lit, and framing and removing as icons: the bin is red.",
+    "pt-BR": "Cada espaço de wallpaper mostra o que está definido (uma imagem, ou qual animado), botões de imagem e de animado com ícones, o que está em uso aceso, e enquadrar e remover como ícones: a lixeira é vermelha.",
+    "es": "Cada hueco de fondo muestra lo que hay (una imagen o qué fondo animado), botones de imagen y de animado con iconos, el que está en uso encendido, y encuadrar y quitar como iconos: la papelera es roja.",
+    "fr": "Chaque emplacement montre ce qui est choisi (une image, ou quel fond animé), des boutons image et animé avec icônes, celui utilisé allumé, et cadrer et retirer en icônes : la corbeille est rouge.",
+    "de": "Jeder Platz zeigt, was gesetzt ist (ein Bild oder welcher bewegte), Bild- und Bewegt-Tasten mit Symbolen, die aktive leuchtet, und Zuschneiden und Entfernen als Symbole: der Papierkorb ist rot.",
+    "it": "Ogni spazio mostra cosa è impostato (un'immagine o quale animato), pulsanti immagine e animato con icone, quello in uso acceso, e inquadra e rimuovi come icone: il cestino è rosso.",
+    "ru": "Каждый слот показывает, что выбрано (картинка или какие живые обои), кнопки картинки и живых обоев со значками, активная подсвечена, а кадрирование и удаление — значки; корзина красная."
+   },
+   "demo": {
+    "durationMs": 5400,
+    "still": 1500,
+    "parts": [
+     {
+      "id": "head",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.06,
+      "w": 0.5,
+      "h": 0.03
+     },
+     {
+      "id": "sec",
+      "kind": "text",
+      "x": 0.067,
+      "y": 0.19,
+      "w": 0.3,
+      "h": 0.022,
+      "text": {
+       "en": "Wallpapers",
+       "pt-BR": "Wallpapers",
+       "es": "Fondos",
+       "fr": "Fonds d'écran",
+       "de": "Hintergründe",
+       "it": "Sfondi",
+       "ru": "Обои"
+      }
+     },
+     {
+      "id": "grp",
+      "kind": "card",
+      "x": 0.042,
+      "y": 0.225,
+      "w": 0.916,
+      "h": 0.36
+     },
+     {
+      "id": "sw",
+      "kind": "toggle",
+      "x": 0.79,
+      "y": 0.248,
+      "w": 0.13,
+      "h": 0.038,
+      "on": true
+     },
+     {
+      "id": "swl",
+      "kind": "text",
+      "x": 0.21,
+      "y": 0.25,
+      "w": 0.5,
+      "h": 0.022,
+      "text": {
+       "en": "Show wallpapers",
+       "pt-BR": "Mostrar wallpapers",
+       "es": "Mostrar fondos",
+       "fr": "Afficher les fonds",
+       "de": "Hintergründe zeigen",
+       "it": "Mostra sfondi",
+       "ru": "Показывать обои"
+      }
+     },
+     {
+      "id": "lab",
+      "kind": "text",
+      "x": 0.083,
+      "y": 0.33,
+      "w": 0.3,
+      "h": 0.02,
+      "text": {
+       "en": "Everywhere",
+       "pt-BR": "Em tudo",
+       "es": "En todas partes",
+       "fr": "Partout",
+       "de": "Überall",
+       "it": "Ovunque",
+       "ru": "Везде"
+      }
+     },
+     {
+      "id": "thumb",
+      "kind": "cover",
+      "x": 0.083,
+      "y": 0.365,
+      "w": 0.141,
+      "h": 0.116
+     },
+     {
+      "id": "emptybox",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.083,
+      "y": 0.365,
+      "w": 0.141,
+      "h": 0.116,
+      "hidden": true
+     },
+     {
+      "id": "empty",
+      "kind": "icon",
+      "x": 0.128,
+      "y": 0.41,
+      "w": 0.05,
+      "h": 0.026,
+      "icon": "Add",
+      "hidden": true
+     },
+     {
+      "id": "t1",
+      "kind": "text",
+      "x": 0.26,
+      "y": 0.4,
+      "w": 0.4,
+      "h": 0.024,
+      "text": {
+       "en": "Moving",
+       "pt-BR": "Dinâmico",
+       "es": "Dinámico",
+       "fr": "Animé",
+       "de": "Bewegt",
+       "it": "Dinamico",
+       "ru": "Живые"
+      }
+     },
+     {
+      "id": "t2",
+      "kind": "text",
+      "x": 0.26,
+      "y": 0.43,
+      "w": 0.4,
+      "h": 0.02,
+      "text": {
+       "en": "Rain on glass",
+       "pt-BR": "Chuva no vidro",
+       "es": "Lluvia en el cristal",
+       "fr": "Pluie sur la vitre",
+       "de": "Regen am Fenster",
+       "it": "Pioggia sul vetro",
+       "ru": "Дождь на стекле"
+      }
+     },
+     {
+      "id": "t3",
+      "kind": "text",
+      "x": 0.26,
+      "y": 0.4,
+      "w": 0.5,
+      "h": 0.024,
+      "text": {
+       "en": "No wallpaper",
+       "pt-BR": "Sem wallpaper",
+       "es": "Sin fondo",
+       "fr": "Aucun fond",
+       "de": "Kein Hintergrund",
+       "it": "Nessuno sfondo",
+       "ru": "Без обоев"
+      },
+      "hidden": true
+     },
+     {
+      "id": "bin",
+      "kind": "icon",
+      "x": 0.817,
+      "y": 0.4,
+      "w": 0.102,
+      "h": 0.047,
+      "icon": "Delete",
+      "accent": true
+     },
+     {
+      "id": "pic",
+      "kind": "chip",
+      "x": 0.083,
+      "y": 0.496,
+      "w": 0.404,
+      "h": 0.053,
+      "text": {
+       "en": "Picture",
+       "pt-BR": "Imagem",
+       "es": "Imagen",
+       "fr": "Image",
+       "de": "Bild",
+       "it": "Immagine",
+       "ru": "Картинка"
+      },
+      "icon": "PhotoLibrary"
+     },
+     {
+      "id": "dyn",
+      "kind": "chip",
+      "x": 0.513,
+      "y": 0.496,
+      "w": 0.406,
+      "h": 0.053,
+      "text": {
+       "en": "Moving",
+       "pt-BR": "Dinâmico",
+       "es": "Dinámico",
+       "fr": "Animé",
+       "de": "Bewegt",
+       "it": "Dinamico",
+       "ru": "Живые"
+      },
+      "icon": "AutoAwesome",
+      "accent": true
+     },
+     {
+      "id": "dyn0",
+      "kind": "chip",
+      "x": 0.513,
+      "y": 0.496,
+      "w": 0.406,
+      "h": 0.053,
+      "text": {
+       "en": "Moving",
+       "pt-BR": "Dinâmico",
+       "es": "Dinámico",
+       "fr": "Animé",
+       "de": "Bewegt",
+       "it": "Dinamico",
+       "ru": "Живые"
+      },
+      "icon": "AutoAwesome",
+      "hidden": true
+     }
+    ],
+    "steps": [
+     {
+      "at": 300,
+      "do": "camera",
+      "x": 0.5,
+      "y": 0.42,
+      "zoom": 1.45,
+      "ms": 700
+     },
+     {
+      "at": 1900,
+      "do": "tap",
+      "x": 0.868,
+      "y": 0.424,
+      "ms": 0
+     },
+     {
+      "at": 2000,
+      "do": "hide",
+      "id": "thumb"
+     },
+     {
+      "at": 2000,
+      "do": "hide",
+      "id": "t1"
+     },
+     {
+      "at": 2000,
+      "do": "hide",
+      "id": "t2"
+     },
+     {
+      "at": 2000,
+      "do": "hide",
+      "id": "bin"
+     },
+     {
+      "at": 2000,
+      "do": "hide",
+      "id": "dyn"
+     },
+     {
+      "at": 2050,
+      "do": "show",
+      "id": "emptybox"
+     },
+     {
+      "at": 2050,
+      "do": "show",
+      "id": "empty"
+     },
+     {
+      "at": 2050,
+      "do": "show",
+      "id": "t3"
+     },
+     {
+      "at": 2050,
+      "do": "show",
+      "id": "dyn0"
+     },
+     {
+      "at": 3300,
+      "do": "tap",
+      "x": 0.716,
+      "y": 0.522,
+      "ms": 0
+     },
+     {
+      "at": 3400,
+      "do": "pulse",
+      "id": "dyn0"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "Tune",
+   "title": {
+    "en": "Options for each style",
+    "pt-BR": "Opções para cada estilo",
+    "es": "Opciones para cada estilo",
+    "fr": "Des options par style",
+    "de": "Optionen je Stil",
+    "it": "Opzioni per ogni stile",
+    "ru": "Настройки для каждого стиля"
+   },
+   "body": {
+    "en": "Styles got their own choices: the hacker digits' characters, the rain's drop size, the city at night or at sunset, and brightness for all. They start already in motion, even as still frames.",
+    "pt-BR": "Os estilos ganharam escolhas próprias: os caracteres dos dígitos hacker, o tamanho das gotas da chuva, a cidade de noite ou no pôr do sol, e brilho para todos. Eles já começam em movimento, até nas prévias paradas.",
+    "es": "Los estilos tienen sus propias opciones: los caracteres de los dígitos hacker, el tamaño de las gotas, la ciudad de noche o al atardecer, y brillo para todos. Empiezan ya en movimiento, incluso en las vistas fijas.",
+    "fr": "Les styles ont leurs propres choix : les caractères des chiffres hacker, la taille des gouttes, la ville de nuit ou au coucher du soleil, et la luminosité pour tous. Ils démarrent déjà en mouvement, même en aperçu fixe.",
+    "de": "Stile haben eigene Optionen: die Zeichen der Hacker-Ziffern, die Tropfengröße, die Stadt bei Nacht oder Abend, und Helligkeit für alle. Sie starten schon in Bewegung, auch als Standbild.",
+    "it": "Gli stili hanno scelte proprie: i caratteri delle cifre hacker, la grandezza delle gocce, la città di notte o al tramonto, e la luminosità per tutti. Partono già in movimento, anche nelle anteprime ferme.",
+    "ru": "У стилей появились свои настройки: символы хакерских цифр, размер капель, город ночью или на закате, а яркость — у всех. Они сразу показываются в движении, даже в статичных превью."
+   },
+   "demo": {
+    "durationMs": 5600,
+    "backdrop": "wallpaper",
+    "still": 3200,
+    "parts": [
+     {
+      "id": "sheet",
+      "kind": "card",
+      "style": "sheet",
+      "x": 0,
+      "y": 0.113,
+      "w": 1,
+      "h": 0.89
+     },
+     {
+      "id": "al",
+      "kind": "card",
+      "style": "skeleton",
+      "x": -0.08,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294
+     },
+     {
+      "id": "ac",
+      "kind": "cover",
+      "x": 0.312,
+      "y": 0.147,
+      "w": 0.378,
+      "h": 0.35
+     },
+     {
+      "id": "ar",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.78,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294
+     },
+     {
+      "id": "name",
+      "kind": "text",
+      "x": 0.28,
+      "y": 0.515,
+      "w": 0.44,
+      "h": 0.03,
+      "text": {
+       "en": "Hacker digits",
+       "pt-BR": "Dígitos hacker",
+       "es": "Dígitos hacker",
+       "fr": "Chiffres hacker",
+       "de": "Hacker-Ziffern",
+       "it": "Cifre hacker",
+       "ru": "Хакерские цифры"
+      }
+     },
+     {
+      "id": "box",
+      "kind": "card",
+      "x": 0.054,
+      "y": 0.625,
+      "w": 0.892,
+      "h": 0.278
+     },
+     {
+      "id": "box2",
+      "kind": "card",
+      "x": 0.054,
+      "y": 0.625,
+      "w": 0.892,
+      "h": 0.341,
+      "hidden": true
+     },
+     {
+      "id": "v",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.07,
+      "y": 0.627,
+      "w": 0.86,
+      "h": 0.069,
+      "items": [
+       {
+        "en": "Characters",
+        "pt-BR": "Caracteres",
+        "es": "Caracteres",
+        "fr": "Caractères",
+        "de": "Zeichen",
+        "it": "Caratteri",
+        "ru": "Символы"
+       }
+      ],
+      "icons": [
+       "Code"
+      ],
+      "accent": true,
+      "value": -1
+     },
+     {
+      "id": "rest",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.07,
+      "y": 0.696,
+      "w": 0.86,
+      "h": 0.207,
+      "items": [
+       {
+        "en": "Colours",
+        "pt-BR": "Cores",
+        "es": "Colores",
+        "fr": "Couleurs",
+        "de": "Farben",
+        "it": "Colori",
+        "ru": "Цвета"
+       },
+       {
+        "en": "Movement",
+        "pt-BR": "Movimento",
+        "es": "Movimiento",
+        "fr": "Mouvement",
+        "de": "Bewegung",
+        "it": "Movimento",
+        "ru": "Движение"
+       },
+       {
+        "en": "Adjust",
+        "pt-BR": "Ajustes",
+        "es": "Ajustes",
+        "fr": "Réglages",
+        "de": "Anpassen",
+        "it": "Regolazioni",
+        "ru": "Настройки"
+       }
+      ],
+      "icons": [
+       "Palette",
+       "AutoAwesome",
+       "Tune"
+      ]
+     },
+     {
+      "id": "rest2",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.07,
+      "y": 0.759,
+      "w": 0.86,
+      "h": 0.207,
+      "items": [
+       {
+        "en": "Colours",
+        "pt-BR": "Cores",
+        "es": "Colores",
+        "fr": "Couleurs",
+        "de": "Farben",
+        "it": "Colori",
+        "ru": "Цвета"
+       },
+       {
+        "en": "Movement",
+        "pt-BR": "Movimento",
+        "es": "Movimiento",
+        "fr": "Mouvement",
+        "de": "Bewegung",
+        "it": "Movimento",
+        "ru": "Движение"
+       },
+       {
+        "en": "Adjust",
+        "pt-BR": "Ajustes",
+        "es": "Ajustes",
+        "fr": "Réglages",
+        "de": "Anpassen",
+        "it": "Regolazioni",
+        "ru": "Настройки"
+       }
+      ],
+      "icons": [
+       "Palette",
+       "AutoAwesome",
+       "Tune"
+      ],
+      "hidden": true
+     },
+     {
+      "id": "s1",
+      "kind": "chip",
+      "x": 0.09,
+      "y": 0.704,
+      "w": 0.26,
+      "h": 0.042,
+      "text": {
+       "en": "Symbols",
+       "pt-BR": "Símbolos",
+       "es": "Símbolos",
+       "fr": "Symboles",
+       "de": "Symbole",
+       "it": "Simboli",
+       "ru": "Знаки"
+      },
+      "accent": true,
+      "hidden": true
+     },
+     {
+      "id": "s0",
+      "kind": "chip",
+      "x": 0.09,
+      "y": 0.704,
+      "w": 0.26,
+      "h": 0.042,
+      "text": {
+       "en": "Symbols",
+       "pt-BR": "Símbolos",
+       "es": "Símbolos",
+       "fr": "Symboles",
+       "de": "Symbole",
+       "it": "Simboli",
+       "ru": "Знаки"
+      },
+      "hidden": true
+     },
+     {
+      "id": "b0",
+      "kind": "chip",
+      "x": 0.37,
+      "y": 0.704,
+      "w": 0.26,
+      "h": 0.042,
+      "text": {
+       "en": "Binary",
+       "pt-BR": "Binário",
+       "es": "Binario",
+       "fr": "Binaire",
+       "de": "Binär",
+       "it": "Binario",
+       "ru": "Двоичные"
+      },
+      "hidden": true
+     },
+     {
+      "id": "b1",
+      "kind": "chip",
+      "x": 0.37,
+      "y": 0.704,
+      "w": 0.26,
+      "h": 0.042,
+      "text": {
+       "en": "Binary",
+       "pt-BR": "Binário",
+       "es": "Binario",
+       "fr": "Binaire",
+       "de": "Binär",
+       "it": "Binario",
+       "ru": "Двоичные"
+      },
+      "accent": true,
+      "hidden": true
+     },
+     {
+      "id": "h0",
+      "kind": "chip",
+      "x": 0.65,
+      "y": 0.704,
+      "w": 0.26,
+      "h": 0.042,
+      "text": {
+       "en": "Hex",
+       "pt-BR": "Hexa",
+       "es": "Hexa",
+       "fr": "Hexa",
+       "de": "Hex",
+       "it": "Esa",
+       "ru": "Hex"
+      },
+      "hidden": true
+     }
+    ],
+    "steps": [
+     {
+      "at": 700,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.66,
+      "ms": 0
+     },
+     {
+      "at": 800,
+      "do": "set",
+      "id": "v",
+      "value": 0,
+      "ms": 0
+     },
+     {
+      "at": 800,
+      "do": "hide",
+      "id": "box"
+     },
+     {
+      "at": 800,
+      "do": "hide",
+      "id": "rest"
+     },
+     {
+      "at": 820,
+      "do": "show",
+      "id": "box2"
+     },
+     {
+      "at": 820,
+      "do": "show",
+      "id": "rest2"
+     },
+     {
+      "at": 850,
+      "do": "show",
+      "id": "s1"
+     },
+     {
+      "at": 850,
+      "do": "show",
+      "id": "b0"
+     },
+     {
+      "at": 850,
+      "do": "show",
+      "id": "h0"
+     },
+     {
+      "at": 2200,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.725,
+      "ms": 0
+     },
+     {
+      "at": 2300,
+      "do": "hide",
+      "id": "s1"
+     },
+     {
+      "at": 2300,
+      "do": "show",
+      "id": "s0"
+     },
+     {
+      "at": 2300,
+      "do": "hide",
+      "id": "b0"
+     },
+     {
+      "at": 2300,
+      "do": "show",
+      "id": "b1"
+     },
+     {
+      "at": 2350,
+      "do": "pulse",
+      "id": "ac"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "MoreVert",
+   "title": {
+    "en": "A tidier player menu",
+    "pt-BR": "Menu do player organizado",
+    "es": "Menú del reproductor ordenado",
+    "fr": "Menu du lecteur mieux rangé",
+    "de": "Aufgeräumtes Player-Menü",
+    "it": "Menu del player ordinato",
+    "ru": "Удобное меню плеера"
+   },
+   "body": {
+    "en": "The ⋮ menu at the top of the player is in groups: Song opens the playlist and the artist's channel in place, Tools holds speed, timer and equalizer with what is on beside them, then Lyrics and Share.",
+    "pt-BR": "O menu ⋮ no topo do player está em grupos: Música abre ali mesmo a playlist e o canal do artista, Ferramentas reúne velocidade, timer e equalizador mostrando o que está ligado, depois Letra e Compartilhar.",
+    "es": "El menú ⋮ arriba del reproductor está en grupos: Canción abre ahí mismo la lista y el canal del artista, Herramientas reúne velocidad, temporizador y ecualizador con lo activo al lado, luego Letra y Compartir.",
+    "fr": "Le menu ⋮ en haut du lecteur est en groupes : Titre ouvre sur place la playlist et la chaîne de l'artiste, Outils réunit vitesse, minuterie et égaliseur avec ce qui est actif, puis Paroles et Partager.",
+    "de": "Das ⋮-Menü oben im Player ist gruppiert: Song öffnet direkt Playlist und Kanal des Künstlers, Werkzeuge bündelt Tempo, Timer und Equalizer mit dem Aktiven daneben, dann Songtext und Teilen.",
+    "it": "Il menu ⋮ in alto nel player è a gruppi: Brano apre lì la playlist e il canale dell'artista, Strumenti raccoglie velocità, timer ed equalizzatore con ciò che è attivo, poi Testo e Condividi.",
+    "ru": "Меню ⋮ вверху плеера разбито на группы: «Трек» тут же открывает плейлист и канал артиста, «Инструменты» собирают скорость, таймер и эквалайзер с включённым рядом, дальше «Текст» и «Поделиться»."
+   },
+   "demo": {
+    "durationMs": 5600,
+    "still": 3400,
+    "parts": [
+     {
+      "id": "head",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.33,
+      "y": 0.052,
+      "w": 0.34,
+      "h": 0.022
+     },
+     {
+      "id": "more",
+      "kind": "icon",
+      "x": 0.88,
+      "y": 0.052,
+      "w": 0.08,
+      "h": 0.036,
+      "icon": "MoreVert"
+     },
+     {
+      "id": "cover",
+      "kind": "cover",
+      "x": 0.052,
+      "y": 0.205,
+      "w": 0.896,
+      "h": 0.413
+     },
+     {
+      "id": "t",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.07,
+      "y": 0.73,
+      "w": 0.32,
+      "h": 0.026
+     },
+     {
+      "id": "a",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.07,
+      "y": 0.768,
+      "w": 0.22,
+      "h": 0.018
+     },
+     {
+      "id": "seek",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.07,
+      "y": 0.825,
+      "w": 0.86,
+      "h": 0.008
+     },
+     {
+      "id": "play",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.42,
+      "y": 0.895,
+      "w": 0.16,
+      "h": 0.074
+     },
+     {
+      "id": "m1",
+      "kind": "card",
+      "x": 0.3,
+      "y": 0.104,
+      "w": 0.668,
+      "h": 0.337,
+      "hidden": true,
+      "enter": "scale"
+     },
+     {
+      "id": "l1",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.31,
+      "y": 0.11,
+      "w": 0.645,
+      "h": 0.325,
+      "items": [
+       {
+        "en": "Open queue",
+        "pt-BR": "Abrir fila",
+        "es": "Abrir cola",
+        "fr": "Ouvrir la file",
+        "de": "Warteschlange öffnen",
+        "it": "Apri coda",
+        "ru": "Открыть очередь"
+       },
+       {
+        "en": "Show lyrics",
+        "pt-BR": "Mostrar letra",
+        "es": "Mostrar letra",
+        "fr": "Afficher les paroles",
+        "de": "Liedtext anzeigen",
+        "it": "Mostra il testo",
+        "ru": "Показать текст"
+       },
+       {
+        "en": "Song",
+        "pt-BR": "Música",
+        "es": "Canción",
+        "fr": "Morceau",
+        "de": "Song",
+        "it": "Brano",
+        "ru": "Трек"
+       },
+       {
+        "en": "Tools",
+        "pt-BR": "Ferramentas",
+        "es": "Herramientas",
+        "fr": "Outils",
+        "de": "Werkzeuge",
+        "it": "Strumenti",
+        "ru": "Инструменты"
+       },
+       {
+        "en": "Lyrics",
+        "pt-BR": "Letra",
+        "es": "Letra",
+        "fr": "Paroles",
+        "de": "Songtext",
+        "it": "Testo",
+        "ru": "Текст"
+       },
+       {
+        "en": "Share",
+        "pt-BR": "Compartilhar",
+        "es": "Compartir",
+        "fr": "Partager",
+        "de": "Teilen",
+        "it": "Condividi",
+        "ru": "Поделиться"
+       }
+      ],
+      "icons": [
+       "QueueMusic",
+       "Lyrics",
+       "MusicNote",
+       "Tune",
+       "Lyrics",
+       "Share"
+      ],
+      "accent": true,
+      "value": -1,
+      "hidden": true
+     },
+     {
+      "id": "m2",
+      "kind": "card",
+      "x": 0.3,
+      "y": 0.104,
+      "w": 0.668,
+      "h": 0.446,
+      "hidden": true
+     },
+     {
+      "id": "l2",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.31,
+      "y": 0.11,
+      "w": 0.645,
+      "h": 0.434,
+      "items": [
+       {
+        "en": "Open queue",
+        "pt-BR": "Abrir fila",
+        "es": "Abrir cola",
+        "fr": "Ouvrir la file",
+        "de": "Warteschlange öffnen",
+        "it": "Apri coda",
+        "ru": "Открыть очередь"
+       },
+       {
+        "en": "Show lyrics",
+        "pt-BR": "Mostrar letra",
+        "es": "Mostrar letra",
+        "fr": "Afficher les paroles",
+        "de": "Liedtext anzeigen",
+        "it": "Mostra il testo",
+        "ru": "Показать текст"
+       },
+       {
+        "en": "Song",
+        "pt-BR": "Música",
+        "es": "Canción",
+        "fr": "Morceau",
+        "de": "Song",
+        "it": "Brano",
+        "ru": "Трек"
+       },
+       {
+        "en": "Add to playlist",
+        "pt-BR": "Adicionar à playlist",
+        "es": "Añadir a una lista",
+        "fr": "Ajouter à une playlist",
+        "de": "Zu Playlist hinzufügen",
+        "it": "Aggiungi a playlist",
+        "ru": "Добавить в плейлист"
+       },
+       {
+        "en": "Artist's channel",
+        "pt-BR": "Canal do artista",
+        "es": "Canal del artista",
+        "fr": "Chaîne de l'artiste",
+        "de": "Kanal des Künstlers",
+        "it": "Canale dell'artista",
+        "ru": "Канал исполнителя"
+       },
+       {
+        "en": "Tools",
+        "pt-BR": "Ferramentas",
+        "es": "Herramientas",
+        "fr": "Outils",
+        "de": "Werkzeuge",
+        "it": "Strumenti",
+        "ru": "Инструменты"
+       },
+       {
+        "en": "Lyrics",
+        "pt-BR": "Letra",
+        "es": "Letra",
+        "fr": "Paroles",
+        "de": "Songtext",
+        "it": "Testo",
+        "ru": "Текст"
+       },
+       {
+        "en": "Share",
+        "pt-BR": "Compartilhar",
+        "es": "Compartir",
+        "fr": "Partager",
+        "de": "Teilen",
+        "it": "Condividi",
+        "ru": "Поделиться"
+       }
+      ],
+      "icons": [
+       "QueueMusic",
+       "Lyrics",
+       "MusicNote",
+       "PlaylistAdd",
+       "Person",
+       "Tune",
+       "Lyrics",
+       "Share"
+      ],
+      "accent": true,
+      "value": 2,
+      "hidden": true
+     }
+    ],
+    "steps": [
+     {
+      "at": 600,
+      "do": "tap",
+      "x": 0.918,
+      "y": 0.07,
+      "ms": 0
+     },
+     {
+      "at": 750,
+      "do": "show",
+      "id": "m1"
+     },
+     {
+      "at": 750,
+      "do": "show",
+      "id": "l1"
+     },
+     {
+      "at": 2000,
+      "do": "tap",
+      "x": 0.55,
+      "y": 0.244,
+      "ms": 0
+     },
+     {
+      "at": 2100,
+      "do": "hide",
+      "id": "m1"
+     },
+     {
+      "at": 2100,
+      "do": "hide",
+      "id": "l1"
+     },
+     {
+      "at": 2100,
+      "do": "show",
+      "id": "m2"
+     },
+     {
+      "at": 2100,
+      "do": "show",
+      "id": "l2"
+     },
+     {
+      "at": 4700,
+      "do": "hide",
+      "id": "m2"
+     },
+     {
+      "at": 4700,
+      "do": "hide",
+      "id": "l2"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "Share",
+   "title": {
+    "en": "Sharing tells you each step",
+    "pt-BR": "O compartilhamento diz cada etapa",
+    "es": "Compartir te dice cada paso",
+    "fr": "Le partage dit chaque étape",
+    "de": "Teilen zeigt jeden Schritt",
+    "it": "La condivisione dice ogni passo",
+    "ru": "Отправка показывает каждый шаг"
+   },
+   "body": {
+    "en": "Making a video shows what it is doing under the bar (getting the song, the sound, the lyrics, the video) and how long so far, with a light running along the bar. The frames are prepared ahead, so it starts sooner.",
+    "pt-BR": "Ao gerar um vídeo, ele mostra embaixo da barra o que está fazendo (buscando a música, o som, a letra, o vídeo) e há quanto tempo, com uma luz correndo pela barra. Os quadros são preparados antes, então começa mais rápido.",
+    "es": "Al crear un vídeo muestra bajo la barra qué hace (buscar la canción, el sonido, la letra, el vídeo) y cuánto lleva, con una luz que recorre la barra. Los cuadros se preparan antes, así empieza antes.",
+    "fr": "En créant une vidéo, il montre sous la barre ce qu'il fait (le titre, le son, les paroles, la vidéo) et depuis combien de temps, avec une lumière qui parcourt la barre. Les images sont préparées avant, donc ça démarre plus vite.",
+    "de": "Beim Erstellen eines Videos steht unter dem Balken, was gerade passiert (Song, Ton, Songtext, Video) und wie lange schon, mit einem Licht, das über den Balken läuft. Die Bilder werden vorbereitet, so startet es schneller.",
+    "it": "Creando un video mostra sotto la barra cosa sta facendo (brano, suono, testo, video) e da quanto, con una luce che scorre sulla barra. I fotogrammi sono preparati prima, quindi parte prima.",
+    "ru": "При создании видео под полосой видно, что происходит (трек, звук, текст, видео) и сколько прошло времени, а по полосе бежит свет. Кадры готовятся заранее, поэтому старт быстрее."
+   },
+   "demo": {
+    "durationMs": 6000,
+    "still": 3600,
+    "parts": [
+     {
+      "id": "x",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.16,
+      "y": 0.052,
+      "w": 0.55,
+      "h": 0.024
+     },
+     {
+      "id": "pv",
+      "kind": "cover",
+      "x": 0.28,
+      "y": 0.108,
+      "w": 0.44,
+      "h": 0.3
+     },
+     {
+      "id": "q",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.05,
+      "y": 0.66,
+      "w": 0.6,
+      "h": 0.03
+     },
+     {
+      "id": "go",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.05,
+      "y": 0.93,
+      "w": 0.9,
+      "h": 0.04
+     },
+     {
+      "id": "card",
+      "kind": "card",
+      "x": 0.12,
+      "y": 0.403,
+      "w": 0.76,
+      "h": 0.232
+     },
+     {
+      "id": "bar",
+      "kind": "bar",
+      "style": "progress",
+      "x": 0.17,
+      "y": 0.437,
+      "w": 0.66,
+      "h": 0.04,
+      "value": 0,
+      "text": {
+       "en": "Creating…",
+       "pt-BR": "Gerando…",
+       "es": "Creando…",
+       "fr": "Création…",
+       "de": "Wird erstellt…",
+       "it": "Creazione…",
+       "ru": "Создание…"
+      }
+     },
+     {
+      "id": "s0",
+      "kind": "text",
+      "x": 0.17,
+      "y": 0.497,
+      "w": 0.66,
+      "h": 0.022,
+      "text": {
+       "en": "Getting the song",
+       "pt-BR": "Buscando a música",
+       "es": "Obteniendo la canción",
+       "fr": "Récupération du morceau",
+       "de": "Song wird geladen",
+       "it": "Recupero del brano",
+       "ru": "Загрузка трека"
+      }
+     },
+     {
+      "id": "s1",
+      "kind": "text",
+      "x": 0.17,
+      "y": 0.497,
+      "w": 0.66,
+      "h": 0.022,
+      "text": {
+       "en": "Preparing the sound",
+       "pt-BR": "Preparando o som",
+       "es": "Preparando el sonido",
+       "fr": "Préparation du son",
+       "de": "Ton wird vorbereitet",
+       "it": "Preparazione del suono",
+       "ru": "Подготовка звука"
+      },
+      "hidden": true
+     },
+     {
+      "id": "s2",
+      "kind": "text",
+      "x": 0.17,
+      "y": 0.497,
+      "w": 0.66,
+      "h": 0.022,
+      "text": {
+       "en": "Laying out the lyrics",
+       "pt-BR": "Montando a letra",
+       "es": "Componiendo la letra",
+       "fr": "Mise en page des paroles",
+       "de": "Songtext wird gesetzt",
+       "it": "Impaginazione del testo",
+       "ru": "Раскладка текста"
+      },
+      "hidden": true
+     },
+     {
+      "id": "s3",
+      "kind": "text",
+      "x": 0.17,
+      "y": 0.497,
+      "w": 0.66,
+      "h": 0.022,
+      "text": {
+       "en": "Drawing the video",
+       "pt-BR": "Desenhando o vídeo",
+       "es": "Dibujando el vídeo",
+       "fr": "Dessin de la vidéo",
+       "de": "Video wird gezeichnet",
+       "it": "Disegno del video",
+       "ru": "Отрисовка видео"
+      },
+      "hidden": true
+     },
+     {
+      "id": "cancel",
+      "kind": "chip",
+      "x": 0.17,
+      "y": 0.556,
+      "w": 0.66,
+      "h": 0.055,
+      "text": {
+       "en": "Cancel",
+       "pt-BR": "Cancelar",
+       "es": "Cancelar",
+       "fr": "Annuler",
+       "de": "Abbrechen",
+       "it": "Annulla",
+       "ru": "Отмена"
+      }
+     }
+    ],
+    "steps": [
+     {
+      "at": 300,
+      "do": "set",
+      "id": "bar",
+      "value": 0.2,
+      "ms": 1000
+     },
+     {
+      "at": 1300,
+      "do": "hide",
+      "id": "s0"
+     },
+     {
+      "at": 1350,
+      "do": "show",
+      "id": "s1"
+     },
+     {
+      "at": 1350,
+      "do": "set",
+      "id": "bar",
+      "value": 0.35,
+      "ms": 700
+     },
+     {
+      "at": 2100,
+      "do": "hide",
+      "id": "s1"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "s2"
+     },
+     {
+      "at": 2150,
+      "do": "set",
+      "id": "bar",
+      "value": 0.5,
+      "ms": 700
+     },
+     {
+      "at": 2900,
+      "do": "hide",
+      "id": "s2"
+     },
+     {
+      "at": 2950,
+      "do": "show",
+      "id": "s3"
+     },
+     {
+      "at": 2950,
+      "do": "set",
+      "id": "bar",
+      "value": 1,
+      "ms": 2300
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "WaterDrop",
+   "title": {
+    "en": "Rain and frosted glass",
+    "pt-BR": "Chuva e vidro fosco",
+    "es": "Lluvia y cristal esmerilado",
+    "fr": "Pluie et verre dépoli",
+    "de": "Regen und Milchglas",
+    "it": "Pioggia e vetro smerigliato",
+    "ru": "Дождь и матовое стекло"
+   },
+   "body": {
+    "en": "The rain's drops are clear water that comes apart as it slides, leaving a visible trail. Over a wallpaper, the settings cards and quick tiles are frosted glass, and pop-ups blur again as soon as the phone allows.",
+    "pt-BR": "As gotas da chuva são água transparente que se desfaz enquanto escorre, deixando um rastro visível. Sobre um wallpaper, os cartões das configurações e os atalhos rápidos são vidro fosco, e os pop-ups voltam a desfocar assim que o celular permite.",
+    "es": "Las gotas son agua transparente que se deshace al bajar, dejando un rastro visible. Sobre un fondo, las tarjetas de ajustes y los accesos rápidos son cristal esmerilado, y las ventanas vuelven a desenfocar en cuanto el móvil lo permite.",
+    "fr": "Les gouttes sont de l'eau claire qui se défait en glissant, laissant une trace visible. Sur un fond, les cartes des réglages et les raccourcis sont en verre dépoli, et les fenêtres floutent à nouveau dès que le téléphone le permet.",
+    "de": "Die Tropfen sind klares Wasser, das beim Rinnen zerfällt und eine sichtbare Spur lässt. Über einem Hintergrund sind Einstellungskarten und Schnellkacheln Milchglas, und Pop-ups werden wieder unscharf, sobald das Handy es erlaubt.",
+    "it": "Le gocce sono acqua chiara che si sfalda scendendo, lasciando una scia visibile. Sopra uno sfondo, le schede delle impostazioni e le scorciatoie sono vetro smerigliato, e i popup tornano a sfocare appena il telefono lo consente.",
+    "ru": "Капли — прозрачная вода, которая распадается на ходу и оставляет заметный след. Поверх обоев карточки настроек и быстрые плитки из матового стекла, а всплывающие окна снова размываются, как только телефон позволяет."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "WaterDrop",
+      "label": {
+       "en": "Clear drops",
+       "pt-BR": "Gotas transparentes",
+       "es": "Gotas transparentes",
+       "fr": "Gouttes claires",
+       "de": "Klare Tropfen",
+       "it": "Gocce chiare",
+       "ru": "Прозрачные капли"
+      },
+      "accent": true
+     },
+     {
+      "icon": "Layers",
+      "label": {
+       "en": "Visible trail",
+       "pt-BR": "Rastro visível",
+       "es": "Rastro visible",
+       "fr": "Trace visible",
+       "de": "Sichtbare Spur",
+       "it": "Scia visibile",
+       "ru": "Видимый след"
+      }
+     },
+     {
+      "icon": "Settings",
+      "label": {
+       "en": "Frosted settings",
+       "pt-BR": "Ajustes foscos",
+       "es": "Ajustes esmerilados",
+       "fr": "Réglages dépolis",
+       "de": "Milchglas-Karten",
+       "it": "Impostazioni smerigliate",
+       "ru": "Матовые настройки"
+      }
+     },
+     {
+      "icon": "BlurOn",
+      "label": {
+       "en": "Pop-ups blur",
+       "pt-BR": "Pop-ups desfocados",
+       "es": "Ventanas desenfocadas",
+       "fr": "Fenêtres floutées",
+       "de": "Pop-ups unscharf",
+       "it": "Popup sfocati",
+       "ru": "Размытые окна"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
