@@ -1,0 +1,796 @@
+{
+ "version": "4.3.7",
+ "pages": [
+  {
+   "kind": "new",
+   "icon": "MoreVert",
+   "title": {
+    "en": "A new Dot",
+    "pt-BR": "Um Dot novo",
+    "es": "Un Dot nuevo",
+    "fr": "Un nouveau Dot",
+    "de": "Ein neuer Dot",
+    "it": "Un nuovo Dot",
+    "ru": "Новый Dot"
+   },
+   "body": {
+    "en": "Rounder buttons, closer together, and a marker that springs from tab to tab. Tap the dots: they turn into an X, the tabs slide away and the menu's shortcuts slide in.",
+    "pt-BR": "Botões mais redondos e próximos, e um marcador que salta de aba em aba com efeito de mola. Toque nos pontinhos: eles viram um X, as abas deslizam para fora e os atalhos do menu entram no lugar.",
+    "es": "Botones más redondos y juntos, y un marcador que salta de pestaña en pestaña como un resorte. Toca los puntos: se vuelven una X, las pestañas se deslizan fuera y entran los atajos del menú.",
+    "fr": "Des boutons plus ronds et plus proches, et un repère qui saute d'onglet en onglet comme un ressort. Touchez les points : ils deviennent un X, les onglets s'en vont et les raccourcis du menu arrivent.",
+    "de": "Rundere Tasten, näher beieinander, und eine Markierung, die federnd von Tab zu Tab springt. Tippe auf die Punkte: Sie werden zum X, die Tabs gleiten weg und die Kurzbefehle des Menüs gleiten herein.",
+    "it": "Pulsanti più rotondi e vicini, e un indicatore che salta da una scheda all'altra come una molla. Tocca i puntini: diventano una X, le schede scivolano via ed entrano le scorciatoie del menu.",
+    "ru": "Круглее и ближе друг к другу кнопки и метка, которая пружиной прыгает между вкладками. Нажмите на точки: они превращаются в X, вкладки уезжают, а на их место приезжают пункты меню."
+   },
+   "demo": {
+    "durationMs": 5600,
+    "still": 3500,
+    "parts": [
+     {
+      "id": "top",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.075,
+      "w": 0.5,
+      "h": 0.022
+     },
+     {
+      "id": "a",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.13,
+      "w": 0.88,
+      "h": 0.16
+     },
+     {
+      "id": "b",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.32,
+      "w": 0.42,
+      "h": 0.14
+     },
+     {
+      "id": "c",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.52,
+      "y": 0.32,
+      "w": 0.42,
+      "h": 0.14
+     },
+     {
+      "id": "d",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.5,
+      "w": 0.88,
+      "h": 0.022
+     },
+     {
+      "id": "e",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.54,
+      "w": 0.6,
+      "h": 0.022
+     },
+     {
+      "id": "tabs",
+      "kind": "bar",
+      "style": "nav",
+      "x": 0.08,
+      "y": 0.875,
+      "w": 0.84,
+      "h": 0.07,
+      "icons": [
+       "Home",
+       "Search",
+       "LibraryMusic",
+       "MoreVert"
+      ],
+      "value": 0
+     },
+     {
+      "id": "menu",
+      "kind": "bar",
+      "style": "nav",
+      "x": 0.08,
+      "y": 0.875,
+      "w": 0.84,
+      "h": 0.07,
+      "hidden": true,
+      "enter": "fade",
+      "icons": [
+       "Settings",
+       "Favorite",
+       "Download",
+       "Close"
+      ],
+      "value": 3
+     }
+    ],
+    "steps": [
+     {
+      "at": 200,
+      "do": "camera",
+      "x": 0.5,
+      "y": 0.8,
+      "zoom": 1.5,
+      "ms": 600
+     },
+     {
+      "at": 900,
+      "do": "tap",
+      "x": 0.605,
+      "y": 0.91,
+      "ms": 0
+     },
+     {
+      "at": 1000,
+      "do": "set",
+      "id": "tabs",
+      "value": 2,
+      "ms": 450
+     },
+     {
+      "at": 1900,
+      "do": "tap",
+      "x": 0.845,
+      "y": 0.91,
+      "ms": 0
+     },
+     {
+      "at": 2000,
+      "do": "hide",
+      "id": "tabs"
+     },
+     {
+      "at": 2050,
+      "do": "show",
+      "id": "menu"
+     },
+     {
+      "at": 4300,
+      "do": "tap",
+      "x": 0.845,
+      "y": 0.91,
+      "ms": 0
+     },
+     {
+      "at": 4400,
+      "do": "hide",
+      "id": "menu"
+     },
+     {
+      "at": 4450,
+      "do": "show",
+      "id": "tabs"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "Repeat",
+   "title": {
+    "en": "Hold to loop a part",
+    "pt-BR": "Segure para repetir um trecho",
+    "es": "Mantén para repetir un tramo",
+    "fr": "Maintenez pour boucler un passage",
+    "de": "Halten, um einen Teil zu wiederholen",
+    "it": "Tieni premuto per ripetere un pezzo",
+    "ru": "Удерживайте, чтобы зациклить часть"
+   },
+   "body": {
+    "en": "Hold your finger still on the timeline for a second: a short bar fills above your finger, the phone buzzes, and dragging now marks the part to loop instead of seeking. The repeat button still works too.",
+    "pt-BR": "Segure o dedo parado na linha do tempo por um segundo: uma barrinha enche acima do dedo, o celular vibra e, ao arrastar, você marca o trecho a repetir em vez de avançar a música. O botão de repetir continua funcionando.",
+    "es": "Mantén el dedo quieto en la línea de tiempo un segundo: se llena una barrita sobre tu dedo, el móvil vibra y al arrastrar marcas el tramo a repetir en vez de avanzar. El botón de repetir sigue funcionando.",
+    "fr": "Gardez le doigt immobile sur la barre de lecture une seconde : une petite barre se remplit au-dessus du doigt, le téléphone vibre, et glisser marque alors le passage à boucler. Le bouton répéter marche toujours.",
+    "de": "Halte den Finger eine Sekunde still auf der Zeitleiste: Über dem Finger füllt sich ein kurzer Balken, das Handy vibriert, und Ziehen markiert jetzt den Teil für die Schleife. Die Wiederholen-Taste geht weiterhin.",
+    "it": "Tieni il dito fermo sulla barra per un secondo: sopra il dito si riempie una barretta, il telefono vibra e trascinando segni il pezzo da ripetere invece di spostarti. Anche il tasto ripeti funziona ancora.",
+    "ru": "Задержите палец на шкале на секунду: над пальцем заполнится короткая полоска, телефон вздрогнет, и теперь движение пальца отмечает часть для повтора. Кнопка повтора тоже работает."
+   },
+   "demo": {
+    "durationMs": 5200,
+    "still": 3300,
+    "parts": [
+     {
+      "id": "cover",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.2,
+      "y": 0.12,
+      "w": 0.6,
+      "h": 0.27
+     },
+     {
+      "id": "song",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.25,
+      "y": 0.42,
+      "w": 0.5,
+      "h": 0.02
+     },
+     {
+      "id": "hold",
+      "kind": "bar",
+      "style": "progress",
+      "x": 0.255,
+      "y": 0.455,
+      "w": 0.21,
+      "h": 0.016,
+      "value": 0,
+      "hidden": true
+     },
+     {
+      "id": "range",
+      "kind": "bar",
+      "style": "range",
+      "x": 0.08,
+      "y": 0.52,
+      "w": 0.84,
+      "h": 0.08,
+      "value": 0.05,
+      "title": {
+       "en": "Loop 1:12 – 1:31",
+       "pt-BR": "Repetir 1:12 – 1:31",
+       "es": "Repetir 1:12 – 1:31",
+       "fr": "Boucle 1:12 – 1:31",
+       "de": "Schleife 1:12 – 1:31",
+       "it": "Ripeti 1:12 – 1:31",
+       "ru": "Повтор 1:12 – 1:31"
+      }
+     },
+     {
+      "id": "prev",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.22,
+      "y": 0.68,
+      "w": 0.1,
+      "h": 0.04
+     },
+     {
+      "id": "play",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.42,
+      "y": 0.665,
+      "w": 0.16,
+      "h": 0.07
+     },
+     {
+      "id": "rep",
+      "kind": "icon",
+      "x": 0.7,
+      "y": 0.675,
+      "w": 0.1,
+      "h": 0.05,
+      "icon": "Repeat"
+     },
+     {
+      "id": "on",
+      "kind": "chip",
+      "style": "toast",
+      "x": 0.15,
+      "y": 0.765,
+      "w": 0.7,
+      "h": 0.05,
+      "hidden": true,
+      "text": {
+       "en": "Drag to mark the loop",
+       "pt-BR": "Arraste para marcar",
+       "es": "Arrastra para marcar",
+       "fr": "Glissez pour marquer",
+       "de": "Zum Markieren ziehen",
+       "it": "Trascina per segnare",
+       "ru": "Проведите, чтобы отметить"
+      },
+      "icon": "Vibration"
+     }
+    ],
+    "steps": [
+     {
+      "at": 300,
+      "do": "camera",
+      "x": 0.5,
+      "y": 0.52,
+      "zoom": 1.5,
+      "ms": 700
+     },
+     {
+      "at": 900,
+      "do": "show",
+      "id": "hold"
+     },
+     {
+      "at": 900,
+      "do": "tap",
+      "x": 0.36,
+      "y": 0.56,
+      "ms": 1000
+     },
+     {
+      "at": 900,
+      "do": "set",
+      "id": "hold",
+      "value": 1,
+      "ms": 1000
+     },
+     {
+      "at": 1900,
+      "do": "hide",
+      "id": "hold"
+     },
+     {
+      "at": 1900,
+      "do": "show",
+      "id": "on"
+     },
+     {
+      "at": 1950,
+      "do": "pulse",
+      "id": "rep"
+     },
+     {
+      "at": 2100,
+      "do": "swipe",
+      "x": 0.36,
+      "y": 0.56,
+      "toX": 0.62,
+      "toY": 0.56,
+      "ms": 900
+     },
+     {
+      "at": 2100,
+      "do": "set",
+      "id": "range",
+      "value": 0.33,
+      "ms": 900
+     },
+     {
+      "at": 3100,
+      "do": "pulse",
+      "id": "range"
+     },
+     {
+      "at": 4300,
+      "do": "hide",
+      "id": "on"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "WaterDrop",
+   "title": {
+    "en": "Rain on real glass",
+    "pt-BR": "Chuva em vidro de verdade",
+    "es": "Lluvia sobre cristal de verdad",
+    "fr": "De la pluie sur une vraie vitre",
+    "de": "Regen auf echtem Glas",
+    "it": "Pioggia su vero vetro",
+    "ru": "Дождь на настоящем стекле"
+   },
+   "body": {
+    "en": "Every moving wallpaper was redrawn with real softness: deeper blur, glowing space and aurora, a hazy city. The rain now runs down fogged glass over a photo, each drop a tiny lens, and you can use your own photo.",
+    "pt-BR": "Todos os wallpapers animados foram refeitos com suavidade de verdade: blur mais profundo, espaço e aurora brilhando, uma cidade enevoada. A chuva agora escorre por um vidro embaçado sobre uma foto, cada gota uma pequena lente, e você pode usar sua própria foto.",
+    "es": "Todos los fondos animados se redibujaron con suavidad de verdad: desenfoque más profundo, espacio y aurora que brillan, una ciudad entre bruma. La lluvia ahora corre por un cristal empañado sobre una foto, cada gota una pequeña lente, y puedes usar tu propia foto.",
+    "fr": "Tous les fonds animés ont été redessinés avec une vraie douceur : flou plus profond, espace et aurore lumineux, ville dans la brume. La pluie coule désormais sur une vitre embuée devant une photo, chaque goutte une petite loupe, et vous pouvez choisir votre photo.",
+    "de": "Alle bewegten Hintergründe wurden mit echter Weichheit neu gezeichnet: tiefere Unschärfe, leuchtender Weltraum und Polarlicht, eine Stadt im Dunst. Der Regen läuft jetzt über beschlagenes Glas vor einem Foto, jeder Tropfen eine kleine Linse, auch mit deinem eigenen Foto.",
+    "it": "Tutti gli sfondi animati sono stati ridisegnati con vera morbidezza: sfocatura più profonda, spazio e aurora luminosi, una città nella foschia. La pioggia ora scorre su un vetro appannato davanti a una foto, ogni goccia una piccola lente, e puoi usare una tua foto.",
+    "ru": "Все живые обои перерисованы с настоящей мягкостью: глубже размытие, светящийся космос и сияние, город в дымке. Дождь теперь стекает по запотевшему стеклу поверх фото, каждая капля как маленькая линза, и можно взять своё фото."
+   },
+   "demo": {
+    "durationMs": 5600,
+    "backdrop": "wallpaper",
+    "still": 3350,
+    "parts": [
+     {
+      "id": "top",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.075,
+      "w": 0.5,
+      "h": 0.022
+     },
+     {
+      "id": "a",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.13,
+      "w": 0.42,
+      "h": 0.16
+     },
+     {
+      "id": "b",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.52,
+      "y": 0.13,
+      "w": 0.42,
+      "h": 0.16
+     },
+     {
+      "id": "btn",
+      "kind": "chip",
+      "style": "button",
+      "x": 0.3,
+      "y": 0.36,
+      "w": 0.4,
+      "h": 0.05,
+      "text": {
+       "en": "Moving",
+       "pt-BR": "Animado",
+       "es": "Animado",
+       "fr": "Animé",
+       "de": "Bewegt",
+       "it": "Animato",
+       "ru": "Живые"
+      },
+      "icon": "Wallpaper"
+     },
+     {
+      "id": "sheet",
+      "kind": "card",
+      "style": "sheet",
+      "x": 0,
+      "y": 0.6,
+      "w": 1,
+      "h": 0.45,
+      "hidden": true,
+      "title": {
+       "en": "Moving wallpapers",
+       "pt-BR": "Wallpapers animados",
+       "es": "Fondos animados",
+       "fr": "Fonds animés",
+       "de": "Bewegte Hintergründe",
+       "it": "Sfondi animati",
+       "ru": "Живые обои"
+      },
+      "items": [
+       {
+        "en": "Rain on glass",
+        "pt-BR": "Chuva no vidro",
+        "es": "Lluvia en el cristal",
+        "fr": "Pluie sur la vitre",
+        "de": "Regen am Fenster",
+        "it": "Pioggia sul vetro",
+        "ru": "Дождь на стекле"
+       },
+       {
+        "en": "Space",
+        "pt-BR": "Espaço",
+        "es": "Espacio",
+        "fr": "Espace",
+        "de": "Weltraum",
+        "it": "Spazio",
+        "ru": "Космос"
+       },
+       {
+        "en": "Aurora",
+        "pt-BR": "Aurora",
+        "es": "Aurora",
+        "fr": "Aurore",
+        "de": "Polarlicht",
+        "it": "Aurora",
+        "ru": "Сияние"
+       }
+      ],
+      "icons": [
+       "WaterDrop",
+       "Wallpaper",
+       "Wallpaper"
+      ]
+     },
+     {
+      "id": "done",
+      "kind": "chip",
+      "style": "toast",
+      "x": 0.2,
+      "y": 0.86,
+      "w": 0.6,
+      "h": 0.05,
+      "hidden": true,
+      "text": {
+       "en": "Wallpaper set",
+       "pt-BR": "Wallpaper aplicado",
+       "es": "Fondo aplicado",
+       "fr": "Fond appliqué",
+       "de": "Hintergrund gesetzt",
+       "it": "Sfondo impostato",
+       "ru": "Обои установлены"
+      },
+      "icon": "Check"
+     }
+    ],
+    "steps": [
+     {
+      "at": 800,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.385,
+      "ms": 0
+     },
+     {
+      "at": 1000,
+      "do": "show",
+      "id": "sheet"
+     },
+     {
+      "at": 2400,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.72,
+      "ms": 0
+     },
+     {
+      "at": 2700,
+      "do": "hide",
+      "id": "sheet"
+     },
+     {
+      "at": 2900,
+      "do": "show",
+      "id": "done"
+     },
+     {
+      "at": 4600,
+      "do": "hide",
+      "id": "done"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "AutoAwesome",
+   "title": {
+    "en": "Openings in real 3D",
+    "pt-BR": "Aberturas em 3D de verdade",
+    "es": "Aperturas en 3D de verdad",
+    "fr": "Des ouvertures en vraie 3D",
+    "de": "Intros in echtem 3D",
+    "it": "Aperture in vero 3D",
+    "ru": "Заставки в настоящем 3D"
+   },
+   "body": {
+    "en": "Six openings built in 3D: a saucer flies in and drops the K, a glowing glass bulb, the K gets up and steps at you, a Santa hat and candle, a spray can paints it, and the K in big ASCII. Pick one in Settings.",
+    "pt-BR": "Seis aberturas feitas em 3D: um disco voador chega e solta o K, uma lâmpada de vidro brilhando, o K se levanta e anda até você, um gorro de Papai Noel e uma vela, uma lata de spray o pinta, e o K em ASCII grande. Escolha em Ajustes.",
+    "es": "Seis aperturas hechas en 3D: un platillo llega y suelta la K, una bombilla de cristal que brilla, la K se levanta y camina hacia ti, un gorro de Papá Noel y una vela, un aerosol la pinta, y la K en ASCII grande. Elige en Ajustes.",
+    "fr": "Six ouvertures en 3D : une soucoupe arrive et lâche le K, une ampoule de verre lumineuse, le K se lève et marche vers vous, un bonnet de Noël et une bougie, une bombe de peinture le dessine, et le K en grand ASCII. À choisir dans Réglages.",
+    "de": "Sechs Intros in 3D: Eine Untertasse fliegt heran und lässt das K fallen, eine leuchtende Glühbirne, das K steht auf und kommt auf dich zu, Weihnachtsmütze und Kerze, eine Sprühdose malt es, und das K in großem ASCII. Auswahl in Einstellungen.",
+    "it": "Sei aperture in 3D: un disco volante arriva e lascia cadere la K, una lampadina di vetro che brilla, la K si alza e cammina verso di te, un cappello di Babbo Natale e una candela, una bomboletta la dipinge, e la K in grande ASCII. Scegli in Impostazioni.",
+    "ru": "Шесть заставок в 3D: тарелка прилетает и роняет K, светящаяся стеклянная лампа, K встаёт и шагает к вам, колпак Санты и свеча, баллончик рисует его, и K большими символами ASCII. Выбор в Настройках."
+   },
+   "visual": {
+    "kind": "flow",
+    "items": [
+     {
+      "icon": "RocketLaunch",
+      "label": {
+       "en": "UFO",
+       "pt-BR": "Disco voador",
+       "es": "Ovni",
+       "fr": "Ovni",
+       "de": "Ufo",
+       "it": "Ufo",
+       "ru": "НЛО"
+      }
+     },
+     {
+      "icon": "Lightbulb",
+      "label": {
+       "en": "Bulb",
+       "pt-BR": "Lâmpada",
+       "es": "Bombilla",
+       "fr": "Ampoule",
+       "de": "Glühbirne",
+       "it": "Lampadina",
+       "ru": "Лампа"
+      }
+     },
+     {
+      "icon": "DirectionsRun",
+      "label": {
+       "en": "Wake up",
+       "pt-BR": "Acordar",
+       "es": "Despertar",
+       "fr": "Réveil",
+       "de": "Aufwachen",
+       "it": "Risveglio",
+       "ru": "Подъём"
+      },
+      "accent": true
+     },
+     {
+      "icon": "AcUnit",
+      "label": {
+       "en": "Christmas",
+       "pt-BR": "Natal",
+       "es": "Navidad",
+       "fr": "Noël",
+       "de": "Weihnachten",
+       "it": "Natale",
+       "ru": "Рождество"
+      }
+     },
+     {
+      "icon": "Palette",
+      "label": {
+       "en": "Graffiti",
+       "pt-BR": "Grafite",
+       "es": "Grafiti",
+       "fr": "Graffiti",
+       "de": "Graffiti",
+       "it": "Graffiti",
+       "ru": "Граффити"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "Album",
+   "title": {
+    "en": "Your player, your way",
+    "pt-BR": "Seu player, do seu jeito",
+    "es": "Tu reproductor, a tu manera",
+    "fr": "Votre lecteur, à votre façon",
+    "de": "Dein Player, wie du willst",
+    "it": "Il tuo player, a modo tuo",
+    "ru": "Плеер под вас"
+   },
+   "body": {
+    "en": "Covers come as Standard, Full, Round and Half, now the default, and every one turns like a cube between songs. The queue opens even with nothing playing. Plus 15 fonts, 5 free icon packs and a bigger shuffle die.",
+    "pt-BR": "As capas vêm em Padrão, Cheia, Redonda e Metade, agora o padrão, e todas giram como um cubo entre as músicas. A fila abre mesmo sem nada tocando. E ainda 15 fontes, 5 pacotes de ícones gratuitos e um dado maior no aleatório.",
+    "es": "Las portadas vienen en Estándar, Completa, Redonda y Mitad, ahora la predeterminada, y todas giran como un cubo entre canciones. La cola se abre aunque no suene nada. Además, 15 fuentes, 5 packs de iconos gratis y un dado más grande.",
+    "fr": "Les pochettes existent en Standard, Plein écran, Ronde et Moitié, désormais par défaut, et toutes tournent comme un cube entre les titres. La file s'ouvre même sans lecture. En plus, 15 polices, 5 packs d'icônes gratuits et un dé plus grand.",
+    "de": "Cover gibt es als Standard, Voll, Rund und Halb, jetzt die Vorgabe, und alle drehen sich zwischen Songs wie ein Würfel. Die Warteschlange öffnet auch ohne Wiedergabe. Dazu 15 Schriften, 5 freie Icon-Pakete und ein größerer Zufallswürfel.",
+    "it": "Le copertine sono Standard, Piena, Rotonda e Metà, ora predefinita, e tutte girano come un cubo tra un brano e l'altro. La coda si apre anche senza musica. In più 15 font, 5 pacchetti di icone gratuiti e un dado più grande.",
+    "ru": "Обложки бывают Стандарт, Полная, Круглая и Половина, теперь по умолчанию, и все поворачиваются кубом между треками. Очередь открывается, даже когда ничего не играет. А ещё 15 шрифтов, 5 бесплатных наборов значков и кубик покрупнее."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "Album",
+      "label": {
+       "en": "Half cover by default",
+       "pt-BR": "Capa Metade padrão",
+       "es": "Portada Mitad por defecto",
+       "fr": "Pochette Moitié par défaut",
+       "de": "Halbes Cover als Vorgabe",
+       "it": "Copertina Metà predefinita",
+       "ru": "Обложка «Половина»"
+      },
+      "accent": true
+     },
+     {
+      "icon": "QueueMusic",
+      "label": {
+       "en": "Queue always there",
+       "pt-BR": "Fila sempre à mão",
+       "es": "Cola siempre a mano",
+       "fr": "File toujours là",
+       "de": "Warteschlange immer da",
+       "it": "Coda sempre a portata",
+       "ru": "Очередь всегда под рукой"
+      }
+     },
+     {
+      "icon": "TextFields",
+      "label": {
+       "en": "15 fonts, 5 icon packs",
+       "pt-BR": "15 fontes, 5 pacotes de ícones",
+       "es": "15 fuentes, 5 packs de iconos",
+       "fr": "15 polices, 5 packs d'icônes",
+       "de": "15 Schriften, 5 Icon-Pakete",
+       "it": "15 font, 5 pacchetti di icone",
+       "ru": "15 шрифтов, 5 наборов значков"
+      }
+     },
+     {
+      "icon": "Shuffle",
+      "label": {
+       "en": "A bigger die",
+       "pt-BR": "Um dado maior",
+       "es": "Un dado más grande",
+       "fr": "Un dé plus grand",
+       "de": "Größerer Würfel",
+       "it": "Un dado più grande",
+       "ru": "Кубик крупнее"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "fixed",
+   "icon": "Verified",
+   "title": {
+    "en": "Quicker and steadier",
+    "pt-BR": "Mais rápido e estável",
+    "es": "Más rápido y estable",
+    "fr": "Plus rapide et plus stable",
+    "de": "Schneller und stabiler",
+    "it": "Più veloce e stabile",
+    "ru": "Быстрее и надёжнее"
+   },
+   "body": {
+    "en": "Sharing shows its progress from the first second. Previous goes back to the start of the song when it should. Holding next now plays at 4×. Songs play on the first try, and older phones got many fixes.",
+    "pt-BR": "O compartilhamento mostra o progresso desde o primeiro segundo. Voltar retorna ao início da música quando deve. Segurar o avançar agora toca em 4×. As músicas tocam de primeira, e celulares antigos ganharam muitas correções.",
+    "es": "Compartir muestra su progreso desde el primer segundo. Anterior vuelve al inicio de la canción cuando debe. Mantener siguiente ahora reproduce a 4×. Las canciones suenan a la primera y los móviles antiguos recibieron muchas correcciones.",
+    "fr": "Le partage affiche sa progression dès la première seconde. Précédent revient au début du titre quand il le faut. Maintenir suivant lit maintenant en 4×. Les titres se lancent du premier coup et les anciens téléphones ont reçu de nombreux correctifs.",
+    "de": "Teilen zeigt den Fortschritt ab der ersten Sekunde. Zurück springt an den Anfang des Songs, wenn es soll. Weiter gedrückt halten spielt jetzt mit 4×. Songs starten beim ersten Versuch, und ältere Handys bekamen viele Korrekturen.",
+    "it": "La condivisione mostra l'avanzamento dal primo secondo. Indietro torna all'inizio del brano quando deve. Tenere premuto avanti ora riproduce a 4×. I brani partono al primo colpo e i telefoni più vecchi hanno ricevuto molte correzioni.",
+    "ru": "Отправка показывает прогресс с первой секунды. «Назад» возвращает к началу трека, когда нужно. Удержание «вперёд» теперь даёт 4×. Треки играют с первого раза, а для старых телефонов много исправлений."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "Share",
+      "label": {
+       "en": "Sharing starts at once",
+       "pt-BR": "Compartilhar na hora",
+       "es": "Compartir al instante",
+       "fr": "Partage immédiat",
+       "de": "Teilen sofort",
+       "it": "Condividi subito",
+       "ru": "Отправка сразу"
+      },
+      "accent": true
+     },
+     {
+      "icon": "SkipPrevious",
+      "label": {
+       "en": "Previous restarts",
+       "pt-BR": "Voltar reinicia",
+       "es": "Anterior reinicia",
+       "fr": "Précédent relance",
+       "de": "Zurück startet neu",
+       "it": "Indietro riavvia",
+       "ru": "«Назад» с начала"
+      }
+     },
+     {
+      "icon": "FastForward",
+      "label": {
+       "en": "Hold next: 4×",
+       "pt-BR": "Segure avançar: 4×",
+       "es": "Mantén siguiente: 4×",
+       "fr": "Maintenir suivant : 4×",
+       "de": "Weiter halten: 4×",
+       "it": "Tieni avanti: 4×",
+       "ru": "Удержание: 4×"
+      }
+     },
+     {
+      "icon": "PhoneAndroid",
+      "label": {
+       "en": "Older phones",
+       "pt-BR": "Celulares antigos",
+       "es": "Móviles antiguos",
+       "fr": "Anciens téléphones",
+       "de": "Ältere Handys",
+       "it": "Telefoni vecchi",
+       "ru": "Старые телефоны"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
