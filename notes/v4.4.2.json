@@ -1,0 +1,1673 @@
+{
+ "version": "4.4.2",
+ "pages": [
+  {
+   "kind": "new",
+   "icon": "Wallpaper",
+   "title": {
+    "en": "Four new moving wallpapers",
+    "pt-BR": "Quatro wallpapers dinâmicos novos",
+    "es": "Cuatro fondos animados nuevos",
+    "fr": "Quatre nouveaux fonds animés",
+    "de": "Vier neue bewegte Hintergründe",
+    "it": "Quattro nuovi sfondi animati",
+    "ru": "Четыре новых живых обоев"
+   },
+   "body": {
+    "en": "Fluid gradient: soft pools of colour that drift and melt, like a phone's own wallpaper. Waves: layers of sea under a soft light that rise with the music. Retro sunset: a striped sun, mountains and a neon grid flashing on the beat. Snowfall: a quiet night snow; the beat brings a gust and your finger blows it aside.",
+    "pt-BR": "Gradiente fluido: manchas suaves de cor que flutuam e se misturam, como o wallpaper do próprio celular. Ondas: camadas de mar sob uma luz suave que sobem com a música. Pôr do sol retrô: sol listrado, montanhas e uma grade neon que pisca na batida. Neve caindo: neve tranquila à noite; a batida traz uma rajada e o seu dedo afasta os flocos.",
+    "es": "Degradado fluido: manchas suaves de color que flotan y se funden, como el fondo del propio móvil. Olas: capas de mar bajo una luz suave que suben con la música. Atardecer retro: sol a rayas, montañas y una rejilla neón que destella con el ritmo. Nevada: nieve tranquila de noche; el ritmo trae una ráfaga y tu dedo aparta los copos.",
+    "fr": "Dégradé fluide : des nappes de couleur qui flottent et se mêlent, comme le fond du téléphone. Vagues : des couches de mer sous une lumière douce qui montent avec la musique. Coucher rétro : soleil rayé, montagnes et grille néon qui clignote au rythme. Chute de neige : une neige calme la nuit ; le rythme amène une rafale et votre doigt écarte les flocons.",
+    "de": "Fließender Verlauf: weiche Farbflächen, die treiben und verschmelzen, wie der Hintergrund des Handys. Wellen: Meeresschichten unter weichem Licht, die mit der Musik steigen. Retro-Sonnenuntergang: gestreifte Sonne, Berge und ein Neon-Gitter, das im Beat blitzt. Schneefall: ruhiger Nachtschnee; der Beat bringt eine Böe, dein Finger pustet die Flocken weg.",
+    "it": "Sfumatura fluida: macchie morbide di colore che fluttuano e si fondono, come lo sfondo del telefono. Onde: strati di mare sotto una luce morbida che salgono con la musica. Tramonto retrò: sole a righe, montagne e una griglia al neon che lampeggia a ritmo. Nevicata: neve tranquilla di notte; il ritmo porta una folata e il dito sposta i fiocchi.",
+    "ru": "Плавный градиент: мягкие пятна цвета плывут и смешиваются, как обои самого телефона. Волны: слои моря под мягким светом растут с музыкой. Ретро-закат: полосатое солнце, горы и неоновая сетка, мигающая в такт. Снегопад: тихий ночной снег; ритм приносит порыв, а палец разгоняет снежинки."
+   },
+   "demo": {
+    "durationMs": 6200,
+    "backdrop": "wallpaper",
+    "still": 2500,
+    "parts": [
+     {
+      "id": "sheet",
+      "kind": "card",
+      "style": "sheet",
+      "x": 0,
+      "y": 0.113,
+      "w": 1,
+      "h": 0.89
+     },
+     {
+      "id": "g0l",
+      "kind": "card",
+      "style": "skeleton",
+      "x": -0.08,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294
+     },
+     {
+      "id": "g0c",
+      "kind": "cover",
+      "x": 0.312,
+      "y": 0.147,
+      "w": 0.378,
+      "h": 0.35
+     },
+     {
+      "id": "g0r",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.78,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294
+     },
+     {
+      "id": "n0",
+      "kind": "text",
+      "x": 0.22,
+      "y": 0.515,
+      "w": 0.56,
+      "h": 0.03,
+      "text": {
+       "en": "Fluid gradient",
+       "pt-BR": "Gradiente fluido",
+       "es": "Degradado fluido",
+       "fr": "Dégradé fluide",
+       "de": "Fließender Verlauf",
+       "it": "Sfumatura fluida",
+       "ru": "Плавный градиент"
+      }
+     },
+     {
+      "id": "g1l",
+      "kind": "card",
+      "style": "skeleton",
+      "x": -0.08,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "g1c",
+      "kind": "cover",
+      "x": 0.312,
+      "y": 0.147,
+      "w": 0.378,
+      "h": 0.35,
+      "hidden": true
+     },
+     {
+      "id": "g1r",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.78,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "n1",
+      "kind": "text",
+      "x": 0.22,
+      "y": 0.515,
+      "w": 0.56,
+      "h": 0.03,
+      "text": {
+       "en": "Waves",
+       "pt-BR": "Ondas",
+       "es": "Olas",
+       "fr": "Vagues",
+       "de": "Wellen",
+       "it": "Onde",
+       "ru": "Волны"
+      },
+      "hidden": true
+     },
+     {
+      "id": "g2l",
+      "kind": "card",
+      "style": "skeleton",
+      "x": -0.08,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "g2c",
+      "kind": "cover",
+      "x": 0.312,
+      "y": 0.147,
+      "w": 0.378,
+      "h": 0.35,
+      "hidden": true
+     },
+     {
+      "id": "g2r",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.78,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "n2",
+      "kind": "text",
+      "x": 0.22,
+      "y": 0.515,
+      "w": 0.56,
+      "h": 0.03,
+      "text": {
+       "en": "Retro sunset",
+       "pt-BR": "Pôr do sol retrô",
+       "es": "Atardecer retro",
+       "fr": "Coucher rétro",
+       "de": "Retro-Sonnenuntergang",
+       "it": "Tramonto retrò",
+       "ru": "Ретро-закат"
+      },
+      "hidden": true
+     },
+     {
+      "id": "g3l",
+      "kind": "card",
+      "style": "skeleton",
+      "x": -0.08,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "g3c",
+      "kind": "cover",
+      "x": 0.312,
+      "y": 0.147,
+      "w": 0.378,
+      "h": 0.35,
+      "hidden": true
+     },
+     {
+      "id": "g3r",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.78,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "n3",
+      "kind": "text",
+      "x": 0.22,
+      "y": 0.515,
+      "w": 0.56,
+      "h": 0.03,
+      "text": {
+       "en": "Snowfall",
+       "pt-BR": "Neve caindo",
+       "es": "Nevada",
+       "fr": "Chute de neige",
+       "de": "Schneefall",
+       "it": "Nevicata",
+       "ru": "Снегопад"
+      },
+      "hidden": true
+     },
+     {
+      "id": "dots",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.4,
+      "y": 0.597,
+      "w": 0.2,
+      "h": 0.01
+     },
+     {
+      "id": "box",
+      "kind": "card",
+      "x": 0.054,
+      "y": 0.625,
+      "w": 0.892,
+      "h": 0.209
+     },
+     {
+      "id": "dr",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.07,
+      "y": 0.627,
+      "w": 0.86,
+      "h": 0.204,
+      "items": [
+       {
+        "en": "Colours",
+        "pt-BR": "Cores",
+        "es": "Colores",
+        "fr": "Couleurs",
+        "de": "Farben",
+        "it": "Colori",
+        "ru": "Цвета"
+       },
+       {
+        "en": "Movement",
+        "pt-BR": "Movimento",
+        "es": "Movimiento",
+        "fr": "Mouvement",
+        "de": "Bewegung",
+        "it": "Movimento",
+        "ru": "Движение"
+       },
+       {
+        "en": "Adjust",
+        "pt-BR": "Ajustes",
+        "es": "Ajustes",
+        "fr": "Réglages",
+        "de": "Anpassen",
+        "it": "Regolazioni",
+        "ru": "Настройки"
+       }
+      ],
+      "icons": [
+       "Palette",
+       "AutoAwesome",
+       "Tune"
+      ]
+     },
+     {
+      "id": "ap",
+      "kind": "chip",
+      "style": "button",
+      "x": 0.051,
+      "y": 0.852,
+      "w": 0.898,
+      "h": 0.056,
+      "text": {
+       "en": "Apply",
+       "pt-BR": "Aplicar",
+       "es": "Aplicar",
+       "fr": "Appliquer",
+       "de": "Anwenden",
+       "it": "Applica",
+       "ru": "Применить"
+      },
+      "icons": [
+       "Check"
+      ]
+     }
+    ],
+    "steps": [
+     {
+      "at": 700,
+      "do": "swipe",
+      "x": 0.7,
+      "y": 0.32,
+      "toX": 0.32,
+      "toY": 0.32,
+      "ms": 380
+     },
+     {
+      "at": 1030,
+      "do": "hide",
+      "id": "g0l"
+     },
+     {
+      "at": 1030,
+      "do": "hide",
+      "id": "g0c"
+     },
+     {
+      "at": 1030,
+      "do": "hide",
+      "id": "g0r"
+     },
+     {
+      "at": 1030,
+      "do": "hide",
+      "id": "n0"
+     },
+     {
+      "at": 1060,
+      "do": "show",
+      "id": "g1l"
+     },
+     {
+      "at": 1060,
+      "do": "show",
+      "id": "g1c"
+     },
+     {
+      "at": 1060,
+      "do": "show",
+      "id": "g1r"
+     },
+     {
+      "at": 1060,
+      "do": "show",
+      "id": "n1"
+     },
+     {
+      "at": 2200,
+      "do": "swipe",
+      "x": 0.7,
+      "y": 0.32,
+      "toX": 0.32,
+      "toY": 0.32,
+      "ms": 380
+     },
+     {
+      "at": 2530,
+      "do": "hide",
+      "id": "g1l"
+     },
+     {
+      "at": 2530,
+      "do": "hide",
+      "id": "g1c"
+     },
+     {
+      "at": 2530,
+      "do": "hide",
+      "id": "g1r"
+     },
+     {
+      "at": 2530,
+      "do": "hide",
+      "id": "n1"
+     },
+     {
+      "at": 2560,
+      "do": "show",
+      "id": "g2l"
+     },
+     {
+      "at": 2560,
+      "do": "show",
+      "id": "g2c"
+     },
+     {
+      "at": 2560,
+      "do": "show",
+      "id": "g2r"
+     },
+     {
+      "at": 2560,
+      "do": "show",
+      "id": "n2"
+     },
+     {
+      "at": 3700,
+      "do": "swipe",
+      "x": 0.7,
+      "y": 0.32,
+      "toX": 0.32,
+      "toY": 0.32,
+      "ms": 380
+     },
+     {
+      "at": 4030,
+      "do": "hide",
+      "id": "g2l"
+     },
+     {
+      "at": 4030,
+      "do": "hide",
+      "id": "g2c"
+     },
+     {
+      "at": 4030,
+      "do": "hide",
+      "id": "g2r"
+     },
+     {
+      "at": 4030,
+      "do": "hide",
+      "id": "n2"
+     },
+     {
+      "at": 4060,
+      "do": "show",
+      "id": "g3l"
+     },
+     {
+      "at": 4060,
+      "do": "show",
+      "id": "g3c"
+     },
+     {
+      "at": 4060,
+      "do": "show",
+      "id": "g3r"
+     },
+     {
+      "at": 4060,
+      "do": "show",
+      "id": "n3"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "Bedtime",
+   "title": {
+    "en": "The city, redone",
+    "pt-BR": "A cidade, refeita",
+    "es": "La ciudad, rehecha",
+    "fr": "La ville, refaite",
+    "de": "Die Stadt, neu gemacht",
+    "it": "La città, rifatta",
+    "ru": "Город заново"
+   },
+   "body": {
+    "en": "The Skyline wallpaper is now a city seen from a rooftop: three rows of buildings with flat, stepped, slanted and spired roofs, windows lit here and there (warm and cool) that breathe with the music, red beacons flashing on the beat, clouds over the moon, stars and a plane crossing. At sunset the sun sits low behind the towers.",
+    "pt-BR": "O wallpaper Skyline agora é uma cidade vista de um terraço: três fileiras de prédios com telhados retos, em degraus, inclinados e com antenas, janelas acesas aqui e ali (quentes e frias) que respiram com a música, luzes vermelhas que piscam na batida, nuvens passando pela lua, estrelas e um avião cruzando. No pôr do sol, o sol fica baixo atrás das torres.",
+    "es": "El fondo Skyline ahora es una ciudad vista desde una azotea: tres filas de edificios con techos planos, escalonados, inclinados y con antenas, ventanas encendidas aquí y allá (cálidas y frías) que respiran con la música, balizas rojas que parpadean con el ritmo, nubes ante la luna, estrellas y un avión. Al atardecer el sol queda bajo tras las torres.",
+    "fr": "Le fond Skyline est maintenant une ville vue d'un toit : trois rangées d'immeubles aux toits plats, en gradins, inclinés ou à antenne, des fenêtres allumées çà et là (chaudes et froides) qui respirent avec la musique, des balises rouges qui clignotent au rythme, des nuages devant la lune, des étoiles et un avion. Au coucher, le soleil est bas derrière les tours.",
+    "de": "Skyline ist jetzt eine Stadt vom Dach aus: drei Reihen Gebäude mit flachen, gestuften, schrägen und Antennendächern, hier und da beleuchtete Fenster (warm und kühl), die mit der Musik atmen, rote Leuchten, die im Beat blinken, Wolken vor dem Mond, Sterne und ein Flugzeug. Beim Sonnenuntergang steht die Sonne tief hinter den Türmen.",
+    "it": "Skyline ora è una città vista da un terrazzo: tre file di palazzi con tetti piatti, a gradoni, inclinati e con antenne, finestre accese qua e là (calde e fredde) che respirano con la musica, luci rosse che lampeggiano a ritmo, nuvole sulla luna, stelle e un aereo. Al tramonto il sole è basso dietro le torri.",
+    "ru": "Skyline теперь — город с крыши: три ряда зданий с плоскими, ступенчатыми, скошенными крышами и шпилями, окна горят то тут, то там (тёплые и холодные) и дышат с музыкой, красные огни мигают в такт, облака у луны, звёзды и пролетающий самолёт. На закате солнце стоит низко за башнями."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "Bedtime",
+      "label": {
+       "en": "Moon and clouds",
+       "pt-BR": "Lua e nuvens",
+       "es": "Luna y nubes",
+       "fr": "Lune et nuages",
+       "de": "Mond und Wolken",
+       "it": "Luna e nuvole",
+       "ru": "Луна и облака"
+      },
+      "accent": true
+     },
+     {
+      "icon": "Lightbulb",
+      "label": {
+       "en": "Windows that breathe",
+       "pt-BR": "Janelas que respiram",
+       "es": "Ventanas que respiran",
+       "fr": "Fenêtres qui respirent",
+       "de": "Atmende Fenster",
+       "it": "Finestre che respirano",
+       "ru": "Дышащие окна"
+      }
+     },
+     {
+      "icon": "Flight",
+      "label": {
+       "en": "Beacons and a plane",
+       "pt-BR": "Luzes e um avião",
+       "es": "Balizas y un avión",
+       "fr": "Balises et un avion",
+       "de": "Leuchten und Flugzeug",
+       "it": "Luci e un aereo",
+       "ru": "Огни и самолёт"
+      }
+     },
+     {
+      "icon": "WbSunny",
+      "label": {
+       "en": "Night or sunset",
+       "pt-BR": "Noite ou pôr do sol",
+       "es": "Noche o atardecer",
+       "fr": "Nuit ou coucher",
+       "de": "Nacht oder Abend",
+       "it": "Notte o tramonto",
+       "ru": "Ночь или закат"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "Speed",
+   "title": {
+    "en": "A faster, firmer gallery",
+    "pt-BR": "Galeria mais rápida e firme",
+    "es": "Galería más rápida y firme",
+    "fr": "Galerie plus rapide et ferme",
+    "de": "Schnellere, festere Galerie",
+    "it": "Galleria più veloce e solida",
+    "ru": "Галерея быстрее и чётче"
+   },
+   "body": {
+    "en": "Swiping through wallpapers no longer stutters: each preview is drawn once in the background and only the one in the middle moves, after the swipe lands. A tap on the one beside or a short swipe is enough to bring it in, the name changes at once, and the previews show only the wallpaper, without a clock or dock.",
+    "pt-BR": "Deslizar pelos wallpapers não engasga mais: cada prévia é desenhada uma vez em segundo plano e só a do meio se mexe, depois que o deslize para. Um toque na do lado ou um deslize curto já traz ela para o meio, o nome muda na hora, e as prévias mostram só o wallpaper, sem relógio nem dock.",
+    "es": "Deslizar entre fondos ya no se traba: cada vista previa se dibuja una vez en segundo plano y solo se mueve la del centro, cuando el gesto termina. Un toque en la de al lado o un gesto corto basta para traerla, el nombre cambia al instante y las vistas muestran solo el fondo, sin reloj ni dock.",
+    "fr": "Faire défiler les fonds ne saccade plus : chaque aperçu est dessiné une fois en arrière-plan et seul celui du milieu bouge, une fois le geste fini. Un appui sur celui d'à côté ou un geste court suffit, le nom change aussitôt, et les aperçus ne montrent que le fond, sans horloge ni dock.",
+    "de": "Das Wischen durch Hintergründe ruckelt nicht mehr: jede Vorschau wird einmal im Hintergrund gezeichnet, nur die mittlere bewegt sich, nachdem die Geste endet. Ein Tipp auf die daneben oder ein kurzes Wischen reicht, der Name wechselt sofort, und die Vorschauen zeigen nur den Hintergrund, ohne Uhr oder Dock.",
+    "it": "Scorrere tra gli sfondi non scatta più: ogni anteprima è disegnata una volta in background e si muove solo quella al centro, dopo il gesto. Un tocco su quella accanto o un breve scorrimento basta, il nome cambia subito e le anteprime mostrano solo lo sfondo, senza orologio né dock.",
+    "ru": "Пролистывание обоев больше не дёргается: каждое превью рисуется один раз в фоне, а движется только центральное, когда жест закончен. Достаточно коснуться соседнего или коротко провести, название меняется сразу, а превью показывают только обои, без часов и дока."
+   },
+   "demo": {
+    "durationMs": 4800,
+    "backdrop": "wallpaper",
+    "still": 1500,
+    "parts": [
+     {
+      "id": "sheet",
+      "kind": "card",
+      "style": "sheet",
+      "x": 0,
+      "y": 0.113,
+      "w": 1,
+      "h": 0.89
+     },
+     {
+      "id": "al",
+      "kind": "card",
+      "style": "skeleton",
+      "x": -0.08,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294
+     },
+     {
+      "id": "ac",
+      "kind": "cover",
+      "x": 0.312,
+      "y": 0.147,
+      "w": 0.378,
+      "h": 0.35
+     },
+     {
+      "id": "ar",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.78,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294
+     },
+     {
+      "id": "bl",
+      "kind": "card",
+      "style": "skeleton",
+      "x": -0.08,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "bc",
+      "kind": "cover",
+      "x": 0.312,
+      "y": 0.147,
+      "w": 0.378,
+      "h": 0.35,
+      "hidden": true
+     },
+     {
+      "id": "br",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.78,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "cl",
+      "kind": "card",
+      "style": "skeleton",
+      "x": -0.08,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "cc",
+      "kind": "cover",
+      "x": 0.312,
+      "y": 0.147,
+      "w": 0.378,
+      "h": 0.35,
+      "hidden": true
+     },
+     {
+      "id": "cr",
+      "kind": "card",
+      "style": "skeleton",
+      "x": 0.78,
+      "y": 0.175,
+      "w": 0.3,
+      "h": 0.294,
+      "hidden": true
+     },
+     {
+      "id": "na",
+      "kind": "text",
+      "x": 0.3,
+      "y": 0.515,
+      "w": 0.4,
+      "h": 0.03,
+      "text": {
+       "en": "Ink",
+       "pt-BR": "Tinta",
+       "es": "Tinta",
+       "fr": "Encre",
+       "de": "Tinte",
+       "it": "Inchiostro",
+       "ru": "Чернила"
+      }
+     },
+     {
+      "id": "nb",
+      "kind": "text",
+      "x": 0.22,
+      "y": 0.515,
+      "w": 0.56,
+      "h": 0.03,
+      "text": {
+       "en": "Fluid gradient",
+       "pt-BR": "Gradiente fluido",
+       "es": "Degradado fluido",
+       "fr": "Dégradé fluide",
+       "de": "Fließender Verlauf",
+       "it": "Sfumatura fluida",
+       "ru": "Плавный градиент"
+      },
+      "hidden": true
+     },
+     {
+      "id": "nc",
+      "kind": "text",
+      "x": 0.3,
+      "y": 0.515,
+      "w": 0.4,
+      "h": 0.03,
+      "text": {
+       "en": "Waves",
+       "pt-BR": "Ondas",
+       "es": "Olas",
+       "fr": "Vagues",
+       "de": "Wellen",
+       "it": "Onde",
+       "ru": "Волны"
+      },
+      "hidden": true
+     },
+     {
+      "id": "dots",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.4,
+      "y": 0.597,
+      "w": 0.2,
+      "h": 0.01
+     },
+     {
+      "id": "box",
+      "kind": "card",
+      "x": 0.054,
+      "y": 0.625,
+      "w": 0.892,
+      "h": 0.209
+     },
+     {
+      "id": "dr",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.07,
+      "y": 0.627,
+      "w": 0.86,
+      "h": 0.204,
+      "items": [
+       {
+        "en": "Colours",
+        "pt-BR": "Cores",
+        "es": "Colores",
+        "fr": "Couleurs",
+        "de": "Farben",
+        "it": "Colori",
+        "ru": "Цвета"
+       },
+       {
+        "en": "Movement",
+        "pt-BR": "Movimento",
+        "es": "Movimiento",
+        "fr": "Mouvement",
+        "de": "Bewegung",
+        "it": "Movimento",
+        "ru": "Движение"
+       },
+       {
+        "en": "Adjust",
+        "pt-BR": "Ajustes",
+        "es": "Ajustes",
+        "fr": "Réglages",
+        "de": "Anpassen",
+        "it": "Regolazioni",
+        "ru": "Настройки"
+       }
+      ],
+      "icons": [
+       "Palette",
+       "AutoAwesome",
+       "Tune"
+      ]
+     },
+     {
+      "id": "ap",
+      "kind": "chip",
+      "style": "button",
+      "x": 0.051,
+      "y": 0.852,
+      "w": 0.898,
+      "h": 0.056,
+      "text": {
+       "en": "Apply",
+       "pt-BR": "Aplicar",
+       "es": "Aplicar",
+       "fr": "Appliquer",
+       "de": "Anwenden",
+       "it": "Applica",
+       "ru": "Применить"
+      },
+      "icons": [
+       "Check"
+      ]
+     }
+    ],
+    "steps": [
+     {
+      "at": 700,
+      "do": "tap",
+      "x": 0.9,
+      "y": 0.32,
+      "ms": 0
+     },
+     {
+      "at": 820,
+      "do": "hide",
+      "id": "al"
+     },
+     {
+      "at": 820,
+      "do": "hide",
+      "id": "ac"
+     },
+     {
+      "at": 820,
+      "do": "hide",
+      "id": "ar"
+     },
+     {
+      "at": 820,
+      "do": "hide",
+      "id": "na"
+     },
+     {
+      "at": 850,
+      "do": "show",
+      "id": "bl"
+     },
+     {
+      "at": 850,
+      "do": "show",
+      "id": "bc"
+     },
+     {
+      "at": 850,
+      "do": "show",
+      "id": "br"
+     },
+     {
+      "at": 850,
+      "do": "show",
+      "id": "nb"
+     },
+     {
+      "at": 2300,
+      "do": "swipe",
+      "x": 0.6,
+      "y": 0.32,
+      "toX": 0.45,
+      "toY": 0.32,
+      "ms": 260
+     },
+     {
+      "at": 2500,
+      "do": "hide",
+      "id": "bl"
+     },
+     {
+      "at": 2500,
+      "do": "hide",
+      "id": "bc"
+     },
+     {
+      "at": 2500,
+      "do": "hide",
+      "id": "br"
+     },
+     {
+      "at": 2500,
+      "do": "hide",
+      "id": "nb"
+     },
+     {
+      "at": 2530,
+      "do": "show",
+      "id": "cl"
+     },
+     {
+      "at": 2530,
+      "do": "show",
+      "id": "cc"
+     },
+     {
+      "at": 2530,
+      "do": "show",
+      "id": "cr"
+     },
+     {
+      "at": 2530,
+      "do": "show",
+      "id": "nc"
+     },
+     {
+      "at": 2600,
+      "do": "pulse",
+      "id": "cc"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "Edit",
+   "title": {
+    "en": "Edit the wallpaper you set",
+    "pt-BR": "Edite o wallpaper escolhido",
+    "es": "Edita el fondo elegido",
+    "fr": "Modifiez le fond choisi",
+    "de": "Gewählten Hintergrund bearbeiten",
+    "it": "Modifica lo sfondo scelto",
+    "ru": "Правка выбранных обоев"
+   },
+   "body": {
+    "en": "In Customize > Wallpapers, a pencil beside the bin opens only the wallpaper you set: a picture to frame, or a moving one with just its own options (colours, motion, speed, brightness), with its live preview. To pick another moving one, the button now says Change moving and opens the gallery.",
+    "pt-BR": "Em Personalização > Wallpapers, um lápis ao lado da lixeira abre só o wallpaper que você escolheu: uma imagem para enquadrar, ou um dinâmico com apenas as opções dele (cores, movimento, velocidade, brilho), com a prévia ao vivo. Para escolher outro dinâmico, o botão agora diz Trocar dinâmico e abre a galeria.",
+    "es": "En Personalización > Fondos, un lápiz junto a la papelera abre solo el fondo elegido: una imagen para encuadrar, o uno animado con solo sus opciones (colores, movimiento, velocidad, brillo), con su vista en vivo. Para elegir otro animado, el botón ahora dice Cambiar animado y abre la galería.",
+    "fr": "Dans Personnalisation > Fonds, un crayon à côté de la corbeille ouvre seulement le fond choisi : une image à cadrer, ou un fond animé avec ses seules options (couleurs, mouvement, vitesse, luminosité), en aperçu direct. Pour en choisir un autre, le bouton dit maintenant Changer l'animé et ouvre la galerie.",
+    "de": "Unter Anpassen > Hintergründe öffnet ein Stift neben dem Papierkorb nur den gewählten Hintergrund: ein Bild zum Zuschneiden oder einen bewegten mit nur seinen Optionen (Farben, Bewegung, Tempo, Helligkeit), mit Live-Vorschau. Für einen anderen heißt der Knopf jetzt Bewegten ändern und öffnet die Galerie.",
+    "it": "In Personalizza > Sfondi, una matita accanto al cestino apre solo lo sfondo scelto: un'immagine da inquadrare, o uno animato con solo le sue opzioni (colori, movimento, velocità, luminosità), con l'anteprima dal vivo. Per sceglierne un altro, il pulsante ora dice Cambia animato e apre la galleria.",
+    "ru": "В Настройке > Обои карандаш рядом с корзиной открывает только выбранные обои: картинку для кадрирования или живые обои лишь с их настройками (цвета, движение, скорость, яркость) и живым превью. Чтобы выбрать другие, кнопка теперь называется «Сменить живые» и открывает галерею."
+   },
+   "demo": {
+    "durationMs": 5600,
+    "still": 1600,
+    "parts": [
+     {
+      "id": "head",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.06,
+      "y": 0.06,
+      "w": 0.5,
+      "h": 0.03
+     },
+     {
+      "id": "sec",
+      "kind": "text",
+      "x": 0.067,
+      "y": 0.19,
+      "w": 0.3,
+      "h": 0.022,
+      "text": {
+       "en": "Wallpapers",
+       "pt-BR": "Wallpapers",
+       "es": "Fondos",
+       "fr": "Fonds d'écran",
+       "de": "Hintergründe",
+       "it": "Sfondi",
+       "ru": "Обои"
+      }
+     },
+     {
+      "id": "grp",
+      "kind": "card",
+      "x": 0.042,
+      "y": 0.225,
+      "w": 0.916,
+      "h": 0.36
+     },
+     {
+      "id": "sw",
+      "kind": "toggle",
+      "x": 0.79,
+      "y": 0.248,
+      "w": 0.13,
+      "h": 0.038,
+      "on": true
+     },
+     {
+      "id": "swl",
+      "kind": "text",
+      "x": 0.21,
+      "y": 0.25,
+      "w": 0.5,
+      "h": 0.022,
+      "text": {
+       "en": "Show wallpapers",
+       "pt-BR": "Mostrar wallpapers",
+       "es": "Mostrar fondos",
+       "fr": "Afficher les fonds",
+       "de": "Hintergründe zeigen",
+       "it": "Mostra sfondi",
+       "ru": "Показывать обои"
+      }
+     },
+     {
+      "id": "lab",
+      "kind": "text",
+      "x": 0.083,
+      "y": 0.33,
+      "w": 0.3,
+      "h": 0.02,
+      "text": {
+       "en": "Everywhere",
+       "pt-BR": "Em tudo",
+       "es": "En todas partes",
+       "fr": "Partout",
+       "de": "Überall",
+       "it": "Ovunque",
+       "ru": "Везде"
+      }
+     },
+     {
+      "id": "thumb",
+      "kind": "cover",
+      "x": 0.083,
+      "y": 0.365,
+      "w": 0.141,
+      "h": 0.116
+     },
+     {
+      "id": "t1",
+      "kind": "text",
+      "x": 0.26,
+      "y": 0.4,
+      "w": 0.36,
+      "h": 0.024,
+      "text": {
+       "en": "Moving",
+       "pt-BR": "Dinâmico",
+       "es": "Dinámico",
+       "fr": "Animé",
+       "de": "Bewegt",
+       "it": "Dinamico",
+       "ru": "Живые"
+      }
+     },
+     {
+      "id": "t2",
+      "kind": "text",
+      "x": 0.26,
+      "y": 0.43,
+      "w": 0.36,
+      "h": 0.02,
+      "text": {
+       "en": "Rain on glass",
+       "pt-BR": "Chuva no vidro",
+       "es": "Lluvia en el cristal",
+       "fr": "Pluie sur la vitre",
+       "de": "Regen am Fenster",
+       "it": "Pioggia sul vetro",
+       "ru": "Дождь на стекле"
+      }
+     },
+     {
+      "id": "pen",
+      "kind": "icon",
+      "x": 0.68,
+      "y": 0.4,
+      "w": 0.102,
+      "h": 0.047,
+      "icon": "Edit"
+     },
+     {
+      "id": "bin",
+      "kind": "icon",
+      "x": 0.817,
+      "y": 0.4,
+      "w": 0.102,
+      "h": 0.047,
+      "icon": "Delete",
+      "accent": true
+     },
+     {
+      "id": "pic",
+      "kind": "chip",
+      "x": 0.083,
+      "y": 0.503,
+      "w": 0.404,
+      "h": 0.04,
+      "text": {
+       "en": "Picture",
+       "pt-BR": "Imagem",
+       "es": "Imagen",
+       "fr": "Image",
+       "de": "Bild",
+       "it": "Immagine",
+       "ru": "Картинка"
+      },
+      "icon": "PhotoLibrary"
+     },
+     {
+      "id": "dyn",
+      "kind": "chip",
+      "x": 0.513,
+      "y": 0.503,
+      "w": 0.406,
+      "h": 0.04,
+      "text": {
+       "en": "Change moving",
+       "pt-BR": "Trocar dinâmico",
+       "es": "Cambiar animado",
+       "fr": "Changer l'animé",
+       "de": "Bewegten ändern",
+       "it": "Cambia animato",
+       "ru": "Сменить живые"
+      },
+      "icon": "AutoAwesome",
+      "accent": true
+     },
+     {
+      "id": "ed",
+      "kind": "card",
+      "style": "sheet",
+      "x": 0,
+      "y": 0.197,
+      "w": 1,
+      "h": 0.89,
+      "hidden": true
+     },
+     {
+      "id": "pv",
+      "kind": "cover",
+      "x": 0.31,
+      "y": 0.231,
+      "w": 0.38,
+      "h": 0.35,
+      "hidden": true
+     },
+     {
+      "id": "pn",
+      "kind": "text",
+      "x": 0.25,
+      "y": 0.6,
+      "w": 0.5,
+      "h": 0.03,
+      "text": {
+       "en": "Rain on glass",
+       "pt-BR": "Chuva no vidro",
+       "es": "Lluvia en el cristal",
+       "fr": "Pluie sur la vitre",
+       "de": "Regen am Fenster",
+       "it": "Pioggia sul vetro",
+       "ru": "Дождь на стекле"
+      },
+      "hidden": true
+     },
+     {
+      "id": "ebox",
+      "kind": "card",
+      "x": 0.054,
+      "y": 0.694,
+      "w": 0.892,
+      "h": 0.204,
+      "hidden": true
+     },
+     {
+      "id": "edr",
+      "kind": "lines",
+      "style": "list",
+      "x": 0.07,
+      "y": 0.696,
+      "w": 0.86,
+      "h": 0.204,
+      "items": [
+       {
+        "en": "Colours",
+        "pt-BR": "Cores",
+        "es": "Colores",
+        "fr": "Couleurs",
+        "de": "Farben",
+        "it": "Colori",
+        "ru": "Цвета"
+       },
+       {
+        "en": "Movement",
+        "pt-BR": "Movimento",
+        "es": "Movimiento",
+        "fr": "Mouvement",
+        "de": "Bewegung",
+        "it": "Movimento",
+        "ru": "Движение"
+       },
+       {
+        "en": "Adjust",
+        "pt-BR": "Ajustes",
+        "es": "Ajustes",
+        "fr": "Réglages",
+        "de": "Anpassen",
+        "it": "Regolazioni",
+        "ru": "Настройки"
+       }
+      ],
+      "icons": [
+       "Palette",
+       "AutoAwesome",
+       "Tune"
+      ],
+      "hidden": true
+     },
+     {
+      "id": "eap",
+      "kind": "chip",
+      "style": "button",
+      "x": 0.051,
+      "y": 0.915,
+      "w": 0.898,
+      "h": 0.056,
+      "text": {
+       "en": "Apply",
+       "pt-BR": "Aplicar",
+       "es": "Aplicar",
+       "fr": "Appliquer",
+       "de": "Anwenden",
+       "it": "Applica",
+       "ru": "Применить"
+      },
+      "icons": [
+       "Check"
+      ],
+      "hidden": true
+     }
+    ],
+    "steps": [
+     {
+      "at": 300,
+      "do": "camera",
+      "x": 0.5,
+      "y": 0.42,
+      "zoom": 1.45,
+      "ms": 700
+     },
+     {
+      "at": 1700,
+      "do": "pulse",
+      "id": "dyn"
+     },
+     {
+      "at": 2300,
+      "do": "tap",
+      "x": 0.731,
+      "y": 0.424,
+      "ms": 0
+     },
+     {
+      "at": 2400,
+      "do": "camera",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1,
+      "ms": 450
+     },
+     {
+      "at": 2550,
+      "do": "show",
+      "id": "ed"
+     },
+     {
+      "at": 2550,
+      "do": "show",
+      "id": "pv"
+     },
+     {
+      "at": 2550,
+      "do": "show",
+      "id": "pn"
+     },
+     {
+      "at": 2550,
+      "do": "show",
+      "id": "ebox"
+     },
+     {
+      "at": 2550,
+      "do": "show",
+      "id": "edr"
+     },
+     {
+      "at": 2550,
+      "do": "show",
+      "id": "eap"
+     },
+     {
+      "at": 4300,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.943,
+      "ms": 0
+     },
+     {
+      "at": 4400,
+      "do": "pulse",
+      "id": "eap"
+     },
+     {
+      "at": 4650,
+      "do": "hide",
+      "id": "ed"
+     },
+     {
+      "at": 4650,
+      "do": "hide",
+      "id": "pv"
+     },
+     {
+      "at": 4650,
+      "do": "hide",
+      "id": "pn"
+     },
+     {
+      "at": 4650,
+      "do": "hide",
+      "id": "ebox"
+     },
+     {
+      "at": 4650,
+      "do": "hide",
+      "id": "edr"
+     },
+     {
+      "at": 4650,
+      "do": "hide",
+      "id": "eap"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "Repeat",
+   "title": {
+    "en": "Repeat just one part",
+    "pt-BR": "Repita só um trecho",
+    "es": "Repite solo una parte",
+    "fr": "Répétez un seul passage",
+    "de": "Nur einen Teil wiederholen",
+    "it": "Ripeti solo un pezzo",
+    "ru": "Повтор одного фрагмента"
+   },
+   "body": {
+    "en": "To loop a part of a song, hold the timeline for a second (or tap Repeat until its stretch icon shows). The hint asks you to drag: drag along the timeline over the part and it plays again and again. Tap Repeat to stop. You can turn this off in Settings > Playback.",
+    "pt-BR": "Para repetir um trecho da música, segure a linha do tempo por um segundo (ou toque em Repetir até aparecer o ícone de trecho). A dica pede para arrastar: arraste pela linha do tempo sobre a parte e ela toca de novo e de novo. Toque em Repetir para parar. Dá para desligar em Configurações > Reprodução.",
+    "es": "Para repetir una parte, mantén pulsada la línea de tiempo un segundo (o toca Repetir hasta ver el icono de fragmento). La pista te pide arrastrar: arrastra sobre la parte y sonará una y otra vez. Toca Repetir para parar. Se puede desactivar en Ajustes > Reproducción.",
+    "fr": "Pour boucler un passage, maintenez la ligne du temps une seconde (ou touchez Répéter jusqu'à l'icône de passage). L'astuce vous demande de glisser : glissez sur la partie voulue et elle rejoue sans fin. Touchez Répéter pour arrêter. Désactivable dans Réglages > Lecture.",
+    "de": "Um einen Teil zu wiederholen, halte die Zeitleiste eine Sekunde (oder tippe auf Wiederholen, bis das Abschnittssymbol erscheint). Der Hinweis bittet ums Ziehen: zieh über den Teil, und er läuft immer wieder. Tippe auf Wiederholen zum Beenden. Abschaltbar unter Einstellungen > Wiedergabe.",
+    "it": "Per ripetere un pezzo, tieni premuta la linea del tempo per un secondo (o tocca Ripeti finché appare l'icona del pezzo). Il suggerimento chiede di trascinare: trascina sulla parte e suonerà ancora e ancora. Tocca Ripeti per fermare. Si disattiva in Impostazioni > Riproduzione.",
+    "ru": "Чтобы зациклить фрагмент, удерживайте шкалу секунду (или нажимайте «Повтор», пока не появится значок фрагмента). Подсказка попросит провести: проведите по шкале над нужной частью, и она будет играть снова и снова. «Повтор» — чтобы остановить. Отключается в Настройках > Воспроизведение."
+   },
+   "demo": {
+    "durationMs": 6000,
+    "still": 4200,
+    "parts": [
+     {
+      "id": "head",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.33,
+      "y": 0.052,
+      "w": 0.34,
+      "h": 0.022
+     },
+     {
+      "id": "more",
+      "kind": "icon",
+      "x": 0.88,
+      "y": 0.052,
+      "w": 0.08,
+      "h": 0.036,
+      "icon": "MoreVert"
+     },
+     {
+      "id": "cover",
+      "kind": "cover",
+      "x": 0.052,
+      "y": 0.205,
+      "w": 0.896,
+      "h": 0.413
+     },
+     {
+      "id": "t",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.07,
+      "y": 0.73,
+      "w": 0.32,
+      "h": 0.026
+     },
+     {
+      "id": "a",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.07,
+      "y": 0.768,
+      "w": 0.22,
+      "h": 0.018
+     },
+     {
+      "id": "seek",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.068,
+      "y": 0.825,
+      "w": 0.86,
+      "h": 0.006
+     },
+     {
+      "id": "played",
+      "kind": "chip",
+      "x": 0.068,
+      "y": 0.824,
+      "w": 0.344,
+      "h": 0.008,
+      "accent": true
+     },
+     {
+      "id": "t0",
+      "kind": "text",
+      "x": 0.068,
+      "y": 0.852,
+      "w": 0.12,
+      "h": 0.018,
+      "text": {
+       "en": "1:00",
+       "pt-BR": "1:00",
+       "es": "1:00",
+       "fr": "1:00",
+       "de": "1:00",
+       "it": "1:00",
+       "ru": "1:00"
+      }
+     },
+     {
+      "id": "t1",
+      "kind": "text",
+      "x": 0.85,
+      "y": 0.852,
+      "w": 0.1,
+      "h": 0.018,
+      "text": {
+       "en": "2:30",
+       "pt-BR": "2:30",
+       "es": "2:30",
+       "fr": "2:30",
+       "de": "2:30",
+       "it": "2:30",
+       "ru": "2:30"
+      }
+     },
+     {
+      "id": "hint",
+      "kind": "text",
+      "x": 0.1,
+      "y": 0.852,
+      "w": 0.8,
+      "h": 0.018,
+      "text": {
+       "en": "Drag along the timeline to mark the stretch",
+       "pt-BR": "Arraste na linha do tempo para marcar o trecho",
+       "es": "Arrastra en la línea de tiempo para marcar el tramo",
+       "fr": "Glissez sur la barre pour marquer le passage",
+       "de": "Auf der Zeitleiste ziehen, um den Abschnitt zu markieren",
+       "it": "Trascina sulla barra per segnare il tratto",
+       "ru": "Проведите по шкале, чтобы отметить фрагмент"
+      },
+      "hidden": true,
+      "accent": true
+     },
+     {
+      "id": "loop",
+      "kind": "chip",
+      "x": 0.356,
+      "y": 0.812,
+      "w": 0.286,
+      "h": 0.032,
+      "accent": true,
+      "hidden": true
+     },
+     {
+      "id": "shuf",
+      "kind": "icon",
+      "x": 0.09,
+      "y": 0.912,
+      "w": 0.075,
+      "h": 0.036,
+      "icon": "Shuffle"
+     },
+     {
+      "id": "prev",
+      "kind": "icon",
+      "x": 0.255,
+      "y": 0.912,
+      "w": 0.075,
+      "h": 0.036,
+      "icon": "SkipPrevious"
+     },
+     {
+      "id": "play",
+      "kind": "chip",
+      "x": 0.42,
+      "y": 0.895,
+      "w": 0.16,
+      "h": 0.074,
+      "icon": "Pause",
+      "accent": true
+     },
+     {
+      "id": "next",
+      "kind": "icon",
+      "x": 0.675,
+      "y": 0.912,
+      "w": 0.075,
+      "h": 0.036,
+      "icon": "SkipNext"
+     },
+     {
+      "id": "rep",
+      "kind": "icon",
+      "x": 0.835,
+      "y": 0.912,
+      "w": 0.075,
+      "h": 0.036,
+      "icon": "Repeat"
+     },
+     {
+      "id": "rep2",
+      "kind": "chip",
+      "x": 0.812,
+      "y": 0.902,
+      "w": 0.116,
+      "h": 0.054,
+      "icon": "Repeat",
+      "accent": true,
+      "hidden": true
+     }
+    ],
+    "steps": [
+     {
+      "at": 500,
+      "do": "tap",
+      "x": 0.5,
+      "y": 0.828,
+      "ms": 1000
+     },
+     {
+      "at": 1550,
+      "do": "hide",
+      "id": "t0"
+     },
+     {
+      "at": 1550,
+      "do": "hide",
+      "id": "t1"
+     },
+     {
+      "at": 1550,
+      "do": "hide",
+      "id": "rep"
+     },
+     {
+      "at": 1580,
+      "do": "show",
+      "id": "hint"
+     },
+     {
+      "at": 1580,
+      "do": "show",
+      "id": "rep2"
+     },
+     {
+      "at": 1650,
+      "do": "pulse",
+      "id": "rep2"
+     },
+     {
+      "at": 2700,
+      "do": "swipe",
+      "x": 0.356,
+      "y": 0.828,
+      "toX": 0.642,
+      "toY": 0.828,
+      "ms": 800
+     },
+     {
+      "at": 3000,
+      "do": "show",
+      "id": "loop"
+     },
+     {
+      "at": 3550,
+      "do": "hide",
+      "id": "hint"
+     },
+     {
+      "at": 3580,
+      "do": "show",
+      "id": "t0"
+     },
+     {
+      "at": 3580,
+      "do": "show",
+      "id": "t1"
+     },
+     {
+      "at": 4000,
+      "do": "pulse",
+      "id": "loop"
+     },
+     {
+      "at": 5000,
+      "do": "pulse",
+      "id": "loop"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "fixed",
+   "icon": "Tune",
+   "title": {
+    "en": "Tidier corners",
+    "pt-BR": "Cantos mais firmes",
+    "es": "Esquinas más firmes",
+    "fr": "Coins plus nets",
+    "de": "Sauberere Ecken",
+    "it": "Angoli più puliti",
+    "ru": "Аккуратные углы"
+   },
+   "body": {
+    "en": "Corners now fit what they round: settings cards and their icons are a little tighter, and the wallpaper gallery, its drawers, the previews and the wallpaper buttons use corners sized for them, so nothing looks like a blob. They still follow the corner setting in Customize.",
+    "pt-BR": "Os cantos agora combinam com o que arredondam: os cartões das configurações e os ícones deles ficaram um pouco mais firmes, e a galeria de wallpapers, as gavetas, as prévias e os botões do wallpaper usam cantos do tamanho certo, sem nada parecendo uma bolha. Eles continuam seguindo o ajuste de arredondamento em Personalização.",
+    "es": "Las esquinas ahora encajan con lo que redondean: las tarjetas de ajustes y sus iconos son algo más firmes, y la galería de fondos, sus cajones, las vistas y los botones usan esquinas a su medida, sin nada con forma de burbuja. Siguen el ajuste de esquinas en Personalización.",
+    "fr": "Les coins vont maintenant avec ce qu'ils arrondissent : les cartes des réglages et leurs icônes sont un peu plus nettes, et la galerie de fonds, ses tiroirs, les aperçus et les boutons ont des coins à leur taille, sans effet de bulle. Ils suivent toujours le réglage des coins dans Personnalisation.",
+    "de": "Ecken passen jetzt zu dem, was sie runden: Einstellungskarten und ihre Symbole sind etwas straffer, und die Hintergrund-Galerie, ihre Schubladen, die Vorschauen und die Knöpfe haben passende Ecken, nichts wirkt wie eine Blase. Sie folgen weiter der Ecken-Einstellung unter Anpassen.",
+    "it": "Gli angoli ora si adattano a ciò che arrotondano: le schede delle impostazioni e le loro icone sono un po' più definite, e la galleria di sfondi, i cassetti, le anteprime e i pulsanti hanno angoli su misura, niente sembra una bolla. Seguono sempre l'impostazione degli angoli in Personalizza.",
+    "ru": "Углы теперь подходят к тому, что скругляют: карточки настроек и их значки стали чуть строже, а галерея обоев, ящики, превью и кнопки получили углы по размеру, ничего не похоже на пузырь. Они по-прежнему следуют настройке углов в Настройке."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "Settings",
+      "label": {
+       "en": "Settings cards",
+       "pt-BR": "Cartões",
+       "es": "Tarjetas",
+       "fr": "Cartes",
+       "de": "Karten",
+       "it": "Schede",
+       "ru": "Карточки"
+      },
+      "accent": true
+     },
+     {
+      "icon": "Wallpaper",
+      "label": {
+       "en": "Gallery",
+       "pt-BR": "Galeria",
+       "es": "Galería",
+       "fr": "Galerie",
+       "de": "Galerie",
+       "it": "Galleria",
+       "ru": "Галерея"
+      }
+     },
+     {
+      "icon": "Tune",
+      "label": {
+       "en": "Drawers",
+       "pt-BR": "Gavetas",
+       "es": "Cajones",
+       "fr": "Tiroirs",
+       "de": "Schubladen",
+       "it": "Cassetti",
+       "ru": "Ящики"
+      }
+     },
+     {
+      "icon": "Edit",
+      "label": {
+       "en": "Buttons",
+       "pt-BR": "Botões",
+       "es": "Botones",
+       "fr": "Boutons",
+       "de": "Knöpfe",
+       "it": "Pulsanti",
+       "ru": "Кнопки"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
