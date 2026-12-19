@@ -1,0 +1,69 @@
+{
+ "version": "4.4.4",
+ "pages": [
+  {
+   "kind": "fixed",
+   "icon": "Wallpaper",
+   "title": {
+    "en": "A steady wallpaper gallery",
+    "pt-BR": "Galeria de wallpapers firme",
+    "es": "Galería de fondos estable",
+    "fr": "Une galerie de fonds stable",
+    "de": "Eine ruhige Hintergrund-Galerie",
+    "it": "Una galleria di sfondi stabile",
+    "ru": "Устойчивая галерея обоев"
+   },
+   "body": {
+    "en": "The moving-wallpaper gallery no longer jumps when you change style: it kept resizing to each style's options and slid away from under your finger. It now keeps one size (the options scroll inside, Apply stays at the bottom), a tap on the wallpaper beside brings it in, and the moving preview is prepared in the background, so swiping, tapping and dragging answer at once.",
+    "pt-BR": "A galeria de wallpapers dinâmicos não pula mais ao trocar de estilo: ela mudava de tamanho conforme as opções de cada estilo e escapava de baixo do dedo. Agora tem um tamanho só (as opções rolam por dentro e o Aplicar fica embaixo), um toque no wallpaper ao lado leva até ele, e a prévia animada é preparada em segundo plano, então deslizar, tocar e arrastar respondem na hora.",
+    "es": "La galería de fondos animados ya no salta al cambiar de estilo: cambiaba de tamaño según las opciones de cada estilo y se escapaba bajo el dedo. Ahora tiene un solo tamaño (las opciones se desplazan dentro y Aplicar queda abajo), un toque en el fondo de al lado lo trae, y la vista previa se prepara en segundo plano: deslizar, tocar y arrastrar responden al instante.",
+    "fr": "La galerie de fonds animés ne saute plus quand vous changez de style : elle changeait de taille selon les options de chaque style et fuyait sous le doigt. Elle garde maintenant une seule taille (les options défilent dedans, Appliquer reste en bas), un appui sur le fond voisin l'amène, et l'aperçu est préparé en arrière-plan : glisser, appuyer et faire glisser répondent tout de suite.",
+    "de": "Die Galerie der bewegten Hintergründe springt beim Stilwechsel nicht mehr: sie änderte ihre Größe je nach Optionen des Stils und rutschte unter dem Finger weg. Jetzt hat sie eine feste Größe (die Optionen scrollen darin, Anwenden bleibt unten), ein Tipp auf den Nachbarn holt ihn, und die Vorschau wird im Hintergrund vorbereitet: Wischen, Tippen und Ziehen reagieren sofort.",
+    "it": "La galleria degli sfondi animati non salta più cambiando stile: cambiava dimensione secondo le opzioni di ogni stile e scappava da sotto il dito. Ora ha una sola dimensione (le opzioni scorrono dentro, Applica resta in basso), un tocco sullo sfondo accanto lo porta al centro, e l'anteprima è preparata in background: scorrere, toccare e trascinare rispondono subito.",
+    "ru": "Галерея живых обоев больше не прыгает при смене стиля: она меняла размер под настройки каждого стиля и уходила из-под пальца. Теперь размер один (настройки прокручиваются внутри, «Применить» внизу), касание соседних обоев выводит их в центр, а превью готовится в фоне — свайп, касание и перетаскивание отвечают сразу."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "Wallpaper",
+      "label": {
+       "en": "Stays put",
+       "pt-BR": "Fica no lugar",
+       "es": "Se queda quieta",
+       "fr": "Reste en place",
+       "de": "Bleibt stehen",
+       "it": "Resta ferma",
+       "ru": "На месте"
+      },
+      "accent": true
+     },
+     {
+      "icon": "TouchApp",
+      "label": {
+       "en": "Tap beside",
+       "pt-BR": "Toque ao lado",
+       "es": "Toque al lado",
+       "fr": "Appui à côté",
+       "de": "Tipp daneben",
+       "it": "Tocco accanto",
+       "ru": "Касание рядом"
+      }
+     },
+     {
+      "icon": "Speed",
+      "label": {
+       "en": "Instant swipe",
+       "pt-BR": "Deslize na hora",
+       "es": "Gesto al instante",
+       "fr": "Geste immédiat",
+       "de": "Sofort wischen",
+       "it": "Scorrimento immediato",
+       "ru": "Мгновенный свайп"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
