@@ -1,0 +1,1034 @@
+{
+ "version": "4.4.3",
+ "pages": [
+  {
+   "kind": "new",
+   "icon": "BarChart",
+   "title": {
+    "en": "Your retrospective",
+    "pt-BR": "Sua retrospectiva",
+    "es": "Tu retrospectiva",
+    "fr": "Votre rétrospective",
+    "de": "Dein Rückblick",
+    "it": "La tua retrospettiva",
+    "ru": "Ваши итоги"
+   },
+   "body": {
+    "en": "Settings > Statistics is now a retrospective: the minutes you listened to (counting up), your number 1 artist and song with their covers, the top 10 artists and songs with bars (a tap plays them), and your habits: days with music, your longest streak, your favourite hour and since when you listen.",
+    "pt-BR": "Configurações > Estatísticas agora é uma retrospectiva: os minutos que você ouviu (contando na hora), seu artista e sua música nº 1 com as capas, os 10 artistas e músicas que mais tocaram com barras (um toque já toca), e seus hábitos: dias com música, a maior sequência, o horário preferido e desde quando você ouve.",
+    "es": "Ajustes > Estadísticas ahora es una retrospectiva: los minutos que escuchaste (contando), tu artista y tu canción n.º 1 con sus portadas, el top 10 de artistas y canciones con barras (un toque las reproduce) y tus hábitos: días con música, tu racha más larga, tu hora favorita y desde cuándo escuchas.",
+    "fr": "Réglages > Statistiques devient une rétrospective : les minutes écoutées (qui défilent), votre artiste et votre titre nº 1 avec leurs pochettes, le top 10 des artistes et des titres avec des barres (un appui les lance) et vos habitudes : jours en musique, plus longue série, heure préférée et depuis quand vous écoutez.",
+    "de": "Einstellungen > Statistik ist jetzt ein Rückblick: die gehörten Minuten (zählen hoch), dein Künstler und dein Song Nr. 1 mit Covern, die Top 10 der Künstler und Songs mit Balken (ein Tipp spielt sie) und deine Gewohnheiten: Tage mit Musik, längste Serie, Lieblingszeit und seit wann du hörst.",
+    "it": "Impostazioni > Statistiche ora è una retrospettiva: i minuti ascoltati (che salgono), il tuo artista e il tuo brano n. 1 con le copertine, la top 10 di artisti e brani con barre (un tocco li riproduce) e le tue abitudini: giorni con musica, serie più lunga, ora preferita e da quando ascolti.",
+    "ru": "Настройки > Статистика теперь — итоги: сколько минут вы слушали (с отсчётом), ваш исполнитель и трек № 1 с обложками, топ-10 исполнителей и треков с полосками (касание включает) и привычки: дни с музыкой, самая длинная серия, любимый час и с какого времени вы слушаете."
+   },
+   "demo": {
+    "durationMs": 4800,
+    "still": 2400,
+    "parts": [
+     {
+      "id": "back",
+      "kind": "icon",
+      "x": 0.04,
+      "y": 0.035,
+      "w": 0.07,
+      "h": 0.03,
+      "icon": "ArrowBack"
+     },
+     {
+      "id": "title",
+      "kind": "text",
+      "x": 0.06,
+      "y": 0.095,
+      "w": 0.8,
+      "h": 0.04,
+      "text": {
+       "en": "Your retrospective",
+       "pt-BR": "Sua retrospectiva",
+       "es": "Tu retrospectiva",
+       "fr": "Votre rétrospective",
+       "de": "Dein Rückblick",
+       "it": "La tua retrospettiva",
+       "ru": "Ваши итоги"
+      }
+     },
+     {
+      "id": "plabel",
+      "kind": "text",
+      "x": 0.07,
+      "y": 0.17,
+      "w": 0.8,
+      "h": 0.016,
+      "text": {
+       "en": "Count plays from",
+       "pt-BR": "Contar músicas ouvidas em",
+       "es": "Contar lo escuchado en",
+       "fr": "Compter les écoutes sur",
+       "de": "Gehörtes zählen für",
+       "it": "Conta gli ascolti di",
+       "ru": "Считать прослушивания за"
+      }
+     },
+     {
+      "id": "p0",
+      "kind": "chip",
+      "x": 0.048,
+      "y": 0.206,
+      "w": 0.28,
+      "h": 0.038,
+      "text": {
+       "en": "7 days",
+       "pt-BR": "7 dias",
+       "es": "7 días",
+       "fr": "7 jours",
+       "de": "7 Tage",
+       "it": "7 giorni",
+       "ru": "7 дней"
+      }
+     },
+     {
+      "id": "p0on",
+      "kind": "chip",
+      "x": 0.048,
+      "y": 0.206,
+      "w": 0.28,
+      "h": 0.038,
+      "text": {
+       "en": "7 days",
+       "pt-BR": "7 dias",
+       "es": "7 días",
+       "fr": "7 jours",
+       "de": "7 Tage",
+       "it": "7 giorni",
+       "ru": "7 дней"
+      },
+      "accent": true,
+      "hidden": true
+     },
+     {
+      "id": "p1",
+      "kind": "chip",
+      "x": 0.36,
+      "y": 0.206,
+      "w": 0.28,
+      "h": 0.038,
+      "text": {
+       "en": "1 year",
+       "pt-BR": "1 ano",
+       "es": "1 año",
+       "fr": "1 an",
+       "de": "1 Jahr",
+       "it": "1 anno",
+       "ru": "1 год"
+      }
+     },
+     {
+      "id": "p2",
+      "kind": "chip",
+      "x": 0.672,
+      "y": 0.206,
+      "w": 0.28,
+      "h": 0.038,
+      "text": {
+       "en": "Forever",
+       "pt-BR": "Sempre",
+       "es": "Siempre",
+       "fr": "Toujours",
+       "de": "Immer",
+       "it": "Sempre",
+       "ru": "Всё время"
+      },
+      "accent": true
+     },
+     {
+      "id": "p2off",
+      "kind": "chip",
+      "x": 0.672,
+      "y": 0.206,
+      "w": 0.28,
+      "h": 0.038,
+      "text": {
+       "en": "Forever",
+       "pt-BR": "Sempre",
+       "es": "Siempre",
+       "fr": "Toujours",
+       "de": "Immer",
+       "it": "Sempre",
+       "ru": "Всё время"
+      },
+      "hidden": true
+     },
+     {
+      "id": "hero",
+      "kind": "card",
+      "style": "button",
+      "x": 0.04,
+      "y": 0.308,
+      "w": 0.92,
+      "h": 0.242,
+      "accent": true
+     },
+     {
+      "id": "you",
+      "kind": "text",
+      "x": 0.1,
+      "y": 0.35,
+      "w": 0.5,
+      "h": 0.02,
+      "text": {
+       "en": "You listened to",
+       "pt-BR": "Você ouviu",
+       "es": "Escuchaste",
+       "fr": "Vous avez écouté",
+       "de": "Du hast gehört",
+       "it": "Hai ascoltato",
+       "ru": "Вы слушали"
+      }
+     },
+     {
+      "id": "n1",
+      "kind": "text",
+      "x": 0.1,
+      "y": 0.385,
+      "w": 0.5,
+      "h": 0.07,
+      "text": {
+       "en": "2.026",
+       "pt-BR": "2.026",
+       "es": "2.026",
+       "fr": "2.026",
+       "de": "2.026",
+       "it": "2.026",
+       "ru": "2.026"
+      }
+     },
+     {
+      "id": "n2",
+      "kind": "text",
+      "x": 0.1,
+      "y": 0.385,
+      "w": 0.5,
+      "h": 0.07,
+      "text": {
+       "en": "707",
+       "pt-BR": "707",
+       "es": "707",
+       "fr": "707",
+       "de": "707",
+       "it": "707",
+       "ru": "707"
+      },
+      "hidden": true
+     },
+     {
+      "id": "card",
+      "kind": "card",
+      "x": 0.04,
+      "y": 0.565,
+      "w": 0.92,
+      "h": 0.37
+     },
+     {
+      "id": "top",
+      "kind": "text",
+      "x": 0.25,
+      "y": 0.59,
+      "w": 0.5,
+      "h": 0.018,
+      "text": {
+       "en": "Your number 1 artist",
+       "pt-BR": "Seu artista nº 1",
+       "es": "Tu artista n.º 1",
+       "fr": "Votre artiste nº 1",
+       "de": "Dein Künstler Nr. 1",
+       "it": "Il tuo artista n. 1",
+       "ru": "Ваш исполнитель № 1"
+      },
+      "accent": true
+     },
+     {
+      "id": "art1",
+      "kind": "cover",
+      "x": 0.33,
+      "y": 0.62,
+      "w": 0.34,
+      "h": 0.16
+     },
+     {
+      "id": "art2",
+      "kind": "cover",
+      "x": 0.33,
+      "y": 0.62,
+      "w": 0.34,
+      "h": 0.16,
+      "hidden": true
+     },
+     {
+      "id": "an1",
+      "kind": "text",
+      "x": 0.2,
+      "y": 0.8,
+      "w": 0.6,
+      "h": 0.03,
+      "text": {
+       "en": "Velvet Hours",
+       "pt-BR": "Velvet Hours",
+       "es": "Velvet Hours",
+       "fr": "Velvet Hours",
+       "de": "Velvet Hours",
+       "it": "Velvet Hours",
+       "ru": "Velvet Hours"
+      }
+     },
+     {
+      "id": "an2",
+      "kind": "text",
+      "x": 0.2,
+      "y": 0.8,
+      "w": 0.6,
+      "h": 0.03,
+      "text": {
+       "en": "Tide & Ember",
+       "pt-BR": "Tide & Ember",
+       "es": "Tide & Ember",
+       "fr": "Tide & Ember",
+       "de": "Tide & Ember",
+       "it": "Tide & Ember",
+       "ru": "Tide & Ember"
+      },
+      "hidden": true
+     },
+     {
+      "id": "play",
+      "kind": "chip",
+      "x": 0.25,
+      "y": 0.865,
+      "w": 0.5,
+      "h": 0.045,
+      "text": {
+       "en": "Play %1$s",
+       "pt-BR": "Tocar %1$s",
+       "es": "Reproducir %1$s",
+       "fr": "Écouter %1$s",
+       "de": "%1$s abspielen",
+       "it": "Riproduci %1$s",
+       "ru": "Слушать: %1$s"
+      },
+      "icon": "PlayArrow",
+      "accent": true
+     }
+    ],
+    "steps": [
+     {
+      "at": 1600,
+      "do": "tap",
+      "x": 0.188,
+      "y": 0.225,
+      "ms": 0
+     },
+     {
+      "at": 1700,
+      "do": "hide",
+      "id": "p0"
+     },
+     {
+      "at": 1700,
+      "do": "hide",
+      "id": "p2"
+     },
+     {
+      "at": 1700,
+      "do": "hide",
+      "id": "n1"
+     },
+     {
+      "at": 1700,
+      "do": "hide",
+      "id": "art1"
+     },
+     {
+      "at": 1700,
+      "do": "hide",
+      "id": "an1"
+     },
+     {
+      "at": 1720,
+      "do": "show",
+      "id": "p0on"
+     },
+     {
+      "at": 1720,
+      "do": "show",
+      "id": "p2off"
+     },
+     {
+      "at": 1720,
+      "do": "show",
+      "id": "n2"
+     },
+     {
+      "at": 1720,
+      "do": "show",
+      "id": "art2"
+     },
+     {
+      "at": 1720,
+      "do": "show",
+      "id": "an2"
+     },
+     {
+      "at": 1800,
+      "do": "pulse",
+      "id": "hero"
+     },
+     {
+      "at": 3000,
+      "do": "pulse",
+      "id": "card"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "History",
+   "title": {
+    "en": "You choose the period",
+    "pt-BR": "Você escolhe o período",
+    "es": "Tú eliges el periodo",
+    "fr": "Vous choisissez la période",
+    "de": "Du wählst den Zeitraum",
+    "it": "Scegli tu il periodo",
+    "ru": "Период выбираете вы"
+   },
+   "body": {
+    "en": "Rankings now count plays from 7 days, 1 month, 6 months, 1 year or forever (the new default); the choice sits at the top of the retrospective and Home follows it. Nothing is deleted: each play keeps its own copy of the song, so it still counts after the song leaves your library, and ties keep one order, so the ranking no longer jumps around when it refreshes.",
+    "pt-BR": "Os rankings agora contam as músicas ouvidas em 7 dias, 1 mês, 6 meses, 1 ano ou sempre (o novo padrão); a escolha fica no topo da retrospectiva e a tela inicial segue ela. Nada é apagado: cada reprodução guarda uma cópia da música, então ela continua contando mesmo depois de sair da biblioteca, e empates mantêm uma ordem fixa, então o ranking não fica mais trocando de lugar ao atualizar.",
+    "es": "Los rankings cuentan lo escuchado en 7 días, 1 mes, 6 meses, 1 año o siempre (el nuevo valor por defecto); la elección está arriba en la retrospectiva y el inicio la sigue. No se borra nada: cada reproducción guarda una copia de la canción, así sigue contando aunque salga de la biblioteca, y los empates mantienen un orden fijo, así el ranking ya no cambia de lugar al actualizar.",
+    "fr": "Les classements comptent les écoutes sur 7 jours, 1 mois, 6 mois, 1 an ou toujours (le nouveau défaut) ; le choix est en haut de la rétrospective et l'accueil le suit. Rien n'est effacé : chaque écoute garde une copie du titre, qui compte même après avoir quitté la bibliothèque, et les égalités gardent un ordre fixe : le classement ne bouge plus à chaque actualisation.",
+    "de": "Ranglisten zählen jetzt 7 Tage, 1 Monat, 6 Monate, 1 Jahr oder immer (neuer Standard); die Wahl steht oben im Rückblick und der Start folgt ihr. Nichts wird gelöscht: jede Wiedergabe behält eine Kopie des Songs, er zählt also auch, wenn er die Mediathek verlässt, und Gleichstände behalten eine feste Reihenfolge: die Rangliste springt beim Aktualisieren nicht mehr.",
+    "it": "Le classifiche contano gli ascolti di 7 giorni, 1 mese, 6 mesi, 1 anno o sempre (il nuovo predefinito); la scelta è in cima alla retrospettiva e la Home la segue. Nulla viene cancellato: ogni ascolto conserva una copia del brano, che conta anche dopo essere uscito dalla libreria, e i pari merito mantengono un ordine fisso: la classifica non cambia più posto aggiornando.",
+    "ru": "Рейтинги считают прослушивания за 7 дней, 1 месяц, 6 месяцев, 1 год или за всё время (новое значение по умолчанию); выбор — вверху итогов, главная следует ему. Ничего не удаляется: каждое прослушивание хранит копию трека, поэтому он учитывается и после удаления из медиатеки, а при равенстве порядок фиксирован — рейтинг больше не прыгает при обновлении."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "History",
+      "label": {
+       "en": "7 days",
+       "pt-BR": "7 dias",
+       "es": "7 días",
+       "fr": "7 jours",
+       "de": "7 Tage",
+       "it": "7 giorni",
+       "ru": "7 дней"
+      }
+     },
+     {
+      "icon": "History",
+      "label": {
+       "en": "1 month",
+       "pt-BR": "1 mês",
+       "es": "1 mes",
+       "fr": "1 mois",
+       "de": "1 Monat",
+       "it": "1 mese",
+       "ru": "1 месяц"
+      }
+     },
+     {
+      "icon": "History",
+      "label": {
+       "en": "1 year",
+       "pt-BR": "1 ano",
+       "es": "1 año",
+       "fr": "1 an",
+       "de": "1 Jahr",
+       "it": "1 anno",
+       "ru": "1 год"
+      }
+     },
+     {
+      "icon": "History",
+      "label": {
+       "en": "Forever",
+       "pt-BR": "Sempre",
+       "es": "Siempre",
+       "fr": "Toujours",
+       "de": "Immer",
+       "it": "Sempre",
+       "ru": "Всё время"
+      },
+      "accent": true
+     }
+    ]
+   }
+  },
+  {
+   "kind": "changed",
+   "icon": "Home",
+   "title": {
+    "en": "A livelier Home",
+    "pt-BR": "Tela inicial mais viva",
+    "es": "Un inicio más vivo",
+    "fr": "Un accueil plus vivant",
+    "de": "Ein lebendigerer Start",
+    "it": "Una Home più viva",
+    "ru": "Живее главная"
+   },
+   "body": {
+    "en": "Home now opens with your week, right under Continue: the minutes counting up, the artist you heard most with their cover, a bar for each day that grows in (today in your colour) and the way to your retrospective. The most played start with the number 1 in a card of its own, with its cover.",
+    "pt-BR": "A tela inicial agora abre com a sua semana, logo abaixo de Continuar ouvindo: os minutos contando, o artista mais ouvido com a capa, uma barra por dia que cresce na hora (hoje na sua cor) e o caminho para a sua retrospectiva. As mais tocadas começam com a nº 1 num card só dela, com a capa.",
+    "es": "El inicio abre ahora con tu semana, justo bajo Seguir escuchando: los minutos contando, el artista más escuchado con su portada, una barra por día que crece (hoy en tu color) y el acceso a tu retrospectiva. Las más reproducidas empiezan con la n.º 1 en su propia tarjeta, con su portada.",
+    "fr": "L'accueil s'ouvre sur votre semaine, juste sous Reprendre : les minutes qui défilent, l'artiste le plus écouté avec sa pochette, une barre par jour qui pousse (aujourd'hui dans votre couleur) et l'accès à la rétrospective. Les plus écoutés commencent par le nº 1 dans sa propre carte, avec sa pochette.",
+    "de": "Der Start beginnt jetzt mit deiner Woche, direkt unter Weiterhören: die Minuten zählen hoch, der meistgehörte Künstler mit Cover, ein wachsender Balken pro Tag (heute in deiner Farbe) und der Weg zu deinem Rückblick. Die meistgespielten beginnen mit der Nr. 1 in einer eigenen Karte mit Cover.",
+    "it": "La Home si apre ora con la tua settimana, subito sotto Continua: i minuti che salgono, l'artista più ascoltato con la copertina, una barra per giorno che cresce (oggi nel tuo colore) e l'accesso alla retrospettiva. I più ascoltati iniziano con il n. 1 in una scheda tutta sua, con la copertina.",
+    "ru": "Главная теперь начинается с вашей недели, сразу под «Продолжить»: минуты с отсчётом, самый слушаемый исполнитель с обложкой, растущая полоска на каждый день (сегодня — вашим цветом) и переход к итогам. Самые прослушиваемые начинаются с № 1 в отдельной карточке с обложкой."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "BarChart",
+      "label": {
+       "en": "Your week",
+       "pt-BR": "Sua semana",
+       "es": "Tu semana",
+       "fr": "Votre semaine",
+       "de": "Deine Woche",
+       "it": "La tua settimana",
+       "ru": "Ваша неделя"
+      },
+      "accent": true
+     },
+     {
+      "icon": "Person",
+      "label": {
+       "en": "Top artist",
+       "pt-BR": "Artista nº 1",
+       "es": "Artista n.º 1",
+       "fr": "Artiste nº 1",
+       "de": "Künstler Nr. 1",
+       "it": "Artista n. 1",
+       "ru": "Исполнитель № 1"
+      }
+     },
+     {
+      "icon": "Equalizer",
+      "label": {
+       "en": "Day by day",
+       "pt-BR": "Dia a dia",
+       "es": "Día a día",
+       "fr": "Jour par jour",
+       "de": "Tag für Tag",
+       "it": "Giorno per giorno",
+       "ru": "По дням"
+      }
+     },
+     {
+      "icon": "MusicNote",
+      "label": {
+       "en": "Number 1 song",
+       "pt-BR": "Música nº 1",
+       "es": "Canción n.º 1",
+       "fr": "Titre nº 1",
+       "de": "Song Nr. 1",
+       "it": "Brano n. 1",
+       "ru": "Трек № 1"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "new",
+   "icon": "Delete",
+   "title": {
+    "en": "A bin on synced playlists",
+    "pt-BR": "Lixeira nas playlists sincronizadas",
+    "es": "Papelera en las listas sincronizadas",
+    "fr": "Une corbeille dans les playlists synchronisées",
+    "de": "Papierkorb für synchronisierte Playlists",
+    "it": "Cestino nelle playlist sincronizzate",
+    "ru": "Корзина в синхронизированных плейлистах"
+   },
+   "body": {
+    "en": "Beside the download button, a red bin with a count shows when songs left a synced playlist. It opens one list with covers: songs deleted at the source (they stay until you choose to take them out, keeping or deleting the file) and songs you removed here only (restore one, or all at once).",
+    "pt-BR": "Ao lado do botão de download, uma lixeira vermelha com um número aparece quando músicas saem de uma playlist sincronizada. Ela abre uma lista só, com capas: as músicas apagadas na origem (ficam até você decidir tirar, mantendo ou apagando o arquivo) e as que você removeu só daqui (restaure uma ou todas de uma vez).",
+    "es": "Junto al botón de descarga aparece una papelera roja con un número cuando salen canciones de una lista sincronizada. Abre una sola lista con portadas: las borradas en el origen (se quedan hasta que decidas quitarlas, guardando o borrando el archivo) y las que quitaste solo de aquí (restaura una o todas).",
+    "fr": "À côté du bouton de téléchargement, une corbeille rouge avec un nombre apparaît quand des titres quittent une playlist synchronisée. Elle ouvre une liste unique avec pochettes : les titres supprimés à la source (ils restent jusqu'à votre choix, en gardant ou supprimant le fichier) et ceux retirés d'ici seulement (restaurez-en un ou tous).",
+    "de": "Neben dem Download-Knopf erscheint ein roter Papierkorb mit Zahl, wenn Songs eine synchronisierte Playlist verlassen. Er öffnet eine Liste mit Covern: an der Quelle gelöschte Songs (sie bleiben, bis du sie entfernst, mit oder ohne Datei) und nur hier entfernte (einen oder alle wiederherstellen).",
+    "it": "Accanto al pulsante di download compare un cestino rosso con un numero quando dei brani escono da una playlist sincronizzata. Apre un'unica lista con copertine: i brani cancellati all'origine (restano finché non decidi di toglierli, tenendo o cancellando il file) e quelli rimossi solo qui (ripristinane uno o tutti).",
+    "ru": "Рядом с кнопкой загрузки появляется красная корзина с числом, когда треки покидают синхронизированный плейлист. Она открывает один список с обложками: удалённые в источнике (остаются, пока вы не решите убрать их, сохранив или удалив файл) и удалённые только здесь (восстановите один или все)."
+   },
+   "demo": {
+    "durationMs": 5200,
+    "still": 3600,
+    "parts": [
+     {
+      "id": "back",
+      "kind": "icon",
+      "x": 0.04,
+      "y": 0.055,
+      "w": 0.07,
+      "h": 0.03,
+      "icon": "ArrowBack"
+     },
+     {
+      "id": "pc",
+      "kind": "cover",
+      "x": 0.255,
+      "y": 0.103,
+      "w": 0.49,
+      "h": 0.224
+     },
+     {
+      "id": "pt",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.3,
+      "y": 0.36,
+      "w": 0.4,
+      "h": 0.024
+     },
+     {
+      "id": "playall",
+      "kind": "chip",
+      "x": 0.04,
+      "y": 0.432,
+      "w": 0.447,
+      "h": 0.054,
+      "text": {
+       "en": "Play",
+       "pt-BR": "Tocar",
+       "es": "Reproducir",
+       "fr": "Lire",
+       "de": "Abspielen",
+       "it": "Riproduci",
+       "ru": "Играть"
+      },
+      "icon": "PlayArrow",
+      "accent": true
+     },
+     {
+      "id": "shuf",
+      "kind": "chip",
+      "x": 0.515,
+      "y": 0.432,
+      "w": 0.445,
+      "h": 0.054,
+      "text": {
+       "en": "Shuffle",
+       "pt-BR": "Aleatório",
+       "es": "Aleatorio",
+       "fr": "Aléatoire",
+       "de": "Zufällig",
+       "it": "Casuale",
+       "ru": "Перемешать"
+      },
+      "icon": "Shuffle"
+     },
+     {
+      "id": "sort",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.04,
+      "y": 0.512,
+      "w": 0.3,
+      "h": 0.03
+     },
+     {
+      "id": "bin",
+      "kind": "chip",
+      "x": 0.487,
+      "y": 0.502,
+      "w": 0.102,
+      "h": 0.047,
+      "icon": "Delete",
+      "accent": true
+     },
+     {
+      "id": "dl",
+      "kind": "icon",
+      "x": 0.612,
+      "y": 0.502,
+      "w": 0.102,
+      "h": 0.047,
+      "icon": "DownloadForOffline"
+     },
+     {
+      "id": "sy",
+      "kind": "icon",
+      "x": 0.734,
+      "y": 0.502,
+      "w": 0.102,
+      "h": 0.047,
+      "icon": "Sync",
+      "accent": true
+     },
+     {
+      "id": "gr",
+      "kind": "icon",
+      "x": 0.858,
+      "y": 0.502,
+      "w": 0.102,
+      "h": 0.047,
+      "icon": "GridView"
+     },
+     {
+      "id": "r1",
+      "kind": "cover",
+      "x": 0.04,
+      "y": 0.662,
+      "w": 0.133,
+      "h": 0.062
+     },
+     {
+      "id": "r1t",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.2,
+      "y": 0.675,
+      "w": 0.4,
+      "h": 0.02
+     },
+     {
+      "id": "r2",
+      "kind": "cover",
+      "x": 0.04,
+      "y": 0.742,
+      "w": 0.133,
+      "h": 0.062
+     },
+     {
+      "id": "r2t",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.2,
+      "y": 0.755,
+      "w": 0.35,
+      "h": 0.02
+     },
+     {
+      "id": "sh",
+      "kind": "card",
+      "style": "sheet",
+      "x": 0,
+      "y": 0.39,
+      "w": 1,
+      "h": 0.62,
+      "hidden": true
+     },
+     {
+      "id": "st",
+      "kind": "text",
+      "x": 0.06,
+      "y": 0.43,
+      "w": 0.8,
+      "h": 0.03,
+      "text": {
+       "en": "This playlist's bin",
+       "pt-BR": "Lixeira da playlist",
+       "es": "Papelera de la lista",
+       "fr": "Corbeille de la playlist",
+       "de": "Papierkorb der Playlist",
+       "it": "Cestino della playlist",
+       "ru": "Корзина плейлиста"
+      },
+      "hidden": true
+     },
+     {
+      "id": "g1",
+      "kind": "icon",
+      "x": 0.04,
+      "y": 0.5,
+      "w": 0.09,
+      "h": 0.04,
+      "icon": "CloudOff",
+      "accent": true,
+      "hidden": true
+     },
+     {
+      "id": "g1t",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.165,
+      "y": 0.51,
+      "w": 0.6,
+      "h": 0.02,
+      "hidden": true
+     },
+     {
+      "id": "s1",
+      "kind": "cover",
+      "x": 0.04,
+      "y": 0.56,
+      "w": 0.13,
+      "h": 0.058,
+      "hidden": true
+     },
+     {
+      "id": "s2",
+      "kind": "cover",
+      "x": 0.04,
+      "y": 0.63,
+      "w": 0.13,
+      "h": 0.058,
+      "hidden": true
+     },
+     {
+      "id": "keep",
+      "kind": "chip",
+      "x": 0.04,
+      "y": 0.71,
+      "w": 0.45,
+      "h": 0.042,
+      "text": {
+       "en": "Remove, keep files",
+       "pt-BR": "Tirar, manter arquivo",
+       "es": "Quitar, dejar archivo",
+       "fr": "Retirer, garder",
+       "de": "Entfernen, behalten",
+       "it": "Togli, tieni file",
+       "ru": "Убрать, оставить"
+      },
+      "hidden": true
+     },
+     {
+      "id": "del",
+      "kind": "chip",
+      "x": 0.515,
+      "y": 0.71,
+      "w": 0.445,
+      "h": 0.042,
+      "text": {
+       "en": "Remove and delete",
+       "pt-BR": "Tirar e apagar",
+       "es": "Quitar y borrar",
+       "fr": "Retirer et effacer",
+       "de": "Entfernen, löschen",
+       "it": "Togli e cancella",
+       "ru": "Убрать и удалить"
+      },
+      "hidden": true
+     },
+     {
+      "id": "g2",
+      "kind": "icon",
+      "x": 0.04,
+      "y": 0.79,
+      "w": 0.09,
+      "h": 0.04,
+      "icon": "RemoveCircleOutline",
+      "accent": true,
+      "hidden": true
+     },
+     {
+      "id": "g2t",
+      "kind": "bar",
+      "style": "skeleton",
+      "x": 0.165,
+      "y": 0.8,
+      "w": 0.5,
+      "h": 0.02,
+      "hidden": true
+     },
+     {
+      "id": "s3",
+      "kind": "cover",
+      "x": 0.04,
+      "y": 0.85,
+      "w": 0.13,
+      "h": 0.058,
+      "hidden": true
+     },
+     {
+      "id": "rest",
+      "kind": "chip",
+      "x": 0.62,
+      "y": 0.86,
+      "w": 0.34,
+      "h": 0.04,
+      "text": {
+       "en": "Restore",
+       "pt-BR": "Restaurar",
+       "es": "Restaurar",
+       "fr": "Restaurer",
+       "de": "Wiederherstellen",
+       "it": "Ripristina",
+       "ru": "Восстановить"
+      },
+      "hidden": true
+     }
+    ],
+    "steps": [
+     {
+      "at": 400,
+      "do": "camera",
+      "x": 0.6,
+      "y": 0.52,
+      "zoom": 1.6,
+      "ms": 600
+     },
+     {
+      "at": 1300,
+      "do": "pulse",
+      "id": "bin"
+     },
+     {
+      "at": 1900,
+      "do": "tap",
+      "x": 0.538,
+      "y": 0.525,
+      "ms": 0
+     },
+     {
+      "at": 2000,
+      "do": "camera",
+      "x": 0.5,
+      "y": 0.5,
+      "zoom": 1,
+      "ms": 400
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "sh"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "st"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "g1"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "g1t"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "s1"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "s2"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "keep"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "del"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "g2"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "g2t"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "s3"
+     },
+     {
+      "at": 2150,
+      "do": "show",
+      "id": "rest"
+     },
+     {
+      "at": 4200,
+      "do": "tap",
+      "x": 0.79,
+      "y": 0.88,
+      "ms": 0
+     },
+     {
+      "at": 4300,
+      "do": "pulse",
+      "id": "rest"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "fixed",
+   "icon": "Wallpaper",
+   "title": {
+    "en": "Wallpapers without stutter",
+    "pt-BR": "Wallpapers sem travar",
+    "es": "Fondos sin tirones",
+    "fr": "Fonds sans saccades",
+    "de": "Hintergründe ohne Ruckeln",
+    "it": "Sfondi senza scatti",
+    "ru": "Обои без рывков"
+   },
+   "body": {
+    "en": "In Customize, the gallery and the editor answer at once to a swipe, a tap or a drag: before, up to five moving wallpapers ran at the same time there (each slot's thumbnail, each look, the one behind the page). Now thumbnails stand still, the wallpaper behind waits, and only the preview moves, pausing while your finger is on it.",
+    "pt-BR": "Em Personalização, a galeria e o editor respondem na hora a um deslize, toque ou arraste: antes, até cinco wallpapers dinâmicos rodavam ao mesmo tempo ali (a miniatura de cada espaço, cada look, o do fundo da página). Agora as miniaturas ficam paradas, o do fundo espera e só a prévia se mexe, pausando enquanto seu dedo está nela.",
+    "es": "En Personalización, la galería y el editor responden al instante a un gesto, un toque o un arrastre: antes llegaban a correr cinco fondos animados a la vez (la miniatura de cada espacio, cada look, el del fondo). Ahora las miniaturas están quietas, el del fondo espera y solo se mueve la vista previa, que se pausa mientras tu dedo está encima.",
+    "fr": "Dans Personnalisation, la galerie et l'éditeur répondent tout de suite au geste, à l'appui ou au glissement : avant, jusqu'à cinq fonds animés tournaient en même temps (la vignette de chaque emplacement, chaque look, celui de l'arrière-plan). Désormais les vignettes sont fixes, celui de derrière attend et seul l'aperçu bouge, en pause tant que votre doigt y est.",
+    "de": "Unter Anpassen reagieren Galerie und Editor sofort auf Wischen, Tippen oder Ziehen: vorher liefen dort bis zu fünf bewegte Hintergründe gleichzeitig (jedes Vorschaubild, jeder Look, der dahinter). Jetzt stehen die Vorschaubilder still, der dahinter wartet, und nur die Vorschau bewegt sich, pausiert, solange dein Finger darauf ist.",
+    "it": "In Personalizza, galleria ed editor rispondono subito a uno scorrimento, un tocco o un trascinamento: prima vi giravano fino a cinque sfondi animati insieme (la miniatura di ogni spazio, ogni look, quello dietro la pagina). Ora le miniature sono ferme, quello dietro aspetta e si muove solo l'anteprima, in pausa mentre il dito è sopra.",
+    "ru": "В разделе «Настройка» галерея и редактор сразу отвечают на свайп, касание или перетаскивание: раньше там одновременно работали до пяти живых обоев (миниатюра каждого слота, каждый образ, обои за страницей). Теперь миниатюры неподвижны, фон ждёт, а движется только превью — и замирает, пока на нём палец."
+   },
+   "visual": {
+    "kind": "steps",
+    "items": [
+     {
+      "icon": "Speed",
+      "label": {
+       "en": "Instant swipe",
+       "pt-BR": "Deslize na hora",
+       "es": "Gesto al instante",
+       "fr": "Geste immédiat",
+       "de": "Sofort wischen",
+       "it": "Scorrimento immediato",
+       "ru": "Мгновенный свайп"
+      },
+      "accent": true
+     },
+     {
+      "icon": "Wallpaper",
+      "label": {
+       "en": "Still thumbnails",
+       "pt-BR": "Miniaturas paradas",
+       "es": "Miniaturas quietas",
+       "fr": "Vignettes fixes",
+       "de": "Stille Vorschauen",
+       "it": "Miniature ferme",
+       "ru": "Статичные миниатюры"
+      }
+     },
+     {
+      "icon": "TouchApp",
+      "label": {
+       "en": "Pauses under the finger",
+       "pt-BR": "Pausa com o dedo",
+       "es": "Pausa bajo el dedo",
+       "fr": "Pause sous le doigt",
+       "de": "Pause unterm Finger",
+       "it": "Pausa sotto il dito",
+       "ru": "Пауза под пальцем"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
